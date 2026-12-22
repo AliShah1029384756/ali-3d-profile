@@ -62,3 +62,9 @@ src/app/layout.tsx
 - Five orbital paths create depth through varied radii and planes, including a partial arc.
 - Three satellites sit on distinct orbital radii; all continuous orbital motion is disabled when reduced motion is requested.
 - Keep scene geometry in the client-only React Three Fiber canvas; semantic activation remains in the DOM via SceneLoader.
+
+
+## Phase 04 rendering optimization
+- Decorative identity-field points are rendered through a single Three.js InstancedMesh rather than one mesh per point.
+- Per-instance transforms and colors are populated from a memoized deterministic point layout; compact viewports keep the reduced point count.
+- This reduces individual draw submissions for the decorative point field without changing the semantic DOM or interaction model.

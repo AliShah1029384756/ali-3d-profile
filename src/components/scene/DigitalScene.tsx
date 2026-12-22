@@ -149,7 +149,7 @@ function Core({ activated, onActivate, reducedMotion }: {
       <Satellite radius={1.82} speed={0.34} phase={0.7} color="#d8f2ff" size={0.064} reducedMotion={reducedMotion} />
       <Satellite radius={2.28} speed={-0.22} phase={2.1} color="#75bdff" size={0.047} reducedMotion={reducedMotion} />
       <Satellite radius={2.62} speed={0.15} phase={4.2} color="#8ce8ff" size={0.034} reducedMotion={reducedMotion} />
-      <Text position={[0, -3.02, 0]} fontSize={0.105} letterSpacing={0.2} color="#a6ccef" anchorX="center" anchorY="middle">
+      <Text position={[0, -2.72, 0]} fontSize={0.105} letterSpacing={0.2} color="#a6ccef" anchorX="center" anchorY="middle">
         SYED MUHAMMAD ALI NAQVI
       </Text>
     </group>

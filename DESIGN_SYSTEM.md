@@ -45,3 +45,47 @@ These are the current starting values, not a final locked palette. Phase 02 may 
 
 ## Photography
 No temporary/generated face is to be presented as the user's real portrait. Add the user's approved real photograph only in Phase 12.
+
+
+## Detailed interaction and layout specification (Phase 02)
+### Layout system
+- Content container: maximum width 1180–1240 px for primary editorial layouts.
+- Mobile side gutters: 18–22 px; tablet gutters: 24–32 px; desktop gutters: 32–48 px.
+- Mobile-first breakpoints: compact 380 px, mobile 720 px, tablet 980 px, wide desktop 1280 px. Treat these as layout guidance, not rigid device categories.
+- Hero: desktop two-column composition with copy and a dominant 3D scene; mobile becomes a deliberate vertical composition with the 3D scene as a major visual focal point, never squeezed into a tiny decoration.
+- Content sections use varied editorial compositions, timelines, constellations and project case-study layouts rather than repeating generic cards.
+### Typography
+- Primary direction: clean geometric sans-serif with a strong display face for headings and highly legible body copy.
+- Name and hero title: responsive, tight tracking, controlled line breaks; full public name must remain readable on narrow phones.
+- Body: comfortable line-height (approximately 1.65–1.85); metadata uses restrained uppercase tracking.
+- Avoid relying on Arial as the final visual identity; select and self-host or use an optimized open font in implementation after confirming licensing and loading behavior.
+### 3D composition
+- Main identity object must be large enough to read as the hero's focal point.
+- Use layered geometry, a clear silhouette, material contrast, controlled emissive lighting and orbital depth.
+- Use a coherent set of orbital paths with distinct speeds/planes, not arbitrary decorative rings.
+- Particles should provide scale and atmosphere, not visual noise; adaptive count and DPR are required.
+- Camera composition must keep the central object and any labels inside the safe viewport on both portrait and landscape layouts.
+### Motion language
+- Idle movement: slow, continuous and calm.
+- Pointer/touch response: subtle parallax and object orientation; do not require dragging to understand the page.
+- Transitions: short and purposeful; avoid constant competing animations.
+- Reduced-motion mode: static or near-static scene with all content and actions preserved.
+### Surface and lighting
+- Deep navy base, restrained blue gradients, ice-blue highlights.
+- Glass surfaces only where they improve hierarchy or focus; avoid applying blur to every panel.
+- Use rim/key/fill lighting to separate the central object from the background.
+- Keep contrast high enough for readable text and visible interactive states.
+### Accessibility and input
+- Keyboard focus states must be visible.
+- Touch targets should generally be at least 44 × 44 CSS px.
+- No hover-only content.
+- 3D canvas must not obscure navigation or intercept scrolling/taps intended for DOM controls.
+- Keep a semantic DOM representation of all essential profile content.
+### Phase 02 completion checklist
+- [ ] Final palette and semantic color tokens approved in code/docs.
+- [ ] Display/body typography selected with performance and licensing considered.
+- [ ] Spacing, container and responsive rules finalized.
+- [ ] 3D material, lighting and depth language finalized.
+- [ ] Motion timing and reduced-motion behavior finalized.
+- [ ] Hero composition rules specified for mobile portrait, mobile landscape and desktop.
+- [ ] Accessibility and touch interaction rules documented.

@@ -37,7 +37,14 @@
 - This is a foundation only; the full interactive 3D experience is **not complete**.
 - Phase 01 Foundation & audit: **COMPLETE (repository/deployment baseline)**. GitHub source audit and production build/type-check evidence are recorded. Static mobile review is complete; real-device visual/performance QA remains scheduled for Phase 10. The social-preview image is not configured yet and is scheduled for Phase 11.
 - Phase 02 Visual identity: **IN PROGRESS**. Semantic palette, spacing/layout tokens, optimized Space Grotesk / Inter typography, focus styling and initial loading/fallback visual system are implemented. Final visual review and scene lighting/motion consistency remain.
-- Phase 03 3D engine: **IN PROGRESS**. Responsive camera rig, adaptive star/particle counts, orbiting satellites, tap-to-activate core feedback and fallback behavior have been implemented. More comprehensive mobile/desktop interaction and performance testing remains.
+- Phase 03 3D engine: **IN PROGRESS — implementation complete, device QA pending**. Responsive camera rig, adaptive star/particle counts, orbiting satellites, tap-to-activate core feedback, reduced-motion handling, keyboard activation and fallback behavior are implemented. Real-device mobile interaction/performance and WebGL-disabled fallback testing remain.
+
+## Phase 04 current progress
+- Expanded the central identity core and added two subtle additive atmospheric shells for a stronger luminous silhouette.
+- Added two additional orbital paths, including a partial arc, and refined the orbital system into five distinct layers.
+- Increased satellite scale and orbital radii to improve depth and spatial readability.
+- Repositioned the identity label to preserve the composition's lower safe area.
+- Remaining: validate camera framing on portrait/landscape/desktop, refine the background depth field and interaction feel, and verify mobile performance after deployment.
 
 ## Phase 03 current progress
 - Added aspect-ratio-aware camera distance for portrait, compact and wide viewports.

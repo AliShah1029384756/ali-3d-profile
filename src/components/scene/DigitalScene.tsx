@@ -63,6 +63,8 @@ function Core({ activated, onActivate, reducedMotion }: {
   const ringA = useRef<THREE.Mesh>(null);
   const ringB = useRef<THREE.Mesh>(null);
   const ringC = useRef<THREE.Mesh>(null);
+  const ringD = useRef<THREE.Mesh>(null);
+  const ringE = useRef<THREE.Mesh>(null);
   const pulse = useRef(1);
 
   useFrame((state, delta) => {
@@ -79,16 +81,26 @@ function Core({ activated, onActivate, reducedMotion }: {
     if (ringA.current) ringA.current.rotation.z += dt * 0.12;
     if (ringB.current) ringB.current.rotation.x -= dt * 0.085;
     if (ringC.current) ringC.current.rotation.y += dt * 0.055;
+    if (ringD.current) ringD.current.rotation.x += dt * 0.035;
+    if (ringE.current) ringE.current.rotation.z -= dt * 0.025;
   });
 
   return (
     <group ref={group}>
+      <mesh scale={1.52}>
+        <sphereGeometry args={[1.12, 36, 36]} />
+        <meshBasicMaterial color="#2589e8" transparent opacity={0.045} side={THREE.BackSide} blending={THREE.AdditiveBlending} depthWrite={false} />
+      </mesh>
+      <mesh scale={1.34}>
+        <sphereGeometry args={[1.12, 32, 32]} />
+        <meshBasicMaterial color="#65c7ff" transparent opacity={0.035} side={THREE.BackSide} blending={THREE.AdditiveBlending} depthWrite={false} />
+      </mesh>
       <Float speed={0.85} rotationIntensity={reducedMotion ? 0 : 0.08} floatIntensity={reducedMotion ? 0 : 0.18}>
         <mesh onClick={(event) => {
           event.stopPropagation();
           onActivate();
         }}>
-          <icosahedronGeometry args={[1.12, 4]} />
+          <icosahedronGeometry args={[1.28, 4]} />
           <meshPhysicalMaterial
             color={activated ? "#76c8ff" : "#4d9fe9"}
             metalness={0.72}
@@ -102,11 +114,11 @@ function Core({ activated, onActivate, reducedMotion }: {
           />
         </mesh>
         <mesh ref={shell} scale={1.012}>
-          <icosahedronGeometry args={[1.12, 2]} />
+          <icosahedronGeometry args={[1.28, 2]} />
           <meshBasicMaterial color="#b9e3ff" wireframe transparent opacity={0.25} />
         </mesh>
         <mesh ref={innerShell} scale={0.69}>
-          <icosahedronGeometry args={[1.12, 1]} />
+          <icosahedronGeometry args={[1.28, 1]} />
           <meshBasicMaterial color="#d7efff" wireframe transparent opacity={0.2} />
         </mesh>
       </Float>
@@ -122,10 +134,22 @@ function Core({ activated, onActivate, reducedMotion }: {
         <torusGeometry args={[2.22, 0.004, 8, 180]} />
         <meshBasicMaterial color="#3d8fe5" transparent opacity={0.34} />
       </mesh>
-      <Satellite radius={1.66} speed={0.34} phase={0.7} color="#d8f2ff" size={0.052} reducedMotion={reducedMotion} />
-      <Satellite radius={2.02} speed={-0.22} phase={2.1} color="#75bdff" size={0.038} reducedMotion={reducedMotion} />
-      <Satellite radius={2.26} speed={0.15} phase={4.2} color="#8ce8ff" size={0.026} reducedMotion={reducedMotion} />
-      <Text position={[0, -2.58, 0]} fontSize={0.105} letterSpacing={0.2} color="#a6ccef" anchorX="center" anchorY="middle">
+      <mesh ref={ringD} rotation={[1.38, 0.5, 0.18]}>
+        <torusGeometry args={[2.52, 0.005, 8, 220]} />
+        <meshBasicMaterial color="#72c7ff" transparent opacity={0.32} />
+      </mesh>
+      <mesh ref={ringE} rotation={[0.18, 1.22, 0.92]}>
+        <torusGeometry args={[2.72, 0.003, 8, 220, Math.PI * 1.42]} />
+        <meshBasicMaterial color="#b4e4ff" transparent opacity={0.26} />
+      </mesh>
+      <mesh rotation={[0.2, 0.5, 0.8]}>
+        <torusGeometry args={[1.48, 0.018, 8, 160]} />
+        <meshBasicMaterial color="#70c9ff" transparent opacity={0.2} />
+      </mesh>
+      <Satellite radius={1.82} speed={0.34} phase={0.7} color="#d8f2ff" size={0.064} reducedMotion={reducedMotion} />
+      <Satellite radius={2.28} speed={-0.22} phase={2.1} color="#75bdff" size={0.047} reducedMotion={reducedMotion} />
+      <Satellite radius={2.62} speed={0.15} phase={4.2} color="#8ce8ff" size={0.034} reducedMotion={reducedMotion} />
+      <Text position={[0, -3.02, 0]} fontSize={0.105} letterSpacing={0.2} color="#a6ccef" anchorX="center" anchorY="middle">
         SYED MUHAMMAD ALI NAQVI
       </Text>
     </group>

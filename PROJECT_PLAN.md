@@ -36,7 +36,17 @@
 - Existing page has profile sections and a basic rotating geometric core with orbital rings.
 - This is a foundation only; the full interactive 3D experience is **not complete**.
 - Phase 01 Foundation & audit: **COMPLETE (repository/deployment baseline)**. GitHub source audit and production build/type-check evidence are recorded. Static mobile review is complete; real-device visual/performance QA remains scheduled for Phase 10. The social-preview image is not configured yet and is scheduled for Phase 11.
-- Phase 02 Visual identity: **IN PROGRESS**. Semantic visual tokens and optimized Space Grotesk / Inter typography have been implemented. Final responsive composition, 3D material/lighting and motion QA remain.
+- Phase 02 Visual identity: **IN PROGRESS**. Semantic palette, spacing/layout tokens, optimized Space Grotesk / Inter typography, focus styling and initial loading/fallback visual system are implemented. Final visual review and scene lighting/motion consistency remain.
+- Phase 03 3D engine: **IN PROGRESS**. Responsive camera rig, adaptive star/particle counts, orbiting satellites, tap-to-activate core feedback and fallback behavior have been implemented. More comprehensive mobile/desktop interaction and performance testing remains.
+
+## Phase 03 current progress
+- Added aspect-ratio-aware camera distance for portrait, compact and wide viewports.
+- Added three orbiting satellite objects and independent orbital motion.
+- Added a tap/click activation state for the central core with smooth scale and material feedback.
+- Reduced stars, sparkles and decorative points on compact viewports.
+- Clamped frame delta to reduce motion jumps after frame drops.
+- Added clear touch/pointer interaction guidance and a styled CSS fallback.
+- Remaining: verify the current production build, test WebGL fallback and reduced-motion behavior, and tune performance on an actual low-end mobile device.
 
 ## Phase 02 current progress
 - Implemented semantic color, surface, border, text, glow, shadow, radius, layout, gutter and motion CSS tokens in `src/app/globals.css`.

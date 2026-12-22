@@ -28,13 +28,15 @@ src/app/layout.tsx
         └── Footer
 ```
 
-## Current 3D scene
-- Canvas camera currently uses a fixed perspective setup.
-- Main object is a layered icosahedron with wireframe shell.
-- Three orbital torus meshes, a small set of orbit points, stars and sparkles provide depth.
-- Pointer position influences core rotation.
-- Canvas uses a constrained device-pixel-ratio range and low-power GPU preference.
-- A DOM/CSS fallback exists for scene loading or unsupported WebGL.
+## Current 3D scene (engine foundation)
+- A dedicated camera rig adapts camera distance to portrait, compact and wide aspect ratios.
+- The identity core combines a physical-material icosahedron, wireframe shells and three independently rotating orbital rings.
+- Three orbiting satellites add depth and motion.
+- Pointer position smoothly influences core orientation; tapping/clicking the core toggles a gentle activation pulse and material highlight.
+- Background star, sparkle and decorative-point counts reduce on compact viewports.
+- Frame delta is clamped for stable motion after frame drops; renderer DPR is capped and low-power preference is retained.
+- Scene code is dynamically loaded on the client; a styled DOM/CSS fallback is available while loading or when WebGL is unavailable.
+- Mobile canvas uses vertical page-scroll touch behavior while allowing horizontal pointer interaction.
 
 ## Target architecture principles
 1. Keep the 3D experience isolated into reusable client components under `src/components/scene/`.

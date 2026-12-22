@@ -6,6 +6,20 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import * as THREE from "three";
 import SceneFallback from "./SceneFallback";
 
+function useReducedMotionPreference() {
+  const [reducedMotion, setReducedMotion] = useState(false);
+
+  useEffect(() => {
+    const mediaQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const updatePreference = () => setReducedMotion(mediaQuery.matches);
+    updatePreference();
+    mediaQuery.addEventListener?.("change", updatePreference);
+    return () => mediaQuery.removeEventListener?.("change", updatePreference);
+  }, []);
+
+  return reducedMotion;
+}
+
 function CameraRig() {
   const { camera, size } = useThree();
 
@@ -19,12 +33,12 @@ function CameraRig() {
   return null;
 }
 
-function Satellite({ radius, speed, phase, color, size }: {
-  radius: number; speed: number; phase: number; color: string; size: number;
+function Satellite({ radius, speed, phase, color, size, reducedMotion }: {
+  radius: number; speed: number; phase: number; color: string; size: number; reducedMotion: boolean;
 }) {
   const orbit = useRef<THREE.Group>(null);
   useFrame((_, delta) => {
-    if (orbit.current) orbit.current.rotation.y += Math.min(delta, 0.05) * speed;
+    if (orbit.current && !reducedMotion) orbit.current.rotation.y += Math.min(delta, 0.05) * speed;
   });
   return (
     <group ref={orbit} rotation={[0.45 + phase * 0.12, phase, 0.3]}>
@@ -40,7 +54,9 @@ function Satellite({ radius, speed, phase, color, size }: {
   );
 }
 
-function Core() {
+function Core({ activated, onActivate, reducedMotion }: {
+  activated: boolean; onActivate: () => void; reducedMotion: boolean;
+}) {
   const group = useRef<THREE.Group>(null);
   const shell = useRef<THREE.Mesh>(null);
   const innerShell = useRef<THREE.Mesh>(null);
@@ -48,9 +64,9 @@ function Core() {
   const ringB = useRef<THREE.Mesh>(null);
   const ringC = useRef<THREE.Mesh>(null);
   const pulse = useRef(1);
-  const [activated, setActivated] = useState(false);
 
   useFrame((state, delta) => {
+    if (reducedMotion) return;
     const dt = Math.min(delta, 0.05);
     if (group.current) {
       group.current.rotation.y += dt * (0.1 + state.pointer.x * 0.13);
@@ -67,10 +83,10 @@ function Core() {
 
   return (
     <group ref={group}>
-      <Float speed={0.85} rotationIntensity={0.08} floatIntensity={0.18}>
+      <Float speed={0.85} rotationIntensity={reducedMotion ? 0 : 0.08} floatIntensity={reducedMotion ? 0 : 0.18}>
         <mesh onClick={(event) => {
           event.stopPropagation();
-          setActivated((value) => !value);
+          onActivate();
         }}>
           <icosahedronGeometry args={[1.12, 4]} />
           <meshPhysicalMaterial
@@ -106,9 +122,9 @@ function Core() {
         <torusGeometry args={[2.22, 0.004, 8, 180]} />
         <meshBasicMaterial color="#3d8fe5" transparent opacity={0.34} />
       </mesh>
-      <Satellite radius={1.66} speed={0.34} phase={0.7} color="#d8f2ff" size={0.052} />
-      <Satellite radius={2.02} speed={-0.22} phase={2.1} color="#75bdff" size={0.038} />
-      <Satellite radius={2.26} speed={0.15} phase={4.2} color="#8ce8ff" size={0.026} />
+      <Satellite radius={1.66} speed={0.34} phase={0.7} color="#d8f2ff" size={0.052} reducedMotion={reducedMotion} />
+      <Satellite radius={2.02} speed={-0.22} phase={2.1} color="#75bdff" size={0.038} reducedMotion={reducedMotion} />
+      <Satellite radius={2.26} speed={0.15} phase={4.2} color="#8ce8ff" size={0.026} reducedMotion={reducedMotion} />
       <Text position={[0, -2.58, 0]} fontSize={0.105} letterSpacing={0.2} color="#a6ccef" anchorX="center" anchorY="middle">
         SYED MUHAMMAD ALI NAQVI
       </Text>
@@ -116,7 +132,9 @@ function Core() {
   );
 }
 
-function SceneContents() {
+function SceneContents({ activated, onActivate, reducedMotion }: {
+  activated: boolean; onActivate: () => void; reducedMotion: boolean;
+}) {
   const { size } = useThree();
   const isCompact = size.width < 440;
   const points = useMemo(() => {
@@ -137,9 +155,9 @@ function SceneContents() {
       <pointLight position={[4, 3, 4]} intensity={28} color="#6abaff" />
       <pointLight position={[-4, -2, -3]} intensity={15} color="#1b5ca0" />
       <pointLight position={[0, 4, -2]} intensity={8} color="#8ce8ff" />
-      <Stars radius={55} depth={30} count={isCompact ? 220 : 520} factor={1.8} saturation={0} fade speed={0.18} />
-      <Sparkles count={isCompact ? 16 : 34} scale={6.2} size={1.2} speed={0.14} color="#8bcaff" />
-      <Core />
+      <Stars radius={55} depth={30} count={isCompact ? 220 : 520} factor={1.8} saturation={0} fade speed={reducedMotion ? 0 : 0.18} />
+      <Sparkles count={isCompact ? 16 : 34} scale={6.2} size={1.2} speed={reducedMotion ? 0 : 0.14} color="#8bcaff" />
+      <Core activated={activated} onActivate={onActivate} reducedMotion={reducedMotion} />
       {points.map((point, index) => (
         <mesh key={index} position={point.position}>
           <sphereGeometry args={[point.scale, 7, 7]} />
@@ -150,17 +168,21 @@ function SceneContents() {
   );
 }
 
-export default function DigitalScene() {
+export default function DigitalScene({ activated, onActivate }: {
+  activated: boolean; onActivate: () => void;
+}) {
+  const reducedMotion = useReducedMotionPreference();
+
   return (
     <Canvas
       camera={{ position: [0, 0, 7.15], fov: 42, near: 0.1, far: 100 }}
       dpr={[1, 1.35]}
       gl={{ antialias: false, alpha: true, powerPreference: "low-power", stencil: false }}
       fallback={<SceneFallback />}
-      aria-label="Interactive 3D digital identity. Move or drag to explore; tap the central core to activate it."
+      aria-label="Interactive 3D digital identity. Move or drag to explore; activate the central core using the control below."
     >
       <CameraRig />
-      <SceneContents />
+      <SceneContents activated={activated} onActivate={onActivate} reducedMotion={reducedMotion} />
     </Canvas>
   );
 }

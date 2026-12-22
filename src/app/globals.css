@@ -1,7 +1,7 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-:root{color-scheme:dark;--bg:#050914;--bg-raised:#091426;--bg-panel:rgba(12,26,46,.72);--line:rgba(143,190,255,.16);--line-strong:rgba(116,187,255,.34);--text:#eef6ff;--muted:#8b9bb4;--muted-strong:#b3c5dc;--blue:#54a8ff;--blue-bright:#83c4ff;--ice:#c8e6ff;--cyan:#8ce8ff;--glow-blue:0 0 36px rgba(84,168,255,.2);--shadow-panel:0 22px 70px rgba(0,0,0,.28);--radius-panel:12px;--font-display:var(--font-display),"Arial",sans-serif;--font-body:var(--font-body),"Arial",sans-serif;--content-wide:1240px;--content-reading:1120px;--gutter-mobile:17px;--gutter-tablet:28px;--gutter-desktop:40px;--motion-fast:180ms;--motion-base:280ms;--motion-slow:650ms}
+:root{color-scheme:dark;--bg:#050914;--bg-raised:#091426;--bg-panel:rgba(12,26,46,.72);--line:rgba(143,190,255,.16);--line-strong:rgba(116,187,255,.34);--text:#eef6ff;--muted:#8b9bb4;--muted-strong:#b3c5dc;--blue:#54a8ff;--blue-bright:#83c4ff;--ice:#c8e6ff;--cyan:#8ce8ff;--glow-blue:0 0 36px rgba(84,168,255,.2);--shadow-panel:0 22px 70px rgba(0,0,0,.28);--radius-panel:12px;--content-wide:1240px;--content-reading:1120px;--gutter-mobile:17px;--gutter-tablet:28px;--gutter-desktop:40px;--motion-fast:180ms;--motion-base:280ms;--motion-slow:650ms}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px;background:var(--bg)}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 30%,rgba(22,76,139,.2),transparent 44%),radial-gradient(ellipse at 90% 4%,rgba(35,106,180,.1),transparent 32%),var(--bg);color:#eef6ff;font-family:var(--font-body),Arial,Helvetica,sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}::selection{background:rgba(84,168,255,.35);color:white}
 .site-shell{min-height:100vh;position:relative;isolation:isolate}.site-shell:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.13;background-image:linear-gradient(rgba(139,183,235,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(139,183,235,.08) 1px,transparent 1px);background-size:72px 72px;mask-image:linear-gradient(to bottom,black,transparent 88%)}
 .topbar{width:min(1240px,calc(100% - 56px));margin:auto;height:82px;display:flex;align-items:center;justify-content:space-between;gap:20px;border-bottom:1px solid rgba(143,190,255,.12);position:relative;z-index:10}.brand{display:flex;align-items:center;gap:11px;min-width:0;font-size:11px;letter-spacing:.13em;font-weight:800}.brand-mark{width:34px;height:34px;flex:none;display:grid;place-items:center;border:1px solid rgba(84,168,255,.65);border-radius:10px;color:var(--ice);box-shadow:0 0 22px rgba(84,168,255,.18);font-size:11px}.brand-name{white-space:nowrap}.brand-sub{color:#7189a8;font-weight:400}.nav-links{display:flex;gap:23px;color:#9eacc2;font-size:10px;letter-spacing:.1em;text-transform:uppercase}.nav-links a:hover,.text-link:hover{color:white}.status{color:#9db4cc;font-size:9px;letter-spacing:.1em;display:flex;align-items:center;gap:8px;white-space:nowrap}.status-dot{width:7px;height:7px;background:#67e8b2;border-radius:50%;box-shadow:0 0 12px #67e8b2}.mobile-nav{display:none}
@@ -18,6 +18,16 @@
 
 
 /* Phase 02 — typography and design-token foundation */
-h1,h2,h3,h4,.brand-name,.eyebrow,.section-kicker{font-family:var(--font-display),Arial,sans-serif}
+body{--display-face:var(--font-display),Arial,sans-serif;--body-face:var(--font-body),Arial,sans-serif;font-family:var(--body-face)}
+h1,h2,h3,h4,.brand-name,.eyebrow,.section-kicker{font-family:var(--display-face)}
 :focus-visible{outline:2px solid var(--blue-bright);outline-offset:4px}
 ::selection{background:rgba(84,168,255,.42);color:#fff}
+
+
+/* Phase 03 — responsive 3D canvas behavior */
+.scene-wrap{isolation:isolate;overflow:visible}
+.scene-wrap canvas{display:block;width:100%;height:100%;touch-action:pan-y;outline:none}
+.scene-label{pointer-events:none;text-align:center}
+.button-primary,.button-ghost,.mobile-nav summary,.mobile-nav nav a{min-height:44px}
+@media(max-width:720px){.scene-wrap{height:min(84vw,340px);min-height:260px}.scene-wrap canvas{touch-action:pan-y}}
+@media(prefers-reduced-motion:reduce){.scene-wrap:after{filter:none;opacity:.55}}

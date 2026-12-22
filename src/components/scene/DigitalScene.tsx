@@ -1,55 +1,166 @@
 "use client";
 
-import { Canvas, useFrame } from "@react-three/fiber";
-import { Float, Stars, Sparkles, Text } from "@react-three/drei";
-import { useMemo, useRef } from "react";
+import { Canvas, useFrame, useThree } from "@react-three/fiber";
+import { Float, Sparkles, Stars, Text } from "@react-three/drei";
+import { useEffect, useMemo, useRef, useState } from "react";
 import * as THREE from "three";
+import SceneFallback from "./SceneFallback";
+
+function CameraRig() {
+  const { camera, size } = useThree();
+
+  useEffect(() => {
+    const aspect = size.width / Math.max(size.height, 1);
+    camera.position.set(0, 0, aspect < 0.72 ? 8.7 : aspect < 1.05 ? 7.9 : 7.15);
+    camera.lookAt(0, 0, 0);
+    camera.updateProjectionMatrix();
+  }, [camera, size.width, size.height]);
+
+  return null;
+}
+
+function Satellite({ radius, speed, phase, color, size }: {
+  radius: number; speed: number; phase: number; color: string; size: number;
+}) {
+  const orbit = useRef<THREE.Group>(null);
+  useFrame((_, delta) => {
+    if (orbit.current) orbit.current.rotation.y += Math.min(delta, 0.05) * speed;
+  });
+  return (
+    <group ref={orbit} rotation={[0.45 + phase * 0.12, phase, 0.3]}>
+      <mesh position={[radius, 0, 0]}>
+        <sphereGeometry args={[size, 18, 18]} />
+        <meshStandardMaterial color={color} emissive={color} emissiveIntensity={1.6} metalness={0.35} roughness={0.22} />
+      </mesh>
+      <mesh position={[radius, 0, 0]} scale={2.2}>
+        <sphereGeometry args={[size, 12, 12]} />
+        <meshBasicMaterial color={color} transparent opacity={0.1} />
+      </mesh>
+    </group>
+  );
+}
 
 function Core() {
   const group = useRef<THREE.Group>(null);
   const shell = useRef<THREE.Mesh>(null);
+  const innerShell = useRef<THREE.Mesh>(null);
   const ringA = useRef<THREE.Mesh>(null);
   const ringB = useRef<THREE.Mesh>(null);
+  const ringC = useRef<THREE.Mesh>(null);
+  const pulse = useRef(1);
+  const [activated, setActivated] = useState(false);
+
   useFrame((state, delta) => {
+    const dt = Math.min(delta, 0.05);
     if (group.current) {
-      group.current.rotation.y += delta * 0.11 + state.pointer.x * delta * 0.08;
-      group.current.rotation.x = THREE.MathUtils.lerp(group.current.rotation.x, state.pointer.y * 0.12, 0.025);
+      group.current.rotation.y += dt * (0.1 + state.pointer.x * 0.13);
+      group.current.rotation.x = THREE.MathUtils.damp(group.current.rotation.x, state.pointer.y * 0.2, 2.2, dt);
+      pulse.current = THREE.MathUtils.damp(pulse.current, activated ? 1.105 : 1, 3.5, dt);
+      group.current.scale.setScalar(pulse.current);
     }
-    if (shell.current) shell.current.rotation.y -= delta * 0.2;
-    if (ringA.current) ringA.current.rotation.z += delta * 0.13;
-    if (ringB.current) ringB.current.rotation.x -= delta * 0.09;
+    if (shell.current) shell.current.rotation.y -= dt * 0.19;
+    if (innerShell.current) innerShell.current.rotation.x += dt * 0.16;
+    if (ringA.current) ringA.current.rotation.z += dt * 0.12;
+    if (ringB.current) ringB.current.rotation.x -= dt * 0.085;
+    if (ringC.current) ringC.current.rotation.y += dt * 0.055;
   });
-  return <group ref={group}>
-    <Float speed={1.1} rotationIntensity={0.12} floatIntensity={0.22}>
-      <mesh><icosahedronGeometry args={[1.12, 4]}/><meshPhysicalMaterial color="#4d9fe9" metalness={0.78} roughness={0.16} transmission={0.12} thickness={0.9} clearcoat={1} emissive="#0a3970" emissiveIntensity={0.55}/></mesh>
-      <mesh ref={shell} scale={1.012}><icosahedronGeometry args={[1.12, 2]}/><meshBasicMaterial color="#b9e3ff" wireframe transparent opacity={0.22}/></mesh>
-      <mesh scale={0.7}><icosahedronGeometry args={[1.12, 1]}/><meshBasicMaterial color="#d7efff" wireframe transparent opacity={0.16}/></mesh>
-    </Float>
-    <mesh ref={ringA} rotation={[1.12,0.2,0.3]}><torusGeometry args={[1.65,0.009,10,180]}/><meshBasicMaterial color="#65b8ff" transparent opacity={0.78}/></mesh>
-    <mesh ref={ringB} rotation={[0.3,1.1,0.7]}><torusGeometry args={[1.96,0.006,8,180]}/><meshBasicMaterial color="#b7dcff" transparent opacity={0.4}/></mesh>
-    <mesh rotation={[0.8,0.2,0]}><torusGeometry args={[2.25,0.004,8,180]}/><meshBasicMaterial color="#3d8fe5" transparent opacity={0.32}/></mesh>
-    <mesh position={[1.68,0.22,0.12]}><sphereGeometry args={[0.055,16,16]}/><meshBasicMaterial color="#d8f2ff"/></mesh>
-    <mesh position={[-1.35,-1.05,0.6]}><sphereGeometry args={[0.04,12,12]}/><meshBasicMaterial color="#75bdff"/></mesh>
-    <Text position={[0,-2.65,0]} fontSize={0.105} letterSpacing={0.22} color="#91bce5" anchorX="center">SYED MUHAMMAD ALI NAQVI</Text>
-  </group>;
+
+  return (
+    <group ref={group}>
+      <Float speed={0.85} rotationIntensity={0.08} floatIntensity={0.18}>
+        <mesh onClick={(event) => {
+          event.stopPropagation();
+          setActivated((value) => !value);
+        }}>
+          <icosahedronGeometry args={[1.12, 4]} />
+          <meshPhysicalMaterial
+            color={activated ? "#76c8ff" : "#4d9fe9"}
+            metalness={0.72}
+            roughness={0.19}
+            transmission={0.08}
+            thickness={0.8}
+            clearcoat={1}
+            clearcoatRoughness={0.12}
+            emissive={activated ? "#145a9a" : "#0a3970"}
+            emissiveIntensity={activated ? 0.9 : 0.5}
+          />
+        </mesh>
+        <mesh ref={shell} scale={1.012}>
+          <icosahedronGeometry args={[1.12, 2]} />
+          <meshBasicMaterial color="#b9e3ff" wireframe transparent opacity={0.25} />
+        </mesh>
+        <mesh ref={innerShell} scale={0.69}>
+          <icosahedronGeometry args={[1.12, 1]} />
+          <meshBasicMaterial color="#d7efff" wireframe transparent opacity={0.2} />
+        </mesh>
+      </Float>
+      <mesh ref={ringA} rotation={[1.12, 0.2, 0.3]}>
+        <torusGeometry args={[1.63, 0.009, 10, 180]} />
+        <meshBasicMaterial color="#65b8ff" transparent opacity={0.82} />
+      </mesh>
+      <mesh ref={ringB} rotation={[0.3, 1.1, 0.7]}>
+        <torusGeometry args={[1.94, 0.006, 8, 180]} />
+        <meshBasicMaterial color="#b7dcff" transparent opacity={0.48} />
+      </mesh>
+      <mesh ref={ringC} rotation={[0.8, 0.2, 0]}>
+        <torusGeometry args={[2.22, 0.004, 8, 180]} />
+        <meshBasicMaterial color="#3d8fe5" transparent opacity={0.34} />
+      </mesh>
+      <Satellite radius={1.66} speed={0.34} phase={0.7} color="#d8f2ff" size={0.052} />
+      <Satellite radius={2.02} speed={-0.22} phase={2.1} color="#75bdff" size={0.038} />
+      <Satellite radius={2.26} speed={0.15} phase={4.2} color="#8ce8ff" size={0.026} />
+      <Text position={[0, -2.58, 0]} fontSize={0.105} letterSpacing={0.2} color="#a6ccef" anchorX="center" anchorY="middle">
+        SYED MUHAMMAD ALI NAQVI
+      </Text>
+    </group>
+  );
 }
 
 function SceneContents() {
-  const points = useMemo(() => Array.from({length:48},(_,i)=>({
-    position:[Math.sin(i*12.989)*(2.7+(i%4)*0.4),Math.cos(i*7.231)*(2.4+(i%5)*0.3),Math.sin(i*3.117)*2] as [number,number,number],
-    scale:0.014+(i%4)*0.007,
-  })),[]);
-  return <>
-    <ambientLight intensity={0.52}/><pointLight position={[4,3,4]} intensity={32} color="#6abaff"/><pointLight position={[-4,-2,-3]} intensity={18} color="#1b5ca0"/>
-    <Stars radius={65} depth={32} count={520} factor={2} saturation={0} fade speed={0.25}/>
-    <Sparkles count={34} scale={6.5} size={1.35} speed={0.18} color="#8bcaff"/>
-    <Core/>
-    {points.map((point,i)=><mesh key={i} position={point.position}><sphereGeometry args={[point.scale,7,7]}/><meshBasicMaterial color={i%5===0?"#d8efff":"#4c9eea"} transparent opacity={0.72}/></mesh>)}
-  </>;
+  const { size } = useThree();
+  const isCompact = size.width < 700;
+  const points = useMemo(() => {
+    const count = isCompact ? 24 : 48;
+    return Array.from({ length: count }, (_, i) => ({
+      position: [
+        Math.sin(i * 12.989) * (2.7 + (i % 4) * 0.4),
+        Math.cos(i * 7.231) * (2.4 + (i % 5) * 0.3),
+        Math.sin(i * 3.117) * 2,
+      ] as [number, number, number],
+      scale: 0.014 + (i % 4) * 0.007,
+    }));
+  }, [isCompact]);
+
+  return (
+    <>
+      <ambientLight intensity={0.48} />
+      <pointLight position={[4, 3, 4]} intensity={28} color="#6abaff" />
+      <pointLight position={[-4, -2, -3]} intensity={15} color="#1b5ca0" />
+      <pointLight position={[0, 4, -2]} intensity={8} color="#8ce8ff" />
+      <Stars radius={55} depth={30} count={isCompact ? 220 : 520} factor={1.8} saturation={0} fade speed={0.18} />
+      <Sparkles count={isCompact ? 16 : 34} scale={6.2} size={1.2} speed={0.14} color="#8bcaff" />
+      <Core />
+      {points.map((point, index) => (
+        <mesh key={index} position={point.position}>
+          <sphereGeometry args={[point.scale, 7, 7]} />
+          <meshBasicMaterial color={index % 5 === 0 ? "#d8efff" : "#4c9eea"} transparent opacity={0.72} />
+        </mesh>
+      ))}
+    </>
+  );
 }
 
 export default function DigitalScene() {
-  return <Canvas camera={{position:[0,0,7.1],fov:42}} dpr={[1,1.25]} gl={{antialias:false,alpha:true,powerPreference:"low-power"}} fallback={<div className="scene-fallback"><div className="core-fallback"><div className="core-symbol">AN</div></div></div>}>
-    <SceneContents/>
-  </Canvas>;
+  return (
+    <Canvas
+      camera={{ position: [0, 0, 7.15], fov: 42, near: 0.1, far: 100 }}
+      dpr={[1, 1.35]}
+      gl={{ antialias: false, alpha: true, powerPreference: "low-power", stencil: false }}
+      fallback={<SceneFallback />}
+      aria-label="Interactive 3D digital identity. Move or drag to explore; tap the central core to activate it."
+    >
+      <CameraRig />
+      <SceneContents />
+    </Canvas>
+  );
 }

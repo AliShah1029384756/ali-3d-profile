@@ -118,7 +118,7 @@ function Core() {
 
 function SceneContents() {
   const { size } = useThree();
-  const isCompact = size.width < 700;
+  const isCompact = size.width < 440;
   const points = useMemo(() => {
     const count = isCompact ? 24 : 48;
     return Array.from({ length: count }, (_, i) => ({

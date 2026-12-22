@@ -55,3 +55,10 @@ src/app/layout.tsx
 - Mobile is the primary experience and primary QA target.
 - The real profile photograph is intentionally deferred to the final identity phase.
 - Other repositories and deployed websites are outside this project's scope.
+
+
+## Phase 04 scene composition
+- The central core is surrounded by two low-opacity additive atmospheric shells.
+- Five orbital paths create depth through varied radii and planes, including a partial arc.
+- Three satellites sit on distinct orbital radii; all continuous orbital motion is disabled when reduced motion is requested.
+- Keep scene geometry in the client-only React Three Fiber canvas; semantic activation remains in the DOM via SceneLoader.

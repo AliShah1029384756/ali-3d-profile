@@ -13,7 +13,7 @@ function CameraRig() {
     const aspect = size.width / Math.max(size.height, 1);
     camera.position.set(0, 0, aspect < 0.72 ? 8.7 : aspect < 1.05 ? 7.9 : 7.15);
     camera.lookAt(0, 0, 0);
-    camera.updateProjectionMatrix();
+    (camera as THREE.PerspectiveCamera).updateProjectionMatrix();
   }, [camera, size.width, size.height]);
 
   return null;

@@ -37,6 +37,8 @@ src/app/layout.tsx
 - Frame delta is clamped for stable motion after frame drops; renderer DPR is capped and low-power preference is retained.
 - Scene code is dynamically loaded on the client; a styled DOM/CSS fallback is available while loading or when WebGL is unavailable.
 - Mobile canvas uses vertical page-scroll touch behavior while allowing horizontal pointer interaction.
+- The scene subscribes to the operating-system reduced-motion preference and stops continuous motion when requested.
+- A visually hidden-until-focused semantic button exposes core activation to keyboard and assistive-technology users; the scene wrapper is an interactive group rather than a static image.
 
 ## Target architecture principles
 1. Keep the 3D experience isolated into reusable client components under `src/components/scene/`.

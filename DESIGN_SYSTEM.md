@@ -89,3 +89,13 @@ No temporary/generated face is to be presented as the user's real portrait. Add 
 - [ ] Motion timing and reduced-motion behavior finalized.
 - [ ] Hero composition rules specified for mobile portrait, mobile landscape and desktop.
 - [ ] Accessibility and touch interaction rules documented.
+
+
+## Scene-specific visual decisions
+- Core material: cool metallic blue with controlled emissive light and a subtle translucent quality.
+- Geometry: layered icosahedral structure with a bright wireframe shell and a smaller inner wireframe.
+- Orbital system: three rings with different radii, planes, opacity and angular speeds; three small satellites provide depth cues.
+- Lighting: cool key light, restrained blue fill and a soft cyan rim source.
+- Interaction: pointer movement gently changes core orientation; tap/click activates a smooth pulse and brighter material state.
+- Loading fallback: a CSS-rendered geometric core with orbital ellipses, so the hero still has a designed focal point before WebGL is ready or when it is unavailable.
+- Mobile adaptation: camera pulls back on narrow portrait ratios; stars, sparkles and decorative points reduce on compact viewports.

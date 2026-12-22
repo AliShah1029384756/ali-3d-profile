@@ -161,6 +161,7 @@ function SceneContents({ activated, onActivate, reducedMotion }: {
 }) {
   const { size } = useThree();
   const isCompact = size.width < 440;
+  const pointField = useRef<THREE.InstancedMesh>(null);
   const points = useMemo(() => {
     const count = isCompact ? 24 : 48;
     return Array.from({ length: count }, (_, i) => ({
@@ -173,6 +174,21 @@ function SceneContents({ activated, onActivate, reducedMotion }: {
     }));
   }, [isCompact]);
 
+  useEffect(() => {
+    const field = pointField.current;
+    if (!field) return;
+    const transform = new THREE.Object3D();
+    points.forEach((point, index) => {
+      transform.position.set(...point.position);
+      transform.scale.setScalar(point.scale);
+      transform.updateMatrix();
+      field.setMatrixAt(index, transform.matrix);
+      field.setColorAt(index, new THREE.Color(index % 5 === 0 ? "#d8efff" : "#4c9eea"));
+    });
+    field.instanceMatrix.needsUpdate = true;
+    if (field.instanceColor) field.instanceColor.needsUpdate = true;
+  }, [points]);
+
   return (
     <>
       <ambientLight intensity={0.48} />
@@ -182,12 +198,10 @@ function SceneContents({ activated, onActivate, reducedMotion }: {
       <Stars radius={55} depth={30} count={isCompact ? 220 : 520} factor={1.8} saturation={0} fade speed={reducedMotion ? 0 : 0.18} />
       <Sparkles count={isCompact ? 16 : 34} scale={6.2} size={1.2} speed={reducedMotion ? 0 : 0.14} color="#8bcaff" />
       <Core activated={activated} onActivate={onActivate} reducedMotion={reducedMotion} />
-      {points.map((point, index) => (
-        <mesh key={index} position={point.position}>
-          <sphereGeometry args={[point.scale, 7, 7]} />
-          <meshBasicMaterial color={index % 5 === 0 ? "#d8efff" : "#4c9eea"} transparent opacity={0.72} />
-        </mesh>
-      ))}
+      <instancedMesh ref={pointField} args={[undefined, undefined, points.length]}>
+        <sphereGeometry args={[1, 7, 7]} />
+        <meshBasicMaterial vertexColors transparent opacity={0.72} />
+      </instancedMesh>
     </>
   );
 }

@@ -36,6 +36,13 @@
 - Existing page has profile sections and a basic rotating geometric core with orbital rings.
 - This is a foundation only; the full interactive 3D experience is **not complete**.
 - Phase 01 Foundation & audit: **COMPLETE (repository/deployment baseline)**. GitHub source audit and production build/type-check evidence are recorded. Static mobile review is complete; real-device visual/performance QA remains scheduled for Phase 10. The social-preview image is not configured yet and is scheduled for Phase 11.
+- Phase 02 Visual identity: **IN PROGRESS**. Semantic visual tokens and optimized Space Grotesk / Inter typography have been implemented. Final responsive composition, 3D material/lighting and motion QA remain.
+
+## Phase 02 current progress
+- Implemented semantic color, surface, border, text, glow, shadow, radius, layout, gutter and motion CSS tokens in `src/app/globals.css`.
+- Added optimized display typography (Space Grotesk) and body typography (Inter) through `next/font`.
+- Added consistent heading font assignment and visible keyboard focus styling.
+- Remaining: verify the production build/font delivery, finalize scene lighting/material rules, refine responsive hero composition, and validate reduced-motion/touch interactions.
 
 ## Phase 01 audit results
 - Repository: public GitHub repo, default branch `main`; Vercel project linked to this repo.

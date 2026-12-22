@@ -99,3 +99,12 @@ No temporary/generated face is to be presented as the user's real portrait. Add 
 - Interaction: pointer movement gently changes core orientation; tap/click activates a smooth pulse and brighter material state.
 - Loading fallback: a CSS-rendered geometric core with orbital ellipses, so the hero still has a designed focal point before WebGL is ready or when it is unavailable.
 - Mobile adaptation: camera pulls back on narrow portrait ratios; stars, sparkles and decorative points reduce on compact viewports.
+
+
+## Phase 04 — Digital universe construction
+- The identity core should read as a luminous engineered object, not a flat glowing sphere.
+- Atmospheric shells use very low-opacity additive blue light to create depth without obscuring the core.
+- Five orbital layers use varied radii, orientations and restrained opacity; one partial arc adds a deliberate visual break.
+- Satellite objects are slightly larger and spaced across the orbital system to make depth legible at hero scale.
+- Keep the name label inside the camera's lower safe area; avoid letting orbital geometry compete with hero copy.
+- Mobile quality remains adaptive, and reduced-motion mode must retain a static, understandable composition.

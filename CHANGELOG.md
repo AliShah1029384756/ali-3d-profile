@@ -46,3 +46,5 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Added a designed CSS fallback for scene loading and unavailable WebGL.
 - Added mobile canvas touch behavior that preserves vertical page scrolling.
 - Build/deployment verification for these latest code changes is pending; do not call this release-ready yet.
+
+- Tuned the compact 3D quality breakpoint to the scene viewport width so a narrow desktop scene column is not unnecessarily treated as a phone-sized canvas.

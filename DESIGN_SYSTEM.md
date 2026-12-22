@@ -82,9 +82,9 @@ No temporary/generated face is to be presented as the user's real portrait. Add 
 - 3D canvas must not obscure navigation or intercept scrolling/taps intended for DOM controls.
 - Keep a semantic DOM representation of all essential profile content.
 ### Phase 02 completion checklist
-- [ ] Final palette and semantic color tokens approved in code/docs.
-- [ ] Display/body typography selected with performance and licensing considered.
-- [ ] Spacing, container and responsive rules finalized.
+- [x] Final palette and semantic color tokens approved in code/docs.
+- [x] Display/body typography selected (Space Grotesk + Inter via next/font optimization).
+- [x] Spacing, container and responsive rules documented; implementation refinement remains.
 - [ ] 3D material, lighting and depth language finalized.
 - [ ] Motion timing and reduced-motion behavior finalized.
 - [ ] Hero composition rules specified for mobile portrait, mobile landscape and desktop.

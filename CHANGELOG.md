@@ -48,3 +48,12 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Build/deployment verification for these latest code changes is pending; do not call this release-ready yet.
 
 - Tuned the compact 3D quality breakpoint to the scene viewport width so a narrow desktop scene column is not unnecessarily treated as a phone-sized canvas.
+
+
+## 2026-12-22 — Phase 03 accessibility and deployment QA
+- Confirmed the production deployment for commit dfb3f80 reached READY.
+- Vercel build output confirmed successful Next.js compilation, lint/type validation and static page generation.
+- Added runtime prefers-reduced-motion handling for the 3D scene; continuous core, orbit, star and sparkle motion stops when reduced motion is requested.
+- Added a keyboard-focusable semantic control for activating/deactivating the central core.
+- Changed the scene wrapper semantics from a static image role to an interactive group.
+- Actual-device mobile testing and WebGL-disabled fallback testing remain outstanding.

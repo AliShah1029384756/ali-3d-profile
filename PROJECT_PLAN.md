@@ -46,7 +46,10 @@
 - Reduced stars, sparkles and decorative points on compact viewports.
 - Clamped frame delta to reduce motion jumps after frame drops.
 - Added clear touch/pointer interaction guidance and a styled CSS fallback.
-- Remaining: verify the current production build, test WebGL fallback and reduced-motion behavior, and tune performance on an actual low-end mobile device.
+- [x] Latest production deployment reached READY; Next.js compilation, lint/type validation and static page generation completed.
+- [x] Added live prefers-reduced-motion handling that stops scene motion while preserving core activation.
+- [x] Added a keyboard-focusable activation control for the 3D core and changed the wrapper from an image role to an interactive group.
+- Remaining: manually verify the live experience on a real mobile device, test WebGL-disabled fallback and tune performance on an actual low-end phone.
 
 ## Phase 02 current progress
 - Implemented semantic color, surface, border, text, glow, shadow, radius, layout, gutter and motion CSS tokens in `src/app/globals.css`.

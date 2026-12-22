@@ -10,12 +10,16 @@ const DigitalScene = dynamic(() => import("./DigitalScene"), {
 
 export default function SceneLoader() {
   return (
-    <div className="scene-wrap">
+    <div
+      className="scene-wrap"
+      role="img"
+      aria-label="Interactive digital identity scene. Move or drag to explore the orbiting core, and tap the central object to activate it."
+    >
       <SceneFallback />
-      <div style={{ position: "absolute", inset: 0 }}>
+      <div className="scene-canvas-layer">
         <DigitalScene />
       </div>
-      <div className="scene-label">A digital universe in motion</div>
+      <div className="scene-label">DRAG TO EXPLORE · TAP THE CORE TO ACTIVATE</div>
     </div>
   );
 }

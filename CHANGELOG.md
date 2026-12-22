@@ -65,3 +65,10 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Increased satellite scale and orbital radii for clearer depth and spatial hierarchy.
 - Adjusted the identity label position to keep it within the camera composition.
 - Phase 04 remains in progress pending responsive framing and mobile performance verification.
+
+
+## 2026-12-22 — Phase 04 point-field optimization
+- Replaced individually rendered decorative point meshes with one InstancedMesh.
+- Preserved deterministic positions, per-point scale and the alternating ice-blue/electric-blue palette.
+- Kept the compact viewport's lower point count.
+- This is a source-level rendering optimization; actual device frame-rate impact still requires real-phone testing.

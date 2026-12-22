@@ -44,7 +44,8 @@
 - Added two additional orbital paths, including a partial arc, and refined the orbital system into five distinct layers.
 - Increased satellite scale and orbital radii to improve depth and spatial readability.
 - Repositioned the identity label to preserve the composition's lower safe area.
-- Remaining: validate camera framing on portrait/landscape/desktop, refine the background depth field and interaction feel, and verify mobile performance after deployment.
+- [x] Converted the decorative point field from dozens of individual meshes to one instanced mesh, preserving per-point position, scale and color while reducing draw-call overhead.
+- Remaining: validate camera framing on portrait/landscape/desktop, refine background atmosphere and interaction feel, and verify mobile performance after deployment.
 
 ## Phase 03 current progress
 - Added aspect-ratio-aware camera distance for portrait, compact and wide viewports.

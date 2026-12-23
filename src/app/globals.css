@@ -538,3 +538,5 @@ body {
   .mobile-nav-toggle,
   .mobile-nav-panel a { transition: none; }
 }
+
+.mobile-nav-panel[hidden] { display: none; }

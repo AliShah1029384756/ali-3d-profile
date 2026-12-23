@@ -33,8 +33,8 @@ function CameraRig() {
   return null;
 }
 
-function Satellite({ radius, speed, phase, color, size, reducedMotion }: {
-  radius: number; speed: number; phase: number; color: string; size: number; reducedMotion: boolean;
+function Satellite({ radius, speed, phase, color, size, reducedMotion, compact }: {
+  radius: number; speed: number; phase: number; color: string; size: number; reducedMotion: boolean; compact: boolean;
 }) {
   const orbit = useRef<THREE.Group>(null);
   useFrame((_, delta) => {
@@ -43,7 +43,7 @@ function Satellite({ radius, speed, phase, color, size, reducedMotion }: {
   return (
     <group ref={orbit} rotation={[0.45 + phase * 0.12, phase, 0.3]}>
       <mesh position={[radius, 0, 0]}>
-        <sphereGeometry args={[size, 18, 18]} />
+        <sphereGeometry args={[size, compact ? 12 : 18, compact ? 12 : 18]} />
         <meshStandardMaterial color={color} emissive={color} emissiveIntensity={1.6} metalness={0.35} roughness={0.22} />
       </mesh>
       <mesh position={[radius, 0, 0]} scale={2.2}>
@@ -54,8 +54,8 @@ function Satellite({ radius, speed, phase, color, size, reducedMotion }: {
   );
 }
 
-function Core({ activated, onActivate, reducedMotion }: {
-  activated: boolean; onActivate: () => void; reducedMotion: boolean;
+function Core({ activated, onActivate, reducedMotion, compact }: {
+  activated: boolean; onActivate: () => void; reducedMotion: boolean; compact: boolean;
 }) {
   const group = useRef<THREE.Group>(null);
   const shell = useRef<THREE.Mesh>(null);
@@ -100,7 +100,7 @@ function Core({ activated, onActivate, reducedMotion }: {
           event.stopPropagation();
           onActivate();
         }}>
-          <icosahedronGeometry args={[1.28, 4]} />
+          <icosahedronGeometry args={[1.28, compact ? 3 : 4]} />
           <meshPhysicalMaterial
             color={activated ? "#76c8ff" : "#4d9fe9"}
             metalness={0.72}
@@ -123,32 +123,32 @@ function Core({ activated, onActivate, reducedMotion }: {
         </mesh>
       </Float>
       <mesh ref={ringA} rotation={[1.12, 0.2, 0.3]}>
-        <torusGeometry args={[1.63, 0.009, 10, 180]} />
+        <torusGeometry args={[1.63, 0.009, 8, compact ? 112 : 180]} />
         <meshBasicMaterial color="#65b8ff" transparent opacity={0.82} />
       </mesh>
       <mesh ref={ringB} rotation={[0.3, 1.1, 0.7]}>
-        <torusGeometry args={[1.94, 0.006, 8, 180]} />
+        <torusGeometry args={[1.94, 0.006, 7, compact ? 112 : 180]} />
         <meshBasicMaterial color="#b7dcff" transparent opacity={0.48} />
       </mesh>
       <mesh ref={ringC} rotation={[0.8, 0.2, 0]}>
-        <torusGeometry args={[2.22, 0.004, 8, 180]} />
+        <torusGeometry args={[2.22, 0.004, 7, compact ? 112 : 180]} />
         <meshBasicMaterial color="#3d8fe5" transparent opacity={0.34} />
       </mesh>
       <mesh ref={ringD} rotation={[1.38, 0.5, 0.18]}>
-        <torusGeometry args={[2.52, 0.005, 8, 220]} />
+        <torusGeometry args={[2.52, 0.005, 7, compact ? 140 : 220]} />
         <meshBasicMaterial color="#72c7ff" transparent opacity={0.32} />
       </mesh>
       <mesh ref={ringE} rotation={[0.18, 1.22, 0.92]}>
-        <torusGeometry args={[2.72, 0.003, 8, 220, Math.PI * 1.42]} />
+        <torusGeometry args={[2.72, 0.003, 7, compact ? 140 : 220, Math.PI * 1.42]} />
         <meshBasicMaterial color="#b4e4ff" transparent opacity={0.26} />
       </mesh>
       <mesh rotation={[0.2, 0.5, 0.8]}>
         <torusGeometry args={[1.48, 0.018, 8, 160]} />
         <meshBasicMaterial color="#70c9ff" transparent opacity={0.2} />
       </mesh>
-      <Satellite radius={1.82} speed={0.34} phase={0.7} color="#d8f2ff" size={0.064} reducedMotion={reducedMotion} />
-      <Satellite radius={2.28} speed={-0.22} phase={2.1} color="#75bdff" size={0.047} reducedMotion={reducedMotion} />
-      <Satellite radius={2.62} speed={0.15} phase={4.2} color="#8ce8ff" size={0.034} reducedMotion={reducedMotion} />
+      <Satellite radius={1.82} speed={0.34} phase={0.7} color="#d8f2ff" size={0.064} reducedMotion={reducedMotion} compact={compact} />
+      <Satellite radius={2.28} speed={-0.22} phase={2.1} color="#75bdff" size={0.047} reducedMotion={reducedMotion} compact={compact} />
+      <Satellite radius={2.62} speed={0.15} phase={4.2} color="#8ce8ff" size={0.034} reducedMotion={reducedMotion} compact={compact} />
       <Text position={[0, -2.72, 0]} fontSize={0.105} letterSpacing={0.2} color="#a6ccef" anchorX="center" anchorY="middle">
         SYED MUHAMMAD ALI NAQVI
       </Text>
@@ -197,7 +197,7 @@ function SceneContents({ activated, onActivate, reducedMotion }: {
       <pointLight position={[0, 4, -2]} intensity={8} color="#8ce8ff" />
       <Stars radius={55} depth={30} count={isCompact ? 220 : 520} factor={1.8} saturation={0} fade speed={reducedMotion ? 0 : 0.18} />
       <Sparkles count={isCompact ? 16 : 34} scale={6.2} size={1.2} speed={reducedMotion ? 0 : 0.14} color="#8bcaff" />
-      <Core activated={activated} onActivate={onActivate} reducedMotion={reducedMotion} />
+      <Core activated={activated} onActivate={onActivate} reducedMotion={reducedMotion} compact={isCompact} />
       <instancedMesh ref={pointField} args={[undefined, undefined, points.length]}>
         <sphereGeometry args={[1, 7, 7]} />
         <meshBasicMaterial vertexColors transparent opacity={0.72} />

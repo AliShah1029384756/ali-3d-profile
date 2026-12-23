@@ -5,7 +5,7 @@ import MobileNav from "@/components/MobileNav";
 const journey = [
   { date: "2022 — 2026", category: "EDUCATION", title: "BS Computer Science", place: "FAST-NUCES", detail: "Completed a Bachelor of Science in Computer Science, building a foundation in computing, software development, and practical problem-solving." },
   { date: "AUG 2022 — PRESENT", category: "TEACHING & SERVICE", status: "ONGOING", title: "Educator & Hostel Warden", place: "Al-Bi’that Boys School & College", detail: "Teaching computer science and supporting students across the school, college, and hostel environment.", ongoing: true },
-  { date: "JUN — AUG 2026", category: "PROFESSIONAL EXPERIENCE", title: "Digital Marketing Intern", place: "Atlas Honda Cars (Pakistan) Ltd.", detail: "Completed a digital marketing internship with the head-office team in Lahore." },
+  { date: "27 JUN — 7 AUG 2026", category: "PROFESSIONAL EXPERIENCE", title: "Digital Marketing Intern", place: "Atlas Honda Cars (Pakistan) Ltd.", detail: "Completed a digital marketing internship supporting motorcycle-related work with the head-office team in Lahore." },
 ];
 
 const skills = [
@@ -52,7 +52,7 @@ export default function Home() {
             <a className="button-primary" href="#projects">Explore selected work <ArrowUpRight size={15}/></a>
             <a className="button-ghost" href="https://www.linkedin.com/in/syed-muhammad-ali-naqvi-1a9576331/" target="_blank" rel="noreferrer">Connect on LinkedIn <ArrowUpRight size={15}/></a>
           </div>
-          <div className="hero-meta"><div className="meta-item"><strong>FAST-NUCES</strong><span>BSCS Graduate</span></div><div className="meta-item"><strong>PAKISTAN</strong><span>Based in</span></div><div className="meta-item"><strong>2022 — PRESENT</strong><span>Teaching experience</span></div></div>
+          <div className="hero-meta" aria-label="Professional background"><div className="meta-item"><strong>FAST-NUCES</strong><span>BS Computer Science · 2022–2026</span></div><div className="meta-item"><strong>AL-BI’THAT</strong><span>Teaching &amp; hostel service · 2022–present</span></div><div className="meta-item"><strong>ATLAS HONDA</strong><span>Digital marketing internship · 2026</span></div></div>
         </div>
         <SceneLoader />
         <a className="scroll-cue" href="#identity"><span>SCROLL TO EXPLORE</span><ArrowDown size={14}/></a>

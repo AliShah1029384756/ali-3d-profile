@@ -680,3 +680,61 @@ body {
   .timeline-content h3 { font-size: 17px; }
   .timeline-content p { font-size: 11px; line-height: 1.75; }
 }
+
+
+/* Phase 10 — distinguish the featured learning platform from the wider project index. */
+.project-grid { align-items: stretch; }
+.project-card {
+  min-width: 0;
+  min-height: 218px;
+  padding: 23px;
+}
+.project-card-featured {
+  grid-column: span 2;
+  min-height: 238px;
+  padding: 28px 30px;
+  border-color: rgba(110,180,245,.28);
+  background:
+    radial-gradient(ellipse at 92% 8%, rgba(67,139,207,.13), transparent 42%),
+    linear-gradient(145deg, rgba(17,42,69,.78), rgba(7,15,28,.58));
+  box-shadow: inset 0 1px rgba(255,255,255,.055), 0 16px 40px rgba(0,0,0,.12);
+}
+.project-card-featured .project-number {
+  color: #d2eaff;
+  font-size: 16px;
+}
+.project-card-featured .project-label { color: #a8d3fa; }
+.project-card-featured small { font-size: 9px; letter-spacing: .16em; }
+.project-card-featured h3 {
+  margin-top: 7px;
+  font-size: clamp(23px, 3vw, 31px);
+  letter-spacing: -.04em;
+}
+.project-card-featured p {
+  max-width: 52ch;
+  font-size: 13px;
+  line-height: 1.85;
+}
+.project-feature-note {
+  display: inline-flex;
+  align-self: flex-start;
+  margin-top: auto;
+  padding-top: 18px;
+  color: #8fbde7;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: .15em;
+}
+@media (min-width: 721px) and (max-width: 980px) {
+  .project-card-featured { grid-column: span 2; }
+}
+@media (max-width: 720px) {
+  .project-card { min-height: 0; }
+  .project-card-featured {
+    grid-column: auto;
+    padding: 23px 21px;
+  }
+  .project-card-featured h3 { font-size: 25px; }
+  .project-card-featured p { font-size: 12px; }
+  .project-feature-note { font-size: 7px; letter-spacing: .11em; }
+}

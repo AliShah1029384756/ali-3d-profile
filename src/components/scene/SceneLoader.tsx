@@ -21,16 +21,9 @@ export default function SceneLoader() {
       </div>
       <button
         type="button"
-        className="scene-accessible-control"
-        aria-pressed={activated}
-        onClick={toggleCore}
-      >
-        {activated ? "Deactivate the 3D identity core" : "Activate the 3D identity core"}
-      </button>
-      <button
-        type="button"
         className="scene-label scene-toggle"
         aria-pressed={activated}
+        aria-label={activated ? "Deactivate the 3D identity core" : "Activate the 3D identity core"}
         onClick={toggleCore}
       >
         {activated ? "3D CORE ACTIVE · TAP TO RESET" : "INTERACTIVE 3D IDENTITY · TAP TO ACTIVATE"}

@@ -336,3 +336,53 @@ body {
 .hero-subtitle { text-wrap: pretty; }
 .hero-description { text-wrap: pretty; }
 .hero-actions a { white-space: nowrap; }
+
+
+/* Phase 03 — make the journey readable without implying a strictly linear timeline */
+.timeline-item { align-items: start; }
+.timeline-content { min-width: 0; }
+.timeline-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 9px 13px;
+  margin: 1px 0 10px;
+}
+.timeline-content .timeline-meta small {
+  margin: 0;
+  color: #b9cce2;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: .08em;
+}
+.timeline-category {
+  color: #7eb9ee;
+  font-size: 9px;
+  font-weight: 650;
+  letter-spacing: .15em;
+}
+.timeline-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 8px;
+  border: 1px solid rgba(103, 204, 174, .2);
+  border-radius: 999px;
+  color: #9ce2ca;
+  background: rgba(54, 145, 117, .08);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: .12em;
+}
+.timeline-status:before {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #72d6b2;
+  box-shadow: 0 0 9px rgba(114,214,178,.45);
+}
+@media (max-width: 520px) {
+  .timeline-meta { gap: 7px 9px; }
+  .timeline-category { font-size: 8px; }
+  .timeline-content .timeline-meta small { font-size: 9px; }
+}

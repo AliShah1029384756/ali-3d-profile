@@ -112,3 +112,12 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Tuned spacing and typography for narrow screens while keeping the existing factual dates, roles, and descriptions unchanged.
 - No new employers, qualifications, responsibilities, or achievements were added.
 - Responsive visual review on a physical phone remains outstanding.
+
+
+## 2026-12-23 — Phase 10 project showcase
+- Reworked the project section introduction to frame the collection as a curated set of learning, assistive-technology, and interactive experiments.
+- Elevated Spanish Seekho as the featured build, highlighting its verified 183 lessons across A1–C2 and Roman Urdu, Urdu, and English support.
+- Gave the featured project a wider desktop layout and a more prominent visual hierarchy; it returns to a single-column full-width presentation on mobile.
+- Distinguished the remaining entries as a project index without implying that every project card is clickable or publicly released.
+- Kept project descriptions factual and retained the public GitHub profile link as the verified repository destination.
+- Physical-device responsive and visual QA remains outstanding.

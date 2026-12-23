@@ -72,3 +72,11 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Preserved deterministic positions, per-point scale and the alternating ice-blue/electric-blue palette.
 - Kept the compact viewport's lower point count.
 - This is a source-level rendering optimization; actual device frame-rate impact still requires real-phone testing.
+
+
+## 2026-12-23 — Mobile navigation refinement
+- Replaced the browser-default disclosure menu with a dedicated accessible mobile navigation component.
+- Added a clear menu/close icon, an explicit expanded state, and 44px minimum touch target.
+- Navigation now closes after selecting a destination, when tapping outside the menu, and when pressing Escape.
+- Escape returns keyboard focus to the menu toggle; desktop navigation remains unchanged.
+- Mobile visual QA on a physical device is still required before production release.

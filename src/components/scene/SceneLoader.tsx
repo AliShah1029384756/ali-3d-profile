@@ -27,7 +27,7 @@ export default function SceneLoader() {
       >
         {activated ? "Deactivate the 3D identity core" : "Activate the 3D identity core"}
       </button>
-      <div className="scene-label" aria-hidden="true">DRAG TO EXPLORE · TAP THE CORE TO ACTIVATE</div>
+      <div className="scene-label" aria-hidden="true">INTERACTIVE 3D IDENTITY · TAP TO ACTIVATE</div>
     </div>
   );
 }

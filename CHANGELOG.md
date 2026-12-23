@@ -121,3 +121,13 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Distinguished the remaining entries as a project index without implying that every project card is clickable or publicly released.
 - Kept project descriptions factual and retained the public GitHub profile link as the verified repository destination.
 - Physical-device responsive and visual QA remains outstanding.
+
+
+## 2026-12-23 — Phase 11 micro-interactions
+- Added restrained hover and keyboard-focus feedback to desktop navigation, including a subtle animated underline.
+- Added tactile pressed states for primary and secondary calls to action and the mobile navigation toggle.
+- Improved the mobile menu toggle's visible hover/focus treatment while retaining its 44px touch target.
+- Added clear pressed feedback to mobile navigation links and subtle transitions to journey milestones.
+- Explicitly disabled the new transitions and smooth scrolling when reduced motion is requested.
+- Kept project cards informational rather than presenting them as interactive links; no new animation dependency or service was introduced.
+- Physical-device interaction and accessibility review remains outstanding.

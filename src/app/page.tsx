@@ -36,7 +36,7 @@ export default function Home() {
         <nav className="nav-links" aria-label="Main navigation">
           <a href="#identity">Identity</a><a href="#journey">Journey</a><a href="#skills">Expertise</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
         </nav>
-        <details className="mobile-nav"><summary aria-label="Open navigation menu">☰</summary><nav aria-label="Mobile navigation"><a href="#identity">Identity</a><a href="#journey">Journey</a><a href="#skills">Expertise</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></details>
+        <details className="mobile-nav"><summary aria-label="Toggle navigation menu">☰</summary><nav aria-label="Mobile navigation"><a href="#identity">Identity</a><a href="#journey">Journey</a><a href="#skills">Expertise</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></details>
         <div className="status"><span className="status-dot" /> OPEN TO OPPORTUNITIES</div>
       </header>
 

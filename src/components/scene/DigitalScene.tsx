@@ -210,11 +210,21 @@ export default function DigitalScene({ activated, onActivate }: {
   activated: boolean; onActivate: () => void;
 }) {
   const reducedMotion = useReducedMotionPreference();
+  const [qualityDpr, setQualityDpr] = useState<[number, number]>([1, 1.15]);
+
+  useEffect(() => {
+    const updateQuality = () => {
+      setQualityDpr(window.innerWidth < 720 ? [1, 1.1] : [1, 1.35]);
+    };
+    updateQuality();
+    window.addEventListener("resize", updateQuality, { passive: true });
+    return () => window.removeEventListener("resize", updateQuality);
+  }, []);
 
   return (
     <Canvas
       camera={{ position: [0, 0, 7.15], fov: 42, near: 0.1, far: 100 }}
-      dpr={[1, 1.35]}
+      dpr={qualityDpr}
       gl={{ antialias: false, alpha: true, powerPreference: "low-power", stencil: false }}
       fallback={<SceneFallback />}
       aria-label="Interactive 3D digital identity. Move the pointer to influence the core; activate it using the control below."

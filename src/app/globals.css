@@ -386,3 +386,42 @@ body {
   .timeline-category { font-size: 8px; }
   .timeline-content .timeline-meta small { font-size: 9px; }
 }
+
+
+/* Phase 04 — present project cards as a curated index, not false links */
+.project-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(143,190,255,.09);
+}
+.project-number {
+  color: #b9d9fa;
+  font-family: var(--display-face);
+  font-size: 13px;
+  font-weight: 650;
+  letter-spacing: .08em;
+}
+.project-label {
+  color: #7790ad;
+  font-size: 8px;
+  font-weight: 650;
+  letter-spacing: .18em;
+}
+.project-card small {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: #85bff0;
+  font-size: 8px;
+  line-height: 1.6;
+  letter-spacing: .13em;
+}
+.project-card h3 { margin-bottom: 10px; }
+.project-card p { line-height: 1.8; }
+.project-card { cursor: default; }
+.project-card:hover { cursor: default; }
+@media (max-width: 720px) {
+  .project-top { margin-bottom: 20px; }
+  .project-label { font-size: 7px; }
+}

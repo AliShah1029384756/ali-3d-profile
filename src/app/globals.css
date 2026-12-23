@@ -868,3 +868,77 @@ body {
     line-height: 1.5;
   }
 }
+
+
+/* Phase 14 — lightweight scroll-reveal motion, with a no-JS content fallback. */
+html.reveal-enabled .hero-copy,
+html.reveal-enabled .scene-wrap,
+html.reveal-enabled .section,
+html.reveal-enabled .footer {
+  opacity: 0;
+  transform: translate3d(0, 24px, 0);
+  transition: opacity 720ms cubic-bezier(.2,.7,.2,1), transform 720ms cubic-bezier(.2,.7,.2,1);
+  will-change: opacity, transform;
+}
+html.reveal-enabled .hero-copy.reveal-visible,
+html.reveal-enabled .scene-wrap.reveal-visible,
+html.reveal-enabled .section.reveal-visible,
+html.reveal-enabled .footer.reveal-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+html.reveal-enabled .section .timeline-item,
+html.reveal-enabled .section .skill-card,
+html.reveal-enabled .section .project-card,
+html.reveal-enabled .section .focus-grid article {
+  opacity: 0;
+  transform: translate3d(0, 17px, 0);
+  transition: opacity 560ms ease, transform 560ms cubic-bezier(.2,.7,.2,1);
+}
+html.reveal-enabled .section.reveal-visible .timeline-item,
+html.reveal-enabled .section.reveal-visible .skill-card,
+html.reveal-enabled .section.reveal-visible .project-card,
+html.reveal-enabled .section.reveal-visible .focus-grid article {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+html.reveal-enabled .section.reveal-visible .timeline-item:nth-child(2),
+html.reveal-enabled .section.reveal-visible .skill-card:nth-child(2),
+html.reveal-enabled .section.reveal-visible .project-card:nth-child(2),
+html.reveal-enabled .section.reveal-visible .focus-grid article:nth-child(2) { transition-delay: 80ms; }
+html.reveal-enabled .section.reveal-visible .timeline-item:nth-child(3),
+html.reveal-enabled .section.reveal-visible .skill-card:nth-child(3),
+html.reveal-enabled .section.reveal-visible .project-card:nth-child(3),
+html.reveal-enabled .section.reveal-visible .focus-grid article:nth-child(3) { transition-delay: 150ms; }
+html.reveal-enabled .section.reveal-visible .skill-card:nth-child(4),
+html.reveal-enabled .section.reveal-visible .project-card:nth-child(4) { transition-delay: 210ms; }
+html.reveal-enabled .section.reveal-visible .skill-card:nth-child(5),
+html.reveal-enabled .section.reveal-visible .project-card:nth-child(5) { transition-delay: 270ms; }
+html.reveal-enabled .section.reveal-visible .skill-card:nth-child(6),
+html.reveal-enabled .section.reveal-visible .project-card:nth-child(6) { transition-delay: 330ms; }
+
+@media (max-width: 720px) {
+  html.reveal-enabled .hero-copy,
+  html.reveal-enabled .scene-wrap,
+  html.reveal-enabled .section,
+  html.reveal-enabled .footer { transform: translate3d(0, 16px, 0); }
+  html.reveal-enabled .section .timeline-item,
+  html.reveal-enabled .section .skill-card,
+  html.reveal-enabled .section .project-card,
+  html.reveal-enabled .section .focus-grid article { transform: translate3d(0, 12px, 0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  html.reveal-enabled .hero-copy,
+  html.reveal-enabled .scene-wrap,
+  html.reveal-enabled .section,
+  html.reveal-enabled .footer,
+  html.reveal-enabled .section .timeline-item,
+  html.reveal-enabled .section .skill-card,
+  html.reveal-enabled .section .project-card,
+  html.reveal-enabled .section .focus-grid article {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    will-change: auto;
+  }
+}

@@ -65,7 +65,7 @@ export default function Home() {
       </section>
 
       <section className="section" id="journey">
-        <div className="section-kicker">02 / THE JOURNEY</div><h2>Experience that shapes perspective.</h2><p className="section-intro">A few milestones across education, professional experience, and teaching.</p>
+        <div className="section-kicker">02 / THE JOURNEY</div><h2>A path shaped by learning, teaching, and building.</h2><p className="section-intro">From a computer science education to a continuing role in student development and an industry internship, these experiences each bring a different perspective to my work.</p>
         <div className="timeline">{journey.map((item, i)=><article className="timeline-item" key={item.title}><div className="timeline-marker">{String(i+1).padStart(2,"0")}</div><div className="timeline-content"><div className="timeline-meta"><small>{item.date}</small><span className="timeline-category">{item.category}</span>{item.ongoing && <span className="timeline-status">{item.status}</span>}</div><h3>{item.title}</h3><h4>{item.place}</h4><p>{item.detail}</p></div></article>)}</div>
       </section>
 

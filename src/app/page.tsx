@@ -18,7 +18,7 @@ const skills = [
 ];
 
 const projects = [
-  { name: "Spanish Seekho", type: "EDTECH · LANGUAGE LEARNING", detail: "A language-learning platform designed to make Spanish more accessible to Pakistani learners." },
+  { name: "Spanish Seekho", type: "EDTECH · LANGUAGE LEARNING", detail: "A structured Spanish-learning platform with 183 lessons across A1–C2, designed around Roman Urdu with Urdu and English support." },
   { name: "AutiSmart", type: "HEALTHCARE · AI", detail: "An assistive technology project exploring supportive and accessible AI experiences." },
   { name: "VisionSpeak", type: "COMPUTER VISION · OFFLINE AI", detail: "An experiment combining visual understanding with voice-based interaction." },
   { name: "Arcade Lab", type: "INTERACTIVE WEB EXPERIENCES", detail: "A collection of original browser-based games and interactive experiments." },
@@ -75,8 +75,8 @@ export default function Home() {
       </section>
 
       <section className="section" id="projects">
-        <div className="section-kicker">04 / SELECTED PROJECTS</div><h2>Built to solve. Designed to be useful.</h2><p className="section-intro">A selection of products and experiments across software, learning, and intelligent systems. Each project will link to its public demo or source when that release is verified.</p>
-        <div className="project-grid">{projects.map((item,i)=><article className="project-card" key={item.name}><div className="project-top"><span className="project-number">0{i+1}</span><span className="project-label">SELECTED WORK</span></div><small>{item.type}</small><h3>{item.name}</h3><p>{item.detail}</p></article>)}</div>
+        <div className="section-kicker">04 / SELECTED PROJECTS</div><h2>Ideas, shaped into useful digital experiences.</h2><p className="section-intro">A curated look at learning platforms, assistive technology, and interactive experiments — with a closer look at a featured build.</p>
+        <div className="project-grid">{projects.map((item,i)=><article className={i===0 ? "project-card project-card-featured" : "project-card"} key={item.name}><div className="project-top"><span className="project-number">0{i+1}</span><span className="project-label">{i===0 ? "FEATURED BUILD" : "PROJECT INDEX"}</span></div><small>{item.type}</small><h3>{item.name}</h3><p>{item.detail}</p>{i===0 && <span className="project-feature-note">A1–C2 · 183 LESSONS · MULTILINGUAL LEARNING</span>}</article>)}</div>
         <a className="text-link" href="https://github.com/AliShah1029384756" target="_blank" rel="noreferrer">Explore public repositories <ArrowUpRight size={15}/></a>
       </section>
 

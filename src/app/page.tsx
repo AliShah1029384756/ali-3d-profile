@@ -1,6 +1,7 @@
 import { ArrowDown, ArrowUpRight, BrainCircuit, BriefcaseBusiness, Code2, Cpu, GraduationCap, Layers3, Sparkles } from "lucide-react";
 import SceneLoader from "@/components/scene/SceneLoader";
 import MobileNav from "@/components/MobileNav";
+import ScrollReveal from "@/components/ScrollReveal";
 
 const journey = [
   { date: "2022 — 2026", category: "EDUCATION", title: "BS Computer Science", place: "FAST-NUCES", detail: "Completed a Bachelor of Science in Computer Science, building a foundation in computing, software development, and practical problem-solving." },
@@ -29,6 +30,7 @@ const projects = [
 export default function Home() {
   return (
     <main className="site-shell">
+      <ScrollReveal />
       <header className="topbar">
         <a className="brand" href="#home" aria-label="Syed Muhammad Ali Naqvi home">
           <span className="brand-mark">AN</span>

@@ -464,3 +464,10 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .scene-toggle { transition: none; }
 }
+
+
+/* Keep the visible 3D activation button interactive above the canvas. */
+.scene-toggle {
+  pointer-events: auto;
+  cursor: pointer;
+}

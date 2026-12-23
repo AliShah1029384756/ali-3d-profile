@@ -89,3 +89,10 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Removed desktop stagger offsets at tablet widths to prevent uneven card alignment.
 - Kept reduced-motion preferences respected; hover elevation is enabled only when motion is not reduced.
 - Physical-device visual review and user screenshot confirmation remain outstanding.
+
+
+## 2026-12-23 — Phase 08 3D experience 2.0
+- Added responsive renderer pixel-ratio caps: compact/mobile viewports use a maximum DPR of 1.1, while wider layouts retain the 1.35 cap.
+- The quality cap updates when the viewport crosses the mobile breakpoint or is resized.
+- Kept the existing lightweight renderer settings, touch-friendly page scrolling, reduced-motion behavior, and CSS fallback.
+- This is a conservative mobile GPU/memory optimization; no real-device frame-rate claim is made without physical testing.

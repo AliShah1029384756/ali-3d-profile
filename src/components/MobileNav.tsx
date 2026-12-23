@@ -53,15 +53,16 @@ export default function MobileNav() {
       >
         {open ? <X size={19} strokeWidth={1.8} /> : <Menu size={20} strokeWidth={1.8} />}
       </button>
-      {open && (
-        <nav id="mobile-primary-navigation" className="mobile-nav-panel" aria-label="Mobile navigation">
+      <nav id="mobile-primary-navigation" className="mobile-nav-panel" aria-label="Mobile navigation" hidden={!open}>
           {links.map(([label, href]) => (
-            <a key={href} href={href} onClick={() => setOpen(false)}>
+            <a key={href} href={href} onClick={() => {
+                setOpen(false);
+                toggleRef.current?.focus();
+              }}>
               {label}
             </a>
           ))}
         </nav>
-      )}
     </div>
   );
 }

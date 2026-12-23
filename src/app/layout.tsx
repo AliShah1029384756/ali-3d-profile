@@ -24,6 +24,8 @@ export const metadata: Metadata = {
   title: siteTitle,
   description: siteDescription,
   applicationName: "Syed Muhammad Ali Naqvi — Beyond the Screen",
+  creator: "Syed Muhammad Ali Naqvi",
+  publisher: "Syed Muhammad Ali Naqvi",
   alternates: {
     canonical: "/",
   },
@@ -62,6 +64,30 @@ export const metadata: Metadata = {
   },
 };
 
+const personSchema = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: "Syed Muhammad Ali Naqvi",
+  url: siteUrl,
+  jobTitle: "Full-Stack Software Engineer and Computer Science Educator",
+  description: siteDescription,
+  alumniOf: {
+    "@type": "CollegeOrUniversity",
+    name: "FAST National University of Computer and Emerging Sciences",
+  },
+  sameAs: [
+    "https://github.com/AliShah1029384756",
+    "https://www.linkedin.com/in/syed-muhammad-ali-naqvi-1a9576331/",
+  ],
+  knowsAbout: [
+    "Full-stack software development",
+    "Artificial intelligence integration",
+    "Computer vision",
+    "Computer science education",
+    "Education technology",
+  ],
+};
+
 export const viewport: Viewport = {
   themeColor: "#050914",
   colorScheme: "dark",
@@ -75,6 +101,12 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${displayFont.variable} ${bodyFont.variable}`}>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(personSchema).replace(/</g, "\\u003c"),
+          }}
+        />
         {children}
       </body>
     </html>

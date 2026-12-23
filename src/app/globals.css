@@ -425,3 +425,42 @@ body {
   .project-top { margin-bottom: 20px; }
   .project-label { font-size: 7px; }
 }
+
+
+/* Phase 05 — make the 3D interaction discoverable and keyboard friendly */
+.scene-toggle {
+  z-index: 3;
+  width: max-content;
+  max-width: calc(100% - 28px);
+  padding: 10px 13px;
+  border: 1px solid rgba(132,190,245,.22);
+  border-radius: 999px;
+  background: rgba(5,13,25,.76);
+  color: #a9c8e8;
+  font: 650 8px/1.2 var(--body-face, Arial, sans-serif);
+  letter-spacing: .15em;
+  text-align: center;
+  cursor: pointer;
+  backdrop-filter: blur(10px);
+  transition: color .2s ease, border-color .2s ease, background .2s ease;
+}
+.scene-toggle:hover {
+  color: #e7f4ff;
+  border-color: rgba(132,190,245,.52);
+  background: rgba(8,22,40,.9);
+}
+.scene-toggle:focus-visible {
+  outline: 2px solid #8ccaff;
+  outline-offset: 4px;
+}
+@media (max-width: 720px) {
+  .scene-toggle {
+    bottom: 2px;
+    padding: 9px 11px;
+    font-size: 7px;
+    letter-spacing: .11em;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .scene-toggle { transition: none; }
+}

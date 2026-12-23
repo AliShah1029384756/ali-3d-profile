@@ -540,3 +540,79 @@ body {
 }
 
 .mobile-nav-panel[hidden] { display: none; }
+
+
+/* Phase 07 — visual excellence: consistent rhythm, responsive grids and quieter depth. */
+.section-kicker { margin-bottom: 2px; }
+.section > h2 { max-width: 760px; }
+.section > .section-intro { margin-top: 0; }
+
+.skill-card,
+.project-card,
+.focus-grid article {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+.skill-card,
+.project-card {
+  transition: border-color var(--motion-base) ease, background var(--motion-base) ease, box-shadow var(--motion-base) ease, transform var(--motion-base) ease;
+}
+.skill-card:before,
+.project-card:before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 auto;
+  height: 1px;
+  opacity: .7;
+  background: linear-gradient(90deg, transparent, rgba(151,207,255,.32), transparent);
+  pointer-events: none;
+}
+.skill-card svg {
+  box-sizing: content-box;
+  width: 20px;
+  height: 20px;
+  padding: 10px;
+  border: 1px solid rgba(132,190,245,.17);
+  border-radius: 9px;
+  background: rgba(67,135,199,.08);
+}
+.skill-card h3 { margin-top: 17px; }
+.skill-card p { max-width: 34ch; }
+.project-card { display: flex; flex-direction: column; }
+.project-card p { max-width: 38ch; }
+.focus-grid article { border-radius: 0 0 9px 9px; }
+.focus-grid article svg { width: 21px; height: 21px; }
+
+@media (min-width: 721px) and (max-width: 980px) {
+  .skill-grid,
+  .project-grid,
+  .focus-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .skill-card:nth-child(n),
+  .project-card:nth-child(n) { transform: none; }
+  .skill-card:nth-child(n):hover,
+  .project-card:nth-child(n):hover { transform: translateY(-3px); }
+  .hero { grid-template-columns: 1fr .9fr; }
+  .hero h1 { font-size: clamp(46px, 6vw, 64px); }
+  .scene-wrap { min-height: 360px; height: 48vw; }
+}
+
+@media (max-width: 720px) {
+  .section > h2 { max-width: 17ch; }
+  .skill-card,
+  .project-card { border-radius: 11px; }
+  .skill-card { padding: 21px; }
+  .skill-card svg { padding: 8px; }
+  .project-card { padding: 20px; }
+  .focus-grid article { border-radius: 0 0 8px 8px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .skill-card:hover,
+  .project-card:hover {
+    border-color: rgba(132,190,245,.34);
+    background: linear-gradient(150deg, rgba(20,43,70,.72), rgba(7,15,28,.5));
+    box-shadow: 0 14px 34px rgba(0,0,0,.14), inset 0 1px rgba(255,255,255,.04);
+  }
+}

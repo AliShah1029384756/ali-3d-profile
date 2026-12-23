@@ -1,5 +1,6 @@
 import { ArrowDown, ArrowUpRight, BrainCircuit, BriefcaseBusiness, Code2, Cpu, GraduationCap, Layers3, Sparkles } from "lucide-react";
 import SceneLoader from "@/components/scene/SceneLoader";
+import MobileNav from "@/components/MobileNav";
 
 const journey = [
   { date: "2022 — 2026", category: "EDUCATION", title: "BS Computer Science", place: "FAST-NUCES", detail: "Completed a Bachelor of Science in Computer Science, building a foundation in computing, software development, and practical problem-solving." },
@@ -36,7 +37,7 @@ export default function Home() {
         <nav className="nav-links" aria-label="Main navigation">
           <a href="#identity">Identity</a><a href="#journey">Journey</a><a href="#skills">Expertise</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
         </nav>
-        <details className="mobile-nav"><summary aria-label="Toggle navigation menu">☰</summary><nav aria-label="Mobile navigation"><a href="#identity">Identity</a><a href="#journey">Journey</a><a href="#skills">Expertise</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></details>
+        <MobileNav />
         <div className="status"><span className="status-dot" /> OPEN TO OPPORTUNITIES</div>
       </header>
 

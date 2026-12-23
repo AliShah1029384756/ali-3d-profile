@@ -104,3 +104,11 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Reduced the central core's highest-detail icosahedron subdivision by one level on compact layouts.
 - Wider layouts retain the original geometry detail; reduced-motion behavior remains unchanged.
 - This reduces geometry complexity in the mobile scene; actual GPU frame-time and battery impact still require physical-device testing.
+
+
+## 2026-12-23 — Phase 09 journey storytelling
+- Reframed the journey introduction around the three verified themes represented in the profile: learning, teaching, and professional experience.
+- Improved the milestone timeline hierarchy with clearer numbered markers, connected progression, and restrained content surfaces.
+- Tuned spacing and typography for narrow screens while keeping the existing factual dates, roles, and descriptions unchanged.
+- No new employers, qualifications, responsibilities, or achievements were added.
+- Responsive visual review on a physical phone remains outstanding.

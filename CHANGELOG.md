@@ -96,3 +96,11 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - The quality cap updates when the viewport crosses the mobile breakpoint or is resized.
 - Kept the existing lightweight renderer settings, touch-friendly page scrolling, reduced-motion behavior, and CSS fallback.
 - This is a conservative mobile GPU/memory optimization; no real-device frame-rate claim is made without physical testing.
+
+
+## 2026-12-23 — Phase 08 compact-scene geometry optimization
+- Added a compact-scene geometry profile for narrow scene viewports.
+- Reduced satellite sphere segments and orbital ring segment counts on compact layouts while preserving the same orbital design, colors, and interaction.
+- Reduced the central core's highest-detail icosahedron subdivision by one level on compact layouts.
+- Wider layouts retain the original geometry detail; reduced-motion behavior remains unchanged.
+- This reduces geometry complexity in the mobile scene; actual GPU frame-time and battery impact still require physical-device testing.

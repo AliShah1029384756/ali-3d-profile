@@ -131,3 +131,12 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Explicitly disabled the new transitions and smooth scrolling when reduced motion is requested.
 - Kept project cards informational rather than presenting them as interactive links; no new animation dependency or service was introduced.
 - Physical-device interaction and accessibility review remains outstanding.
+
+
+## 2026-12-23 — Phase 12 professional credibility
+- Replaced generic hero metadata with three verifiable background anchors: FAST-NUCES BS Computer Science (2022–2026), ongoing teaching and hostel service at Al-Bi’that (2022–present), and the 2026 Atlas Honda digital marketing internship.
+- Updated the internship timeline to show the confirmed dates, 27 June–7 August 2026, and accurately describe the motorcycle-related work with the Lahore head-office team.
+- Kept academic grades, GPA, and unearned certifications out of the public profile.
+- Refined the background snapshot typography and wrapping so the longer evidence labels remain readable in the mobile three-column layout.
+- Existing LinkedIn and GitHub destinations and Person structured-data links remain the verified public profile references.
+- Physical-device review of the updated hero metadata remains outstanding.

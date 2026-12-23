@@ -152,3 +152,13 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - A Next.js edge-runtime warning remains for the generated Open Graph image route; the build completed successfully and no deployment failure was reported.
 - Final physical-device checks remain open: mobile menu interaction, 3D touch activation and scrolling, small-screen text wrapping, and WhatsApp/social preview rendering. These cannot be honestly marked complete without a real-device review.
 - Production remains unchanged; all phase work is confined to the dedicated preview branch.
+
+
+## 2026-12-23 — Phase 14 scroll-reveal animation
+- Added a small client-side IntersectionObserver controller for the hero, 3D scene, content sections, and footer.
+- Added restrained fade-and-rise reveals as sections enter the viewport, with a short stagger for timeline milestones, skill cards, project cards, and innovation items.
+- Kept the implementation dependency-free and one-shot: revealed elements are unobserved, avoiding continuous scroll handlers.
+- Added a no-JavaScript fallback so content remains visible if the observer cannot run.
+- Preserved reduced-motion preferences by skipping reveal setup for users who request reduced motion and providing CSS overrides.
+- Tuned the movement distance and timing for mobile to keep the experience calm and lightweight.
+- Source changes are on the dedicated preview branch; real-device motion smoothness and accessibility still require phone testing.

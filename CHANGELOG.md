@@ -80,3 +80,12 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Navigation now closes after selecting a destination, when tapping outside the menu, and when pressing Escape.
 - Escape returns keyboard focus to the menu toggle; desktop navigation remains unchanged.
 - Mobile visual QA on a physical device is still required before production release.
+
+
+## 2026-12-23 — Phase 07 visual excellence
+- Refined section-heading rhythm and improved the visual consistency of skill, project, and innovation surfaces.
+- Added restrained icon containers and subtle card-top highlights without making informational project cards appear clickable.
+- Corrected tablet layouts to use two-column grids between 721px and 980px, while preserving the single-column mobile layout and three-column wide-screen layout.
+- Removed desktop stagger offsets at tablet widths to prevent uneven card alignment.
+- Kept reduced-motion preferences respected; hover elevation is enabled only when motion is not reduced.
+- Physical-device visual review and user screenshot confirmation remain outstanding.

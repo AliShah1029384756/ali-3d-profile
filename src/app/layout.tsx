@@ -14,20 +14,51 @@ const bodyFont = Inter({
   display: "swap",
 });
 
+const siteUrl = "https://ali-3d-profile.vercel.app";
+const siteTitle = "Syed Muhammad Ali Naqvi | Beyond the Screen";
+const siteDescription =
+  "Explore the work, journey, and ideas of Syed Muhammad Ali Naqvi — Full-Stack Software Engineer, AI Integration enthusiast, and Computer Science Educator.";
+
 export const metadata: Metadata = {
-  title: "Syed Muhammad Ali Naqvi | Beyond the Screen",
-  description: "The interactive digital profile of Syed Muhammad Ali Naqvi — Full-Stack Software Engineer, AI Explorer, and Computer Science Educator.",
+  metadataBase: new URL(siteUrl),
+  title: siteTitle,
+  description: siteDescription,
   applicationName: "Syed Muhammad Ali Naqvi — Beyond the Screen",
-  metadataBase: new URL("https://ali-3d-profile.vercel.app"),
+  alternates: {
+    canonical: "/",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
   openGraph: {
-    title: "Syed Muhammad Ali Naqvi | Beyond the Screen",
-    description: "Explore the work, journey, and ideas of Syed Muhammad Ali Naqvi.",
+    title: siteTitle,
+    description: siteDescription,
+    url: siteUrl,
+    siteName: "Beyond the Screen",
+    locale: "en_US",
     type: "website",
+    images: [
+      {
+        url: "/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: "Syed Muhammad Ali Naqvi — Beyond the Screen",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Syed Muhammad Ali Naqvi | Beyond the Screen",
-    description: "An interactive digital profile and 3D universe.",
+    title: siteTitle,
+    description: siteDescription,
+    images: ["/opengraph-image"],
   },
 };
 

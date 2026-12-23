@@ -2,9 +2,9 @@ import { ArrowDown, ArrowUpRight, BrainCircuit, BriefcaseBusiness, Code2, Cpu, G
 import SceneLoader from "@/components/scene/SceneLoader";
 
 const journey = [
-  { date: "2022 — 2026", title: "BS Computer Science", place: "FAST-NUCES", detail: "A focused foundation in computer science, software engineering, and practical problem-solving." },
-  { date: "AUG 2022 — PRESENT", title: "Educator & Hostel Warden", place: "Al-Bi’that Boys School & College", detail: "Teaching computer science, mentoring students, and supporting the school and college hostel community." },
-  { date: "JUN — AUG 2026", title: "Digital Marketing Intern", place: "Atlas Honda Cars (Pakistan) Ltd.", detail: "Contributed to digital marketing work with the head-office team in Lahore." },
+  { date: "2022 — 2026", category: "EDUCATION", title: "BS Computer Science", place: "FAST-NUCES", detail: "Completed a Bachelor of Science in Computer Science, building a foundation in computing, software development, and practical problem-solving." },
+  { date: "AUG 2022 — PRESENT", category: "TEACHING & SERVICE", status: "ONGOING", title: "Educator & Hostel Warden", place: "Al-Bi’that Boys School & College", detail: "Teaching computer science and supporting students across the school, college, and hostel environment.", ongoing: true },
+  { date: "JUN — AUG 2026", category: "PROFESSIONAL EXPERIENCE", title: "Digital Marketing Intern", place: "Atlas Honda Cars (Pakistan) Ltd.", detail: "Completed a digital marketing internship with the head-office team in Lahore." },
 ];
 
 const skills = [
@@ -65,7 +65,7 @@ export default function Home() {
 
       <section className="section" id="journey">
         <div className="section-kicker">02 / THE JOURNEY</div><h2>Experience that shapes perspective.</h2><p className="section-intro">A few milestones across education, professional experience, and teaching.</p>
-        <div className="timeline">{journey.map((item, i)=><article className="timeline-item" key={item.title}><div className="timeline-marker">{String(i+1).padStart(2,"0")}</div><div className="timeline-content"><small>{item.date}</small><h3>{item.title}</h3><h4>{item.place}</h4><p>{item.detail}</p></div></article>)}</div>
+        <div className="timeline">{journey.map((item, i)=><article className="timeline-item" key={item.title}><div className="timeline-marker">{String(i+1).padStart(2,"0")}</div><div className="timeline-content"><div className="timeline-meta"><small>{item.date}</small><span className="timeline-category">{item.category}</span>{item.ongoing && <span className="timeline-status">{item.status}</span>}</div><h3>{item.title}</h3><h4>{item.place}</h4><p>{item.detail}</p></div></article>)}</div>
       </section>
 
       <section className="section" id="skills">

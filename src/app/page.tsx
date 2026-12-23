@@ -75,7 +75,7 @@ export default function Home() {
 
       <section className="section" id="projects">
         <div className="section-kicker">04 / SELECTED PROJECTS</div><h2>Built to solve. Designed to be useful.</h2><p className="section-intro">A selection of products and experiments across software, learning, and intelligent systems. Each project will link to its public demo or source when that release is verified.</p>
-        <div className="project-grid">{projects.map((item,i)=><article className="project-card" key={item.name}><div className="project-top"><span>0{i+1}</span><ArrowUpRight size={17}/></div><small>{item.type}</small><h3>{item.name}</h3><p>{item.detail}</p></article>)}</div>
+        <div className="project-grid">{projects.map((item,i)=><article className="project-card" key={item.name}><div className="project-top"><span className="project-number">0{i+1}</span><span className="project-label">SELECTED WORK</span></div><small>{item.type}</small><h3>{item.name}</h3><p>{item.detail}</p></article>)}</div>
         <a className="text-link" href="https://github.com/AliShah1029384756" target="_blank" rel="noreferrer">Explore public repositories <ArrowUpRight size={15}/></a>
       </section>
 

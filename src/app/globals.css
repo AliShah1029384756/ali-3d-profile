@@ -833,3 +833,38 @@ body {
     transform: none;
   }
 }
+
+
+/* Phase 12 — make the verified background snapshot legible at every width. */
+.hero-meta .meta-item {
+  min-width: 0;
+}
+.hero-meta .meta-item span {
+  max-width: 20ch;
+  color: #9aacc3;
+  font-size: 9px;
+  line-height: 1.55;
+  letter-spacing: .025em;
+  text-transform: none;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 720px) {
+  .hero-meta {
+    align-items: stretch;
+    gap: 0;
+  }
+  .hero-meta .meta-item {
+    flex: 1 1 0;
+    padding-inline: 9px;
+  }
+  .hero-meta .meta-item:first-child {
+    padding-left: 0;
+  }
+  .hero-meta .meta-item:last-child {
+    padding-right: 0;
+  }
+  .hero-meta .meta-item span {
+    font-size: 8px;
+    line-height: 1.5;
+  }
+}

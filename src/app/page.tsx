@@ -101,11 +101,11 @@ export default function Home() {
 
       <section className="hero" id="home" aria-labelledby="hero-title">
         <div className="hero-copy">
-          <div className="eyebrow">SOFTWARE ENGINEERING · AI · EDUCATION</div>
+          <div className="eyebrow">SOFTWARE ENGINEERING · HEALTHCARE · EDTECH</div>
           <p className="hero-overline">HELLO, I AM</p>
           <h1 id="hero-title">SYED MUHAMMAD<br/><span>ALI NAQVI.</span></h1>
-          <p className="hero-subtitle">Full-Stack Software Engineer <i>·</i> AI Integration <i>·</i> Computer Science Educator</p>
-          <p className="hero-description">I build practical digital products and thoughtful web experiences, bringing together software engineering, AI, and education. Explore the work, ideas, and experiences behind what I create.</p>
+          <p className="hero-subtitle">Full-Stack Software Engineer <i>·</i> Healthcare &amp; EdTech <i>·</i> AI Integration <i>·</i> CS Educator</p>
+          <p className="hero-description">I build practical software across healthcare and education, integrate AI where it adds value, and create independent learning products. I also teach and mentor the next generation of builders.</p>
           <div className="hero-actions">
             <a className="button-primary" href="#projects">Explore selected work <ArrowUpRight size={15}/></a>
             <a className="button-ghost" href="/cv" target="_blank" rel="noreferrer">View CV <ArrowUpRight size={15}/></a>

@@ -14,10 +14,11 @@ An immersive, mobile-first professional digital identity for **Syed Muhammad Ali
 
 ## Project presentation rules
 
-- **AutiSmart** is the collaborative FAST-NUCES team FYP. Ali's documented contribution is full-stack development and AI integration. It is an academic assistive prototype, not a clinically validated diagnostic or treatment system.
-- **ClinicOS** and **SchoolIEP** are academic software prototypes. Their browser previews use fictional sample data and are not connected to the original backend/authentication systems.
+- **AutiSmart** is the collaborative FAST-NUCES team FYP. Ali's documented contribution is Full-Stack Development & AI Integration. It is an academic assistive prototype, not a clinically validated diagnostic or treatment system.
+- **Personal AI Agent** is a personal LangGraph/Groq CLI prototype. Source capabilities are documented; runtime, dependency compatibility and security validation remain pending.
+- **VisionSpeak** is a personal Windows/Streamlit computer-vision prototype. Its browser preview is illustrative; the original webcam/model/voice workflow has not received hardware QA.
 - **Spanish Seekho** and **Arcade Lab** are independent live products. Spanish Seekho's A1–C2 labels describe its learning pathways and are not official CEFR accreditation.
-- **VisionSpeak** is a personal Windows/Streamlit computer-vision prototype. Its browser preview is illustrative and does not run the original YOLO inference or Windows speech workflow.
+- **ClinicOS** and **SchoolIEP** are deliberately not in the featured showcase at this stage: canonical source audits say precise individual solo/team contribution needs owner confirmation, and their browser previews are disconnected sample-data experiences. They remain in the wider repository history; no sole-authorship or production-readiness claim is made.
 - Student-built work, including SmartAttend AI, appears only as teaching/mentorship evidence and is not attributed as Ali's personal authorship.
 
 All public claims must stay aligned with the canonical records in the separate `portfolio` documentation repository. Do not invent metrics, technologies, dates, roles, project status or ownership.

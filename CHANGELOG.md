@@ -211,3 +211,11 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Shared first-load JavaScript is 103 kB; homepage route report is 2.97 kB. The 3D scene is dynamically loaded, so the route report is not the full interactive-scene payload.
 - Non-blocking warnings: existing npm `cache-dir` environment configuration warning and the expected Edge-runtime/static-generation warning for the generated Open Graph image route.
 - Build verification does not replace visual inspection, print-output testing, real-device QA, screen-reader checks, or performance measurements.
+
+
+## 2026-12-27 — Phase 18 positioning and CV typography refinement
+
+- Sharpened the hero positioning around healthcare, EdTech, full-stack engineering, AI integration, and teaching.
+- Expanded Person structured-data expertise to include healthcare technology, AI orchestration, and interactive 3D web development.
+- Corrected the CV stylesheet to use the actual Next.js font variables from the global design system.
+- Preview rebuild and rendered visual QA remain required.

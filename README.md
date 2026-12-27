@@ -56,4 +56,9 @@ A dedicated, verified CV page is available at `/cv`. Its **Print / Save as PDF**
 
 ## Current release state
 
-The professional polish work is maintained on the `polish/phase-01-professional-foundation` preview branch. The latest verified preview build for commit `700757c` reached READY; Next.js compilation, lint/type validity checks, and static page generation (7/7) succeeded. Homepage, CV, robots and sitemap routes returned HTTP 200; baseline security headers were verified. The production branch has not been changed by this work. Physical-device and final accessibility/performance checks remain release gates.
+The professional upgrade is maintained on `polish/phase-01-professional-foundation` and tracked in [PR #1](https://github.com/AliShah1029384756/ali-3d-profile/pull/1). The latest preview head is `6de7b01b3384bc6fdf3d028741d0907b7dfac418`; its Vercel deployment reached **READY**. Next.js 15.5.31 compiled successfully, lint/type validation completed, and static generation completed (13/13). Build output lists the homepage, `/cv`, `/icon.svg`, `/robots.txt`, `/sitemap.xml`, and all five case-study paths.
+
+The preview is protected by Vercel authentication. The external QA fetcher returned `login_required`, and browser-based visual QA could not start because the connected browser-automation wallet has insufficient balance. Therefore deployed HTTP status, metadata/head output, visual behavior, and real-device behavior are not marked verified. Source/build evidence is not a substitute for manual QA.
+
+Production `main` remains unchanged. The branch is two commits ahead of the common base on the production side because `main` contains a favicon-add commit followed by its revert; the feature branch retains the intended favicon. The open PR is mergeable but remains draft until protected-preview QA and release gates are complete. The only domain currently attached to this Vercel project is `ali-3d-profile.vercel.app`; no custom domain is configured.
+

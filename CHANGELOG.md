@@ -237,3 +237,14 @@ Repository: `AliShah1029384756/ali-3d-profile`
 
 - Added `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`, `X-Frame-Options: DENY`, and a restrictive `Permissions-Policy` for camera, microphone, and geolocation.
 - HSTS continues to be supplied by Vercel over HTTPS. A strict CSP is intentionally deferred until the 3D/WebGL and generated metadata routes have a dedicated compatibility test.
+
+
+## 2026-12-27 — Phase 21 preview verification
+
+- Vercel preview for commit `700757c` reached **READY**; Next.js compilation, lint/type validity checks, and static generation (7/7) succeeded.
+- Homepage, `/cv`, `/robots.txt`, and `/sitemap.xml` returned HTTP 200.
+- Confirmed `X-Content-Type-Options`, `Referrer-Policy`, `X-Frame-Options`, `Permissions-Policy`, and Vercel HSTS headers on the preview.
+- Confirmed the compiled CV stylesheet includes `@media print` and A4 page rules.
+- Ten public case-study, product, and demo destinations were fetched successfully; no URL errors were returned.
+- Preview responses carry Vercel's expected `noindex` header. Production indexing is reserved for the production domain after release.
+- Real-device, visual typography/layout, print-output, screen-reader, and full performance QA remain open.

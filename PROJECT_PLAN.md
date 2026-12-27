@@ -85,7 +85,7 @@ A phase is complete only when its planned sub-points are implemented, checked on
 The original 12-phase roadmap is retained as the planning baseline. The following implementation and release facts supersede older status statements where they differ:
 
 - The `polish/phase-01-professional-foundation` branch is 47 commits ahead of `main`, with no commits behind the merge base. It contains the visual, responsive, 3D, navigation, SEO, social-preview, professional-content and scroll-reveal work recorded in `CHANGELOG.md`.
-- The branch's latest Vercel preview deployment reached **READY** for commit `e5d2519`. Production remains on `main` and has not been changed by this work.
+- The earlier Vercel preview build for commit `e5d2519` reached **READY**. Subsequent content, CV and accessibility commits have a fresh preview deployment queued; verify the latest commit before release. Production remains on `main` and has not been changed by this work.
 - Draft PR #1 integrates the existing branch into `main`; it remains unmerged pending review and release checks.
 - A generated 1200×630 Open Graph image, Person structured data, canonical metadata, `robots.txt` and `sitemap.xml` are present on the preview branch. This supersedes the earlier note that the social-preview image was not configured.
 - Phase 15 updates the public presentation layer from the canonical, verified profile and repository records. It corrects the Atlas Honda employer, makes project attribution explicit, adds direct case-study/repository/demo/CV links, and distinguishes independent products, prototypes, simulated previews and student-owned work.
@@ -121,7 +121,7 @@ A READY Vercel deployment confirms the platform build completed; it does not est
 
 - The legacy portfolio repository contains a public CV HTML page and a separate PDF artifact.
 - The PDF metadata identifies it as generated on 27 August 2026, before the 26 December correction to the Atlas Honda employer/business context.
-- The 3D profile therefore links to the current CV webpage only; it does not advertise the older PDF as current.
+- The 3D profile now uses its own verified `/cv` route with a browser Print / Save as PDF action; it does not advertise the older PDF as current.
 - [ ] Refresh the downloadable PDF from the verified current CV content and verify the resulting file before adding a direct download link.
 
 
@@ -133,6 +133,7 @@ A READY Vercel deployment confirms the platform build completed; it does not est
 - [x] Populate it from the verified professional profile and current project records.
 - [x] Preserve team/student attribution and prototype/demo limitations.
 - [x] Add a browser print action and A4 print stylesheet.
+- [x] Add a keyboard skip-to-content link on the main portfolio page.
 - [x] Link hero and contact CV actions to the new route.
 - [x] Add the CV route to the sitemap.
 - [ ] Verify typecheck and production build.

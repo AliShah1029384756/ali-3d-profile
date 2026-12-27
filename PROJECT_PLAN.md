@@ -139,3 +139,11 @@ A READY Vercel deployment confirms the platform build completed; it does not est
 - [ ] Verify typecheck and production build.
 - [ ] Inspect rendered CV on mobile and desktop.
 - [ ] Test browser print/save-to-PDF output and page breaks.
+
+
+## Phase 18 — Positioning and CV typography refinement
+
+- [x] Clarify the hero around healthcare, EdTech, software engineering, AI integration, and CS education.
+- [x] Align Person structured-data expertise with verified work domains.
+- [x] Use the shared display/body font variables in the CV route.
+- [ ] Verify the new preview build and visually inspect the CV route.

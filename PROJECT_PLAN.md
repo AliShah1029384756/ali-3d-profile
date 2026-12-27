@@ -176,3 +176,20 @@ A READY Vercel deployment confirms the platform build completed; it does not est
 
 - [x] Add a lightweight custom SVG favicon aligned with the site's AN brand mark.
 - [ ] Verify the generated favicon link in the latest preview document head.
+
+
+## Phase 23 — Source-backed case-study system and ownership reconciliation
+
+**Implemented on preview branch; build and route QA pending.**
+
+- [x] Create five first-party static case-study routes: AutiSmart, Personal AI Agent, VisionSpeak, Spanish Seekho, and Arcade Lab.
+- [x] Use canonical source records for role, scope, technologies, capabilities, and verification boundaries.
+- [x] Replace old external ClinicOS/SchoolIEP case-study links with the new first-party case-study system.
+- [x] Remove ClinicOS and SchoolIEP from featured work until their precise individual solo/team contribution is confirmed. Their source audits also show the browser previews are disconnected sample-data experiences.
+- [x] Promote Personal AI Agent and VisionSpeak with explicit runtime/hardware validation boundaries.
+- [x] Keep Spanish Seekho and Arcade Lab separate as independent live products.
+- [x] Align the CV and sitemap with all five first-party case studies.
+- [ ] Verify all five case-study routes are statically generated and return HTTP 200.
+- [ ] Verify their metadata, outbound links, and mobile layout on the preview.
+
+**Attribution decision:** ClinicOS and SchoolIEP remain in the wider repository history but are not presented as featured work until the owner confirms the precise personal/team contribution. This avoids implying sole authorship or production readiness from maintainer status alone.

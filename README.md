@@ -42,10 +42,7 @@ Real-device touch/performance, screen-reader, cross-browser and WebGL-disabled c
 
 ## CV
 
-The current public CV webpage is linked from the hero and contact sections:
-[View CV](https://alishah1029384756.github.io/AliShah1029384756/cv.html)
-
-The existing downloadable PDF artifact predates the latest employer correction, so it is intentionally not linked until a refreshed copy is generated and verified.
+A dedicated, verified CV page is available at `/cv`. Its **Print / Save as PDF** action uses the browser print dialog to create a fresh PDF from the current page content. The older standalone PDF is not linked because its metadata predates the latest employer correction.
 
 ## Project principles
 

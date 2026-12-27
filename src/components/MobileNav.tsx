@@ -59,7 +59,14 @@ export default function MobileNav() {
           {links.map(([label, href]) => (
             <a key={href} href={href} onClick={() => {
                 setOpen(false);
-                toggleRef.current?.focus();
+                const target = document.querySelector<HTMLElement>(href);
+                if (target) {
+                  window.setTimeout(() => {
+                    target.setAttribute("tabindex", "-1");
+                    target.focus({ preventScroll: true });
+                    target.addEventListener("blur", () => target.removeAttribute("tabindex"), { once: true });
+                  }, 0);
+                }
               }}>
               {label}
             </a>

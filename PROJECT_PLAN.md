@@ -85,7 +85,7 @@ A phase is complete only when its planned sub-points are implemented, checked on
 The original 12-phase roadmap is retained as the planning baseline. The following implementation and release facts supersede older status statements where they differ:
 
 - The `polish/phase-01-professional-foundation` branch is 47 commits ahead of `main`, with no commits behind the merge base. It contains the visual, responsive, 3D, navigation, SEO, social-preview, professional-content and scroll-reveal work recorded in `CHANGELOG.md`.
-- The earlier Vercel preview build for commit `e5d2519` reached **READY**. Subsequent content, CV and accessibility commits have a fresh preview deployment queued; verify the latest commit before release. Production remains on `main` and has not been changed by this work.
+- The Vercel preview build for commit `edb78f8` reached **READY**. Next.js compilation, lint/type validity checks, and static page generation (7/7) succeeded. The new `/cv` route was included. Manual device/accessibility/performance checks remain open. Production remains on `main` and has not been changed by this work.
 - Draft PR #1 integrates the existing branch into `main`; it remains unmerged pending review and release checks.
 - A generated 1200×630 Open Graph image, Person structured data, canonical metadata, `robots.txt` and `sitemap.xml` are present on the preview branch. This supersedes the earlier note that the social-preview image was not configured.
 - Phase 15 updates the public presentation layer from the canonical, verified profile and repository records. It corrects the Atlas Honda employer, makes project attribution explicit, adds direct case-study/repository/demo/CV links, and distinguishes independent products, prototypes, simulated previews and student-owned work.
@@ -107,7 +107,7 @@ The original 12-phase roadmap is retained as the planning baseline. The followin
 - [x] Link to the current CV webpage; keep the stale PDF download unlinked.
 - [x] Add Products and Teaching destinations to desktop/mobile navigation.
 - [x] Document content and attribution rules in README and CHANGELOG.
-- [ ] Confirm Vercel preview build and TypeScript checks after the latest commits.
+- [x] Confirm Vercel preview build and TypeScript/lint validity checks after the latest commits.
 - [ ] Verify all linked destinations from the deployed preview.
 - [ ] Complete mobile physical-device review, keyboard/screen-reader review, WebGL-disabled fallback, reduced-motion, cross-browser and performance checks.
 - [ ] Update the acceptance report with actual test evidence before merging/releasing.
@@ -127,7 +127,7 @@ A READY Vercel deployment confirms the platform build completed; it does not est
 
 ## Phase 16 — Print-ready CV route
 
-**Implemented on preview branch; build and print QA pending.**
+**Implemented on preview branch; build passed, print QA pending.**
 
 - [x] Create a dedicated CV route within the primary 3D portfolio.
 - [x] Populate it from the verified professional profile and current project records.

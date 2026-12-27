@@ -14,7 +14,16 @@ export const metadata: Metadata = {
     description:
       "Full-Stack Software Engineer · Healthcare & EdTech · AI Integration · Computer Science Educator",
     url: cvUrl,
+    siteName: "Beyond the Screen",
+    locale: "en_US",
     type: "profile",
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Syed Muhammad Ali Naqvi — Beyond the Screen" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "CV | Syed Muhammad Ali Naqvi",
+    description: "Full-Stack Software Engineer · Healthcare & EdTech · AI Integration · Computer Science Educator",
+    images: ["/opengraph-image"],
   },
   robots: { index: true, follow: true },
 };

@@ -104,7 +104,7 @@ The original 12-phase roadmap is retained as the planning baseline. The followin
 - [x] Separate independent live products (Spanish Seekho and Arcade Lab) from academic engineering prototypes.
 - [x] Label VisionSpeak as a personal desktop prototype with an illustrative browser preview.
 - [x] Move student-built SmartAttend AI into mentorship context with explicit student ownership.
-- [x] Add direct CV PDF access.
+- [x] Link to the current CV webpage; keep the stale PDF download unlinked.
 - [x] Add Products and Teaching destinations to desktop/mobile navigation.
 - [x] Document content and attribution rules in README and CHANGELOG.
 - [ ] Confirm Vercel preview build and TypeScript checks after the latest commits.

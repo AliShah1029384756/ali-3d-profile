@@ -147,3 +147,10 @@ A READY Vercel deployment confirms the platform build completed; it does not est
 - [x] Align Person structured-data expertise with verified work domains.
 - [x] Use the shared display/body font variables in the CV route.
 - [ ] Verify the new preview build and visually inspect the CV route.
+
+
+## Phase 19 — Direct contact
+
+- [x] Add a direct email CTA using the address already published in the current CV.
+- [x] Keep LinkedIn, GitHub and the print-ready CV as parallel contact paths.
+- [x] Avoid adding a third-party form or paid backend.

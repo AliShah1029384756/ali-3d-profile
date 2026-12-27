@@ -55,4 +55,4 @@ A dedicated, verified CV page is available at `/cv`. Its **Print / Save as PDF**
 
 ## Current release state
 
-The professional polish work is maintained on the `polish/phase-01-professional-foundation` preview branch. The latest preview build for commit `edb78f8` reached READY; Next.js compilation, lint/type validity checks, and static page generation (7/7) succeeded. The production branch has not been changed by this work. Physical-device and final accessibility/performance checks remain release gates.
+The professional polish work is maintained on the `polish/phase-01-professional-foundation` preview branch. The latest verified preview build for commit `700757c` reached READY; Next.js compilation, lint/type validity checks, and static page generation (7/7) succeeded. Homepage, CV, robots and sitemap routes returned HTTP 200; baseline security headers were verified. The production branch has not been changed by this work. Physical-device and final accessibility/performance checks remain release gates.

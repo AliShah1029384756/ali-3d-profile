@@ -37,32 +37,32 @@ const engineeringProjects = [
     contribution:
       "Documented contribution: Full-Stack Development & AI Integration. Collaborative team project; not a clinically validated diagnostic or treatment system.",
     links: [
-      ["Case study", "https://alishah1029384756.github.io/AliShah1029384756/projects/autismart.html"],
+      ["Case study", "/work/autismart"],
       ["Team repository", "https://github.com/AliShah1029384756/Fyp-Autismart"],
     ],
   },
   {
-    name: "ClinicOS — Healthcare Workflow Prototype",
-    period: "Academic / portfolio project",
+    name: "Personal AI Agent — Tool-Using CLI Prototype",
+    period: "Personal software project",
     detail:
-      "Models therapist profiles, therapy sessions, attendance, treatment plans, goal updates, and progress workflows using a React frontend and an Express/MongoDB backend foundation.",
+      "A LangGraph ReAct command-line assistant using a Groq-hosted language model, with search, calculator, date/time, and constrained Python tools plus in-memory session state.",
     contribution:
-      "Academic prototype; no public live deployment. The browser preview uses fictional sample data and is not connected to the original backend or authentication API.",
+      "Personal prototype. Source inspection is complete; runtime compatibility, external-service availability, and security validation remain outstanding.",
     links: [
-      ["Case study", "https://alishah1029384756.github.io/AliShah1029384756/projects/clinicos.html"],
-      ["Public repository", "https://github.com/AliShah1029384756/ClinicOS"],
+      ["Case study", "/work/personal-ai-agent"],
+      ["Repository", "https://github.com/AliShah1029384756/personal-ai-agent"],
     ],
   },
   {
-    name: "SchoolIEP — Education Workflow Prototype",
-    period: "Academic / portfolio project",
+    name: "VisionSpeak — Computer Vision Desktop Prototype",
+    period: "Personal software project",
     detail:
-      "Models Individualized Education Plan workflows for student records, learning goals, parent coordination, meetings, and progress reports.",
+      "A Windows/Streamlit application using OpenCV and YOLO11n for webcam object detection with English/Urdu voice announcements.",
     contribution:
-      "Academic prototype; no public live deployment. The browser preview uses fictional sample data and does not connect to backend persistence or authentication.",
+      "Personal independent project. Source review is complete; Windows, webcam, speaker, and Urdu voice runtime testing remain outstanding. The browser preview is illustrative only.",
     links: [
-      ["Case study", "https://alishah1029384756.github.io/AliShah1029384756/projects/schooliep.html"],
-      ["Public repository", "https://github.com/AliShah1029384756/SchoolIEP"],
+      ["Case study", "/work/visionspeak"],
+      ["Repository", "https://github.com/AliShah1029384756/VisionSpeak"],
     ],
   },
 ];
@@ -71,8 +71,9 @@ const independentProjects = [
   {
     name: "Spanish Seekho",
     detail:
-      "Independent Roman Urdu-first Spanish-learning platform with A1–C2 learning pathways, Urdu and English interface support, browser-based practice, and local progress. The level labels are learning pathways, not official CEFR accreditation.",
+      "Personal Roman Urdu-first Spanish-learning platform with A1–C2 learning pathways, Urdu and English interface support, browser-based practice, and local progress. The level labels are learning pathways, not official CEFR accreditation.",
     links: [
+      ["Case study", "/work/spanish-seekho"],
       ["Live product", "https://alishah1029384756.github.io/Spanish-Seekho/"],
       ["Repository", "https://github.com/AliShah1029384756/Spanish-Seekho"],
     ],
@@ -80,19 +81,11 @@ const independentProjects = [
   {
     name: "Arcade Lab",
     detail:
-      "Free browser arcade containing 28 standalone games built with HTML, CSS, and JavaScript. Designed for quick play without accounts, downloads, or a paid backend.",
+      "Personal free browser arcade with 28 standalone games built with HTML, CSS, and JavaScript. Designed for quick play without accounts, downloads, or a paid backend.",
     links: [
+      ["Case study", "/work/arcade-lab"],
       ["Live product", "https://alishah1029384756.github.io/Arcade-Lab/"],
       ["Repository", "https://github.com/AliShah1029384756/Arcade-Lab"],
-    ],
-  },
-  {
-    name: "VisionSpeak",
-    detail:
-      "Personal Windows/Streamlit prototype using OpenCV and YOLO11n for webcam object detection with English/Urdu voice announcements. Its browser preview is illustrative and does not run the original model or speech engine.",
-    links: [
-      ["Repository", "https://github.com/AliShah1029384756/VisionSpeak"],
-      ["Illustrative preview", "https://alishah1029384756.github.io/AliShah1029384756/demos/visionspeak/"],
     ],
   },
 ];

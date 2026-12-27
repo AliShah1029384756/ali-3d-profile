@@ -1,15 +1,29 @@
 # ALI — Beyond the Screen
 
-An immersive, mobile-first 3D personal digital identity for Syed Muhammad Ali Naqvi.
+An immersive, mobile-first professional digital identity for **Syed Muhammad Ali Naqvi**. The experience combines a responsive profile, evidence-led project showcase, career journey, teaching and mentorship, and a progressive-enhancement 3D scene.
 
 ## Experience
-- Midnight black, electric blue, and ice-blue visual system
-- Next.js App Router with TypeScript
-- React Three Fiber / Three.js digital core scene
-- Responsive content-first layout with a WebGL fallback
-- Designed for progressive enhancement and reduced-motion preferences
+
+- Next.js App Router, React 19 and TypeScript
+- Three.js / React Three Fiber 3D identity scene
+- Responsive, content-first layout with a semantic DOM fallback when WebGL is unavailable
+- Accessible mobile navigation, keyboard focus states and reduced-motion support
+- Professional journey, evidence-based skills, selected engineering projects, independent products and teaching/mentorship
+- Direct case-study, repository, product and CV links
+- Canonical metadata, Person structured data, generated Open Graph image, robots.txt and sitemap.xml
+
+## Project presentation rules
+
+- **AutiSmart** is the collaborative FAST-NUCES team FYP. Ali's documented contribution is full-stack development and AI integration. It is an academic assistive prototype, not a clinically validated diagnostic or treatment system.
+- **ClinicOS** and **SchoolIEP** are academic software prototypes. Their browser previews use fictional sample data and are not connected to the original backend/authentication systems.
+- **Spanish Seekho** and **Arcade Lab** are independent live products. Spanish Seekho's A1–C2 labels describe its learning pathways and are not official CEFR accreditation.
+- **VisionSpeak** is a personal Windows/Streamlit computer-vision prototype. Its browser preview is illustrative and does not run the original YOLO inference or Windows speech workflow.
+- Student-built work, including SmartAttend AI, appears only as teaching/mentorship evidence and is not attributed as Ali's personal authorship.
+
+All public claims must stay aligned with the canonical records in the separate `portfolio` documentation repository. Do not invent metrics, technologies, dates, roles, project status or ownership.
 
 ## Run locally
+
 ```bash
 npm install
 npm run dev
@@ -17,22 +31,29 @@ npm run dev
 
 Open http://localhost:3000.
 
-## Build
+## Quality checks
+
 ```bash
 npm run typecheck
 npm run build
 ```
 
-## Project principles
-- Mobile usability is a first-class requirement.
-- Core identity and navigation remain available without WebGL.
-- Public profile content must be accurate; no private academic grades or confidential project details.
-- Free/open-source dependencies and Vercel deployment.
+Real-device touch/performance, screen-reader, cross-browser and WebGL-disabled checks must be recorded separately; a successful build does not prove those checks.
 
-## Roadmap
-1. Foundation and visual identity
-2. 3D universe and responsive navigation
-3. Personal journey and experience
-4. Skills and project universe
-5. AI & innovation lab
-6. Accessibility, SEO, performance, and production QA
+## CV
+
+The current public CV PDF is linked from the hero and contact sections:
+[Download CV](https://alishah1029384756.github.io/AliShah1029384756/assets/Syed-Muhammad-Ali-Naqvi-Resume.pdf)
+
+## Project principles
+
+- International usability, mobile responsiveness and accessibility are release requirements.
+- Core identity and navigation remain usable without WebGL.
+- Reduced-motion preferences are respected.
+- No private academic grades, private repository details, student personal data or confidential information are published.
+- No clinical, production-readiness, model-accuracy or business-impact claims without evidence.
+- Free/open-source dependencies and the existing Vercel deployment workflow are preferred; no paid API or backend is required for this profile.
+
+## Current release state
+
+The professional polish work is maintained on the `polish/phase-01-professional-foundation` preview branch. Its latest deployment reached READY. The production branch has not been changed by this work. Physical-device and final accessibility/performance checks remain release gates.

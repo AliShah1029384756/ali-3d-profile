@@ -162,3 +162,18 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Preserved reduced-motion preferences by skipping reveal setup for users who request reduced motion and providing CSS overrides.
 - Tuned the movement distance and timing for mobile to keep the experience calm and lightweight.
 - Source changes are on the dedicated preview branch; real-device motion smoothness and accessibility still require phone testing.
+
+
+## 2026-12-27 — Phase 15 evidence-first content and visitor paths
+
+- Corrected the Atlas Honda internship employer to **Atlas Honda Limited — Motorcycle Business**, with the confirmed MacLeod Road Head Office context in Lahore.
+- Replaced the generic six-card project index with three selected engineering case studies: the collaborative AutiSmart team FYP, ClinicOS, and SchoolIEP. Each card now links to its public case study, source repository, and accurately labelled browser preview.
+- Preserved AutiSmart team attribution and its non-clinical, non-diagnostic boundary.
+- Labelled ClinicOS and SchoolIEP as academic prototypes; their browser previews are described as simulated/sample-data experiences rather than connected backend deployments.
+- Removed the stale “183 lessons” Spanish Seekho claim. The product is now described by its verified A1–C2 learning pathways, with an explicit note that these are not official CEFR accreditation.
+- Added Spanish Seekho and Arcade Lab as independent live products. Arcade Lab's documented 28-game collection is distinguished from the main engineering case studies.
+- Presented VisionSpeak as a source-reviewed personal desktop prototype and labelled its browser preview as illustrative, not live YOLO inference.
+- Removed SmartAttend AI from the personal-project list and moved it into teaching/mentorship context as a student-built project with separate ownership.
+- Added direct CV PDF access, case-study/repository/product links, and Products/Teaching navigation destinations.
+- Expanded the README and project-plan notes to make content attribution, preview limitations, and release gates explicit.
+- Production remains unchanged. Vercel preview build and final typecheck are pending for this content batch; physical-device, accessibility and performance QA remain separate release gates.

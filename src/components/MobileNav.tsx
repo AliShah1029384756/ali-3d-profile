@@ -7,7 +7,9 @@ const links = [
   ["Identity", "#identity"],
   ["Journey", "#journey"],
   ["Expertise", "#skills"],
-  ["Projects", "#projects"],
+  ["Work", "#projects"],
+  ["Products", "#innovation"],
+  ["Teaching", "#mentorship"],
   ["Contact", "#contact"],
 ] as const;
 

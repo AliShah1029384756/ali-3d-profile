@@ -170,3 +170,9 @@ A READY Vercel deployment confirms the platform build completed; it does not est
 - [x] Disable camera, microphone and geolocation permissions on the portfolio origin (external demo sites are separate origins).
 - [x] Verify the response headers on the latest Vercel preview.
 - [ ] Evaluate a Content Security Policy only after testing Next.js, WebGL and generated metadata routes.
+
+
+## Phase 22 — Branded favicon
+
+- [x] Add a lightweight custom SVG favicon aligned with the site's AN brand mark.
+- [ ] Verify the generated favicon link in the latest preview document head.

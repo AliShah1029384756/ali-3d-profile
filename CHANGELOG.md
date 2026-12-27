@@ -231,3 +231,9 @@ Repository: `AliShah1029384756/ali-3d-profile`
 
 - Reconciled legacy `--body-face` / `--display-face` references with the actual Next.js font variables `--font-body` / `--font-display` across the global stylesheet.
 - This restores the intended typography consistently across the portfolio instead of silently falling back to Arial in those components.
+
+
+## 2026-12-27 — Phase 21 response security headers
+
+- Added `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`, `X-Frame-Options: DENY`, and a restrictive `Permissions-Policy` for camera, microphone, and geolocation.
+- HSTS continues to be supplied by Vercel over HTTPS. A strict CSP is intentionally deferred until the 3D/WebGL and generated metadata routes have a dedicated compatibility test.

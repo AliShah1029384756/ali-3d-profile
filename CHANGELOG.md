@@ -194,3 +194,10 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Added a browser-native Print / Save as PDF action with A4 print styles; no stale PDF artifact is exposed.
 - Updated hero/contact CV actions and sitemap to point to the new route.
 - Typecheck, production build and rendered print-layout QA remain pending on the preview deployment.
+
+
+## 2026-12-27 — Phase 17 keyboard navigation refinement
+
+- Added a visible-on-focus “Skip to main content” link so keyboard users can bypass the hero and interactive 3D scene.
+- Preserved the existing reduced-motion behavior for the new focus treatment.
+- Latest preview build and keyboard QA remain pending.

@@ -248,3 +248,9 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Ten public case-study, product, and demo destinations were fetched successfully; no URL errors were returned.
 - Preview responses carry Vercel's expected `noindex` header. Production indexing is reserved for the production domain after release.
 - Real-device, visual typography/layout, print-output, screen-reader, and full performance QA remain open.
+
+
+## 2026-12-27 — Phase 22 branded favicon
+
+- Added a lightweight custom SVG favicon aligned with the AN brand mark and dark-blue visual identity.
+- The App Router favicon convention serves it automatically; final head/build verification remains pending.

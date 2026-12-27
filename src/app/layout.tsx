@@ -14,21 +14,81 @@ const bodyFont = Inter({
   display: "swap",
 });
 
+const siteUrl = "https://ali-3d-profile.vercel.app";
+const siteTitle = "Syed Muhammad Ali Naqvi | Beyond the Screen";
+const siteDescription =
+  "Explore the work and journey of Syed Muhammad Ali Naqvi — Full-Stack Software Engineer focused on healthcare and EdTech, AI integration, and Computer Science education.";
+
 export const metadata: Metadata = {
-  title: "Syed Muhammad Ali Naqvi | Beyond the Screen",
-  description: "The interactive digital profile of Syed Muhammad Ali Naqvi — Full-Stack Software Engineer, AI Explorer, and Computer Science Educator.",
+  metadataBase: new URL(siteUrl),
+  title: siteTitle,
+  description: siteDescription,
   applicationName: "Syed Muhammad Ali Naqvi — Beyond the Screen",
-  metadataBase: new URL("https://ali-3d-profile.vercel.app"),
+  creator: "Syed Muhammad Ali Naqvi",
+  publisher: "Syed Muhammad Ali Naqvi",
+  alternates: {
+    canonical: "/",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
   openGraph: {
-    title: "Syed Muhammad Ali Naqvi | Beyond the Screen",
-    description: "Explore the work, journey, and ideas of Syed Muhammad Ali Naqvi.",
+    title: siteTitle,
+    description: siteDescription,
+    url: siteUrl,
+    siteName: "Beyond the Screen",
+    locale: "en_US",
     type: "website",
+    images: [
+      {
+        url: "/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: "Syed Muhammad Ali Naqvi — Beyond the Screen",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Syed Muhammad Ali Naqvi | Beyond the Screen",
-    description: "An interactive digital profile and 3D universe.",
+    title: siteTitle,
+    description: siteDescription,
+    images: ["/opengraph-image"],
   },
+};
+
+const personSchema = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: "Syed Muhammad Ali Naqvi",
+  url: siteUrl,
+  jobTitle: "Full-Stack Software Engineer and Computer Science Educator",
+  description: siteDescription,
+  alumniOf: {
+    "@type": "CollegeOrUniversity",
+    name: "FAST National University of Computer and Emerging Sciences",
+  },
+  sameAs: [
+    "https://github.com/AliShah1029384756",
+    "https://www.linkedin.com/in/syed-muhammad-ali-naqvi-1a9576331/",
+  ],
+  knowsAbout: [
+    "Full-stack software development",
+    "Artificial intelligence integration",
+    "Computer vision",
+    "Healthcare technology",
+    "Education technology",
+    "AI orchestration",
+    "Interactive 3D web development",
+    "Computer science education",
+  ],
 };
 
 export const viewport: Viewport = {
@@ -44,6 +104,12 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${displayFont.variable} ${bodyFont.variable}`}>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(personSchema).replace(/</g, "\\u003c"),
+          }}
+        />
         {children}
       </body>
     </html>

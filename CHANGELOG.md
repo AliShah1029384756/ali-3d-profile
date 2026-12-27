@@ -219,3 +219,9 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Expanded Person structured-data expertise to include healthcare technology, AI orchestration, and interactive 3D web development.
 - Corrected the CV stylesheet to use the actual Next.js font variables from the global design system.
 - Preview rebuild and rendered visual QA remain required.
+
+
+## 2026-12-27 — Phase 19 direct contact
+
+- Added a direct email CTA to the contact section using the address already published in the current CV.
+- Kept LinkedIn, GitHub and the print-ready CV route alongside email; no third-party contact form or paid backend is introduced.

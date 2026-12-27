@@ -18,8 +18,8 @@
 
 
 /* Phase 02 — typography and design-token foundation */
-body{--display-face:var(--font-display),Arial,sans-serif;--body-face:var(--font-body),Arial,sans-serif;font-family:var(--body-face)}
-h1,h2,h3,h4,.brand-name,.eyebrow,.section-kicker{font-family:var(--display-face)}
+body{--font-display:var(--font-display),Arial,sans-serif;--font-body:var(--font-body),Arial,sans-serif;font-family:var(--font-body)}
+h1,h2,h3,h4,.brand-name,.eyebrow,.section-kicker{font-family:var(--font-display)}
 :focus-visible{outline:2px solid var(--blue-bright);outline-offset:4px}
 ::selection{background:rgba(84,168,255,.42);color:#fff}
 
@@ -40,7 +40,7 @@ h1,h2,h3,h4,.brand-name,.eyebrow,.section-kicker{font-family:var(--display-face)
 .core-fallback{width:clamp(154px,34vw,278px);aspect-ratio:1;border:1px solid rgba(147,207,255,.55);border-radius:36%;display:grid;place-items:center;position:relative;transform:rotate(45deg);background:radial-gradient(circle at 35% 28%,rgba(168,222,255,.3),rgba(45,119,190,.13) 36%,rgba(5,13,27,.88) 72%);box-shadow:inset 0 0 48px rgba(84,168,255,.2),0 0 75px rgba(38,128,214,.18);animation:core-drift 7s ease-in-out infinite}
 .core-fallback:before,.core-fallback:after{content:"";position:absolute;inset:-13%;border:1px solid rgba(105,184,255,.5);border-radius:50%;transform:rotate(-45deg) scaleY(.42)}
 .core-fallback:after{inset:-25%;border-color:rgba(183,220,255,.24);transform:rotate(38deg) scaleY(.3)}
-.core-symbol{transform:rotate(-45deg);font-family:var(--display-face);font-size:clamp(25px,5vw,42px);font-weight:700;letter-spacing:.12em;color:#d9efff;text-shadow:0 0 24px rgba(105,184,255,.7)}
+.core-symbol{transform:rotate(-45deg);font-family:var(--font-display);font-size:clamp(25px,5vw,42px);font-weight:700;letter-spacing:.12em;color:#d9efff;text-shadow:0 0 24px rgba(105,184,255,.7)}
 .scene-canvas-layer canvas{position:relative;z-index:1}
 @keyframes core-drift{0%,100%{translate:0 0;rotate:0deg}50%{translate:0 -9px;rotate:3deg}}
 @media(prefers-reduced-motion:reduce){.core-fallback{animation:none}}
@@ -49,7 +49,7 @@ h1,h2,h3,h4,.brand-name,.eyebrow,.section-kicker{font-family:var(--display-face)
 
 /* Keyboard access for the interactive 3D core */
 .scene-accessible-control{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-.scene-accessible-control:focus-visible{position:absolute;left:50%;bottom:12px;z-index:5;width:auto;height:auto;margin:0;padding:10px 14px;overflow:visible;clip:auto;transform:translateX(-50%);border:1px solid rgba(143,190,255,.5);border-radius:999px;background:#091426;color:#e7f4ff;font:600 12px/1.2 var(--body-face,Arial,sans-serif);box-shadow:0 0 28px rgba(84,168,255,.22)}
+.scene-accessible-control:focus-visible{position:absolute;left:50%;bottom:12px;z-index:5;width:auto;height:auto;margin:0;padding:10px 14px;overflow:visible;clip:auto;transform:translateX(-50%);border:1px solid rgba(143,190,255,.5);border-radius:999px;background:#091426;color:#e7f4ff;font:600 12px/1.2 var(--font-body,Arial,sans-serif);box-shadow:0 0 28px rgba(84,168,255,.22)}
 
 
 /* Phase 01 — professional visual refinement
@@ -211,7 +211,7 @@ body {
   border-color: var(--line-soft);
 }
 .identity-stats div { border-right-color: var(--line-soft); }
-.identity-stats strong { font-family: var(--display-face); }
+.identity-stats strong { font-family: var(--font-display); }
 .timeline { max-width: 900px; margin-top: 52px; }
 .timeline-item { grid-template-columns: 58px 1fr; gap: 24px; padding-bottom: 42px; }
 .timeline-marker {
@@ -398,7 +398,7 @@ body {
 }
 .project-number {
   color: #b9d9fa;
-  font-family: var(--display-face);
+  font-family: var(--font-display);
   font-size: 13px;
   font-weight: 650;
   letter-spacing: .08em;
@@ -437,7 +437,7 @@ body {
   border-radius: 999px;
   background: rgba(5,13,25,.76);
   color: #a9c8e8;
-  font: 650 8px/1.2 var(--body-face, Arial, sans-serif);
+  font: 650 8px/1.2 var(--font-body, Arial, sans-serif);
   letter-spacing: .15em;
   text-align: center;
   cursor: pointer;
@@ -647,7 +647,7 @@ body {
   color: #c2e2ff;
   background: linear-gradient(145deg, rgba(21,52,83,.96), rgba(7,18,33,.98));
   box-shadow: 0 7px 22px rgba(0,0,0,.16), inset 0 1px rgba(255,255,255,.06);
-  font-family: var(--display-face);
+  font-family: var(--font-display);
   font-size: 11px;
   font-weight: 700;
 }
@@ -1075,7 +1075,7 @@ html.reveal-enabled .section.reveal-visible .project-card:nth-child(6) { transit
   border-radius: 7px;
   color: #071322;
   background: #c8e6ff;
-  font: 700 12px/1.3 var(--body-face, Arial, sans-serif);
+  font: 700 12px/1.3 var(--font-body, Arial, sans-serif);
   box-shadow: 0 8px 30px rgba(0,0,0,.3);
 }
 .skip-link:focus {

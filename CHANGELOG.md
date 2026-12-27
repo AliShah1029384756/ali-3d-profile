@@ -184,3 +184,13 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Verified the existing public CV PDF in the legacy portfolio repository has PDF metadata dated 27 August 2026, before the 26 December employer correction.
 - Replaced direct PDF links in the 3D profile with the current CV webpage; labels now say “View CV” rather than promising a current download.
 - Added a release gate to refresh and verify the downloadable PDF before reintroducing a download CTA.
+
+
+## 2026-12-27 — Phase 16 print-ready CV
+
+- Added a dedicated `/cv` route inside the 3D portfolio, using the verified master profile and current project records.
+- Included the corrected Atlas Honda Limited motorcycle-business internship, ongoing school/college teaching and hostel-w arden responsibilities, BSCS education, evidence-based technical skills, selected engineering work and independent products.
+- Preserved team attribution for AutiSmart, academic-prototype boundaries for ClinicOS/SchoolIEP, CEFR accreditation caveat for Spanish Seekho, and the illustrative-preview limitation for VisionSpeak.
+- Added a browser-native Print / Save as PDF action with A4 print styles; no stale PDF artifact is exposed.
+- Updated hero/contact CV actions and sitemap to point to the new route.
+- Typecheck, production build and rendered print-layout QA remain pending on the preview deployment.

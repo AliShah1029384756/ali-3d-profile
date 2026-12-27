@@ -177,3 +177,10 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Added direct CV PDF access, case-study/repository/product links, and Products/Teaching navigation destinations.
 - Expanded the README and project-plan notes to make content attribution, preview limitations, and release gates explicit.
 - Production remains unchanged. Vercel preview build and final typecheck are pending for this content batch; physical-device, accessibility and performance QA remain separate release gates.
+
+
+### Phase 15 follow-up — CV artifact integrity
+
+- Verified the existing public CV PDF in the legacy portfolio repository has PDF metadata dated 27 August 2026, before the 26 December employer correction.
+- Replaced direct PDF links in the 3D profile with the current CV webpage; labels now say “View CV” rather than promising a current download.
+- Added a release gate to refresh and verify the downloadable PDF before reintroducing a download CTA.

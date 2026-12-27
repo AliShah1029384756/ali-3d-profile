@@ -160,3 +160,13 @@ A READY Vercel deployment confirms the platform build completed; it does not est
 
 - [x] Replace stale font-variable references with the actual Next.js `--font-body` and `--font-display` variables across global styles.
 - [ ] Verify the resulting font rendering in the latest preview at desktop and mobile sizes.
+
+
+## Phase 21 — Response security headers
+
+- [x] Add MIME sniffing protection.
+- [x] Set a strict cross-origin referrer policy.
+- [x] Prevent framing of the portfolio.
+- [x] Disable camera, microphone and geolocation permissions on the portfolio origin (external demo sites are separate origins).
+- [ ] Verify the response headers on the latest Vercel preview.
+- [ ] Evaluate a Content Security Policy only after testing Next.js, WebGL and generated metadata routes.

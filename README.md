@@ -55,4 +55,4 @@ A dedicated, verified CV page is available at `/cv`. Its **Print / Save as PDF**
 
 ## Current release state
 
-The professional polish work is maintained on the `polish/phase-01-professional-foundation` preview branch. Its latest deployment reached READY. The production branch has not been changed by this work. Physical-device and final accessibility/performance checks remain release gates.
+The professional polish work is maintained on the `polish/phase-01-professional-foundation` preview branch. An earlier preview build reached READY; the latest content, CV, and accessibility commits are awaiting a fresh preview build. The production branch has not been changed by this work. Physical-device and final accessibility/performance checks remain release gates.

@@ -201,3 +201,13 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Added a visible-on-focus “Skip to main content” link so keyboard users can bypass the hero and interactive 3D scene.
 - Preserved the existing reduced-motion behavior for the new focus treatment.
 - Latest preview build and keyboard QA remain pending.
+
+
+## 2026-12-27 — Preview build verification
+
+- Vercel preview deployment for commit `edb78f8da1ab11669af350aff00a72f7c43ae43d` reached **READY**.
+- Next.js 15.5.31 compiled successfully; lint/type validity checks completed; static page generation completed (7/7).
+- Build output includes the homepage, the new `/cv` route, `robots.txt`, and `sitemap.xml`.
+- Shared first-load JavaScript is 103 kB; homepage route report is 2.97 kB. The 3D scene is dynamically loaded, so the route report is not the full interactive-scene payload.
+- Non-blocking warnings: existing npm `cache-dir` environment configuration warning and the expected Edge-runtime/static-generation warning for the generated Open Graph image route.
+- Build verification does not replace visual inspection, print-output testing, real-device QA, screen-reader checks, or performance measurements.

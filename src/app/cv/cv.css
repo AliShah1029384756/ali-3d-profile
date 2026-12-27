@@ -189,7 +189,6 @@
     box-shadow: none;
   }
   .cv-header,
-  .cv-section,
   .cv-entry,
   .cv-footer {
     break-inside: avoid;

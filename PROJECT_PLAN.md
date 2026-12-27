@@ -78,3 +78,40 @@
 
 ## Definition of done
 A phase is complete only when its planned sub-points are implemented, checked on mobile and desktop where applicable, basic accessibility is considered, and the result is recorded here and in CHANGELOG.md.
+
+
+## Implementation reconciliation — 27 December 2026
+
+The original 12-phase roadmap is retained as the planning baseline. The following implementation and release facts supersede older status statements where they differ:
+
+- The `polish/phase-01-professional-foundation` branch is 47 commits ahead of `main`, with no commits behind the merge base. It contains the visual, responsive, 3D, navigation, SEO, social-preview, professional-content and scroll-reveal work recorded in `CHANGELOG.md`.
+- The branch's latest Vercel preview deployment reached **READY** for commit `e5d2519`. Production remains on `main` and has not been changed by this work.
+- Draft PR #1 integrates the existing branch into `main`; it remains unmerged pending review and release checks.
+- A generated 1200×630 Open Graph image, Person structured data, canonical metadata, `robots.txt` and `sitemap.xml` are present on the preview branch. This supersedes the earlier note that the social-preview image was not configured.
+- Phase 15 updates the public presentation layer from the canonical, verified profile and repository records. It corrects the Atlas Honda employer, makes project attribution explicit, adds direct case-study/repository/demo/CV links, and distinguishes independent products, prototypes, simulated previews and student-owned work.
+- The previous Spanish Seekho “183 lessons” statement was removed because the current canonical source record does not support that exact count. The page now uses the verified A1–C2 pathway description without implying official CEFR accreditation.
+- SmartAttend AI is student-built and is shown only in the teaching/mentorship context. It is not presented as Ali's personal project.
+- ClinicOS and SchoolIEP are academic prototypes; their browser previews are sample-data simulations and must not be described as connected backend deployments.
+- VisionSpeak's browser preview is illustrative and does not run the original YOLO inference or Windows speech engine.
+
+## Phase 15 — Evidence-first content and visitor paths
+
+**Implemented on preview branch; deployment verification pending.**
+
+- [x] Correct the internship employer and motorcycle-business context.
+- [x] Prioritize three engineering case studies: AutiSmart, ClinicOS and SchoolIEP.
+- [x] Add direct public case-study, repository and clearly labelled preview links.
+- [x] Separate independent live products (Spanish Seekho and Arcade Lab) from academic engineering prototypes.
+- [x] Label VisionSpeak as a personal desktop prototype with an illustrative browser preview.
+- [x] Move student-built SmartAttend AI into mentorship context with explicit student ownership.
+- [x] Add direct CV PDF access.
+- [x] Add Products and Teaching destinations to desktop/mobile navigation.
+- [x] Document content and attribution rules in README and CHANGELOG.
+- [ ] Confirm Vercel preview build and TypeScript checks after the latest commits.
+- [ ] Verify all linked destinations from the deployed preview.
+- [ ] Complete mobile physical-device review, keyboard/screen-reader review, WebGL-disabled fallback, reduced-motion, cross-browser and performance checks.
+- [ ] Update the acceptance report with actual test evidence before merging/releasing.
+
+## Current release gates
+
+A READY Vercel deployment confirms the platform build completed; it does not establish WCAG conformance, real-device performance, browser compatibility or production readiness. Do not merge/promote to production until the latest content batch has a successful preview build, all public links are checked, and the remaining manual QA limitations are explicitly accepted or resolved.

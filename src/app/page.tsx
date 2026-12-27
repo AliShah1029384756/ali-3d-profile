@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowUpRight, BrainCircuit, BriefcaseBusiness, Code2, Cpu, GraduationCap, Layers3, Sparkles } from "lucide-react";
+import { ArrowDown, ArrowUpRight, BrainCircuit, Code2, Cpu, GraduationCap, Layers3, Sparkles } from "lucide-react";
 import SceneLoader from "@/components/scene/SceneLoader";
 import MobileNav from "@/components/MobileNav";
 import ScrollReveal from "@/components/ScrollReveal";
@@ -18,7 +18,10 @@ const skills = [
   { name: "Data & BI Learning", detail: "Power BI, data modelling, DAX, and Microsoft Fabric coursework — not a PL-300 certification", icon: Sparkles },
 ];
 
-const projects = [
+type FeaturedProject = { name: string; type: string; status: string; detail: string; caseStudy: string; repository: string; preview: string; previewLabel: string; };
+type IndependentProject = { name: string; type: string; status: string; detail: string; website?: string; repository: string; preview?: string; previewLabel?: string; };
+
+const projects: FeaturedProject[] = [
   {
     name: "AutiSmart",
     type: "HEALTHCARE TECHNOLOGY · TEAM FINAL YEAR PROJECT",
@@ -51,7 +54,7 @@ const projects = [
   },
 ];
 
-const independentProjects = [
+const independentProjects: IndependentProject[] = [
   {
     name: "Spanish Seekho",
     type: "INDEPENDENT EDTECH PRODUCT",
@@ -130,13 +133,13 @@ export default function Home() {
 
       <section className="section" id="projects">
         <div className="section-kicker">04 / SELECTED PROJECTS</div><h2>Ideas, shaped into useful digital experiences.</h2><p className="section-intro">A curated look at learning platforms, assistive technology, and interactive experiments — with a closer look at a featured build.</p>
-        <div className="project-grid">{projects.map((item,i)=><article className={i===0 ? "project-card project-card-featured" : "project-card"} key={item.name}><div className="project-top"><span className="project-number">0{i+1}</span><span className="project-label">{item.status}</span></div><small>{item.type}</small><h3>{item.name}</h3><p>{item.detail}</p><div className="project-actions"><a className="project-action" href={item.caseStudy} target="_blank" rel="noreferrer">Case study <ArrowUpRight size={13}/></a><a className="project-action" href={item.repository} target="_blank" rel="noreferrer">Repository <ArrowUpRight size={13}/></a><a className="project-action" href={item.preview} target="_blank" rel="noreferrer">{item.previewLabel} <ArrowUpRight size={13}/></a></div></article>)}</div>
+        <div className="project-grid project-grid-featured">{projects.map((item,i)=><article className={i===0 ? "project-card project-card-featured" : "project-card"} key={item.name}><div className="project-top"><span className="project-number">0{i+1}</span><span className="project-label">{item.status}</span></div><small>{item.type}</small><h3>{item.name}</h3><p>{item.detail}</p><div className="project-actions"><a className="project-action" href={item.caseStudy} target="_blank" rel="noreferrer">Case study <ArrowUpRight size={13}/></a><a className="project-action" href={item.repository} target="_blank" rel="noreferrer">Repository <ArrowUpRight size={13}/></a><a className="project-action" href={item.preview} target="_blank" rel="noreferrer">{item.previewLabel} <ArrowUpRight size={13}/></a></div></article>)}</div>
         <a className="text-link" href="https://alishah1029384756.github.io/AliShah1029384756/projects.html" target="_blank" rel="noreferrer">Explore the broader project directory <ArrowUpRight size={15}/></a>
       </section>
 
       <section className="section" id="innovation">
         <div className="section-kicker">05 / INDEPENDENT PRODUCTS &amp; EXPERIMENTS</div><h2>Products built to teach, explore, and play.</h2><p className="section-intro">Beyond the selected engineering projects, these independent builds show how I turn learning goals and practical ideas into accessible digital experiences.</p>
-        <div className="project-grid">{independentProjects.map((item,i)=><article className="project-card" key={item.name}><div className="project-top"><span className="project-number">0{i+1}</span><span className="project-label">{item.status}</span></div><small>{item.type}</small><h3>{item.name}</h3><p>{item.detail}</p><div className="project-actions">{item.website && <a className="project-action" href={item.website} target="_blank" rel="noreferrer">Open product <ArrowUpRight size={13}/></a>}<a className="project-action" href={item.repository} target="_blank" rel="noreferrer">Repository <ArrowUpRight size={13}/></a>{item.preview && <a className="project-action" href={item.preview} target="_blank" rel="noreferrer">{item.previewLabel} <ArrowUpRight size={13}/></a>}</div></article>)}</div>
+        <div className="project-grid project-grid-products">{independentProjects.map((item,i)=><article className="project-card" key={item.name}><div className="project-top"><span className="project-number">0{i+1}</span><span className="project-label">{item.status}</span></div><small>{item.type}</small><h3>{item.name}</h3><p>{item.detail}</p><div className="project-actions">{item.website && <a className="project-action" href={item.website} target="_blank" rel="noreferrer">Open product <ArrowUpRight size={13}/></a>}<a className="project-action" href={item.repository} target="_blank" rel="noreferrer">Repository <ArrowUpRight size={13}/></a>{item.preview && <a className="project-action" href={item.preview} target="_blank" rel="noreferrer">{item.previewLabel} <ArrowUpRight size={13}/></a>}</div></article>)}</div>
       </section>
       <section className="section" id="mentorship">
         <div className="section-kicker">06 / TEACHING &amp; MENTORSHIP</div><h2>Helping people turn curiosity into capability.</h2><p className="section-intro">Teaching is part of my professional identity, not a footnote. I teach Computer Science for college students and guide learners through project framing, practical development, and responsible use of AI tools.</p>

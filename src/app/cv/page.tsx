@@ -175,7 +175,7 @@ export default function CVPage() {
               <p className="cv-note">{project.contribution}</p>
               <div className="cv-project-links">
                 {project.links.map(([label, url]) => (
-                  <a href={url} target="_blank" rel="noreferrer" key={url}>{label} ↗</a>
+                  <a href={url} target={url.startsWith("/") ? undefined : "_blank"} rel={url.startsWith("/") ? undefined : "noreferrer"} key={url}>{label} ↗</a>
                 ))}
               </div>
             </div>

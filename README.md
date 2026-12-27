@@ -8,9 +8,9 @@ An immersive, mobile-first professional digital identity for **Syed Muhammad Ali
 - Three.js / React Three Fiber 3D identity scene
 - Responsive, content-first layout with a semantic DOM fallback when WebGL is unavailable
 - Accessible mobile navigation, keyboard focus states and reduced-motion support
-- Professional journey, evidence-based skills, selected engineering projects, independent products and teaching/mentorship
+- Professional journey, evidence-based skills, five source-backed project case studies, independent products and teaching/mentorship
 - Direct case-study, repository, product and CV links
-- Canonical metadata, Person structured data, generated Open Graph image, robots.txt and sitemap.xml
+- Canonical metadata, Person structured data, generated Open Graph image, SVG favicon, robots.txt, sitemap.xml and baseline security headers
 
 ## Project presentation rules
 

@@ -123,3 +123,18 @@ A READY Vercel deployment confirms the platform build completed; it does not est
 - The PDF metadata identifies it as generated on 27 August 2026, before the 26 December correction to the Atlas Honda employer/business context.
 - The 3D profile therefore links to the current CV webpage only; it does not advertise the older PDF as current.
 - [ ] Refresh the downloadable PDF from the verified current CV content and verify the resulting file before adding a direct download link.
+
+
+## Phase 16 — Print-ready CV route
+
+**Implemented on preview branch; build and print QA pending.**
+
+- [x] Create a dedicated CV route within the primary 3D portfolio.
+- [x] Populate it from the verified professional profile and current project records.
+- [x] Preserve team/student attribution and prototype/demo limitations.
+- [x] Add a browser print action and A4 print stylesheet.
+- [x] Link hero and contact CV actions to the new route.
+- [x] Add the CV route to the sitemap.
+- [ ] Verify typecheck and production build.
+- [ ] Inspect rendered CV on mobile and desktop.
+- [ ] Test browser print/save-to-PDF output and page breaks.

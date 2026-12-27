@@ -115,3 +115,11 @@ The original 12-phase roadmap is retained as the planning baseline. The followin
 ## Current release gates
 
 A READY Vercel deployment confirms the platform build completed; it does not establish WCAG conformance, real-device performance, browser compatibility or production readiness. Do not merge/promote to production until the latest content batch has a successful preview build, all public links are checked, and the remaining manual QA limitations are explicitly accepted or resolved.
+
+
+### CV artifact freshness gate — 27 December 2026
+
+- The legacy portfolio repository contains a public CV HTML page and a separate PDF artifact.
+- The PDF metadata identifies it as generated on 27 August 2026, before the 26 December correction to the Atlas Honda employer/business context.
+- The 3D profile therefore links to the current CV webpage only; it does not advertise the older PDF as current.
+- [ ] Refresh the downloadable PDF from the verified current CV content and verify the resulting file before adding a direct download link.

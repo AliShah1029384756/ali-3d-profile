@@ -174,7 +174,7 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Added Spanish Seekho and Arcade Lab as independent live products. Arcade Lab's documented 28-game collection is distinguished from the main engineering case studies.
 - Presented VisionSpeak as a source-reviewed personal desktop prototype and labelled its browser preview as illustrative, not live YOLO inference.
 - Removed SmartAttend AI from the personal-project list and moved it into teaching/mentorship context as a student-built project with separate ownership.
-- Added direct CV PDF access, case-study/repository/product links, and Products/Teaching navigation destinations.
+- Added a direct link to the current CV webpage, case-study/repository/product links, and Products/Teaching navigation destinations.
 - Expanded the README and project-plan notes to make content attribution, preview limitations, and release gates explicit.
 - Production remains unchanged. Vercel preview build and final typecheck are pending for this content batch; physical-device, accessibility and performance QA remain separate release gates.
 

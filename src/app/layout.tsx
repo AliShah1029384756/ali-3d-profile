@@ -83,8 +83,11 @@ const personSchema = {
     "Full-stack software development",
     "Artificial intelligence integration",
     "Computer vision",
-    "Computer science education",
+    "Healthcare technology",
     "Education technology",
+    "AI orchestration",
+    "Interactive 3D web development",
+    "Computer science education",
   ],
 };
 

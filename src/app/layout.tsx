@@ -17,7 +17,7 @@ const bodyFont = Inter({
 const siteUrl = "https://ali-3d-profile.vercel.app";
 const siteTitle = "Syed Muhammad Ali Naqvi | Beyond the Screen";
 const siteDescription =
-  "Explore the work, journey, and ideas of Syed Muhammad Ali Naqvi — Full-Stack Software Engineer, AI Integration enthusiast, and Computer Science Educator.";
+  "Explore the work and journey of Syed Muhammad Ali Naqvi — Full-Stack Software Engineer focused on healthcare and EdTech, AI integration, and Computer Science education.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

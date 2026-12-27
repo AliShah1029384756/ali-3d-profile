@@ -154,3 +154,9 @@ A READY Vercel deployment confirms the platform build completed; it does not est
 - [x] Add a direct email CTA using the address already published in the current CV.
 - [x] Keep LinkedIn, GitHub and the print-ready CV as parallel contact paths.
 - [x] Avoid adding a third-party form or paid backend.
+
+
+## Phase 20 — Typography token correction
+
+- [x] Replace stale font-variable references with the actual Next.js `--font-body` and `--font-display` variables across global styles.
+- [ ] Verify the resulting font rendering in the latest preview at desktop and mobile sizes.

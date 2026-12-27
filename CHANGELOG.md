@@ -225,3 +225,9 @@ Repository: `AliShah1029384756/ali-3d-profile`
 
 - Added a direct email CTA to the contact section using the address already published in the current CV.
 - Kept LinkedIn, GitHub and the print-ready CV route alongside email; no third-party contact form or paid backend is introduced.
+
+
+## 2026-12-27 — Phase 20 design-token correction
+
+- Reconciled legacy `--body-face` / `--display-face` references with the actual Next.js font variables `--font-body` / `--font-display` across the global stylesheet.
+- This restores the intended typography consistently across the portfolio instead of silently falling back to Arial in those components.

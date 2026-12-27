@@ -254,3 +254,14 @@ Repository: `AliShah1029384756/ali-3d-profile`
 
 - Added a lightweight custom SVG favicon aligned with the AN brand mark and dark-blue visual identity.
 - The App Router favicon convention serves it automatically; final head/build verification remains pending.
+
+
+## 2026-12-27 — Phase 23 source-backed case-study system
+
+- Added five first-party static case-study routes: AutiSmart, Personal AI Agent, VisionSpeak, Spanish Seekho, and Arcade Lab.
+- Replaced links to older external ClinicOS/SchoolIEP case-study pages with first-party case studies based on the canonical source records.
+- Removed ClinicOS and SchoolIEP from the featured list because their canonical audits explicitly say individual solo/team contribution needs owner confirmation; their previews are disconnected sample-data experiences. No repository source was changed.
+- Promoted Personal AI Agent and VisionSpeak into the selected engineering work list with explicit prototype/runtime/hardware QA boundaries.
+- Kept Spanish Seekho and Arcade Lab as independent products with their live product and repository links.
+- Updated the CV to the same verified project selection and added all five case-study routes to the sitemap.
+- The previous Phase 15 project selection is superseded by this ownership/evidence-based selection.

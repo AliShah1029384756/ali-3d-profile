@@ -265,3 +265,12 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Kept Spanish Seekho and Arcade Lab as independent products with their live product and repository links.
 - Updated the CV to the same verified project selection and added all five case-study routes to the sitemap.
 - The previous Phase 15 project selection is superseded by this ownership/evidence-based selection.
+
+
+## 2026-12-27 — Latest build and release checkpoint
+
+- Latest branch head `6de7b01b3384bc6fdf3d028741d0907b7dfac418` reached Vercel **READY**.
+- Next.js 15.5.31 compiled successfully, lint/type validation completed, and static generation completed (13/13).
+- Build output includes the CV, favicon, robots, sitemap, and all five static project case-study routes.
+- External preview fetches remain blocked by Vercel authentication (`login_required`); browser-based visual QA did not start because the connected automation wallet balance is insufficient.
+- Production `main` remains unchanged. The PR remains draft pending visual, device, accessibility, performance, print, and final release checks.

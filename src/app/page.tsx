@@ -85,6 +85,7 @@ const independentProjects: IndependentProject[] = [
 export default function Home() {
   return (
     <main className="site-shell">
+      <a className="skip-link" href="#identity">Skip to main content</a>
       <ScrollReveal />
       <header className="topbar">
         <a className="brand" href="#home" aria-label="Syed Muhammad Ali Naqvi home">

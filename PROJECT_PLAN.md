@@ -136,7 +136,7 @@ A READY Vercel deployment confirms the platform build completed; it does not est
 - [x] Add a keyboard skip-to-content link on the main portfolio page.
 - [x] Link hero and contact CV actions to the new route.
 - [x] Add the CV route to the sitemap.
-- [ ] Verify typecheck and production build.
+- [x] Verify typecheck and production build on the latest branch head (Next.js build completed; lint/type validation passed; 13/13 static pages generated).
 - [ ] Inspect rendered CV on mobile and desktop.
 - [ ] Test browser print/save-to-PDF output and page breaks.
 
@@ -175,12 +175,13 @@ A READY Vercel deployment confirms the platform build completed; it does not est
 ## Phase 22 — Branded favicon
 
 - [x] Add a lightweight custom SVG favicon aligned with the site's AN brand mark.
-- [ ] Verify the generated favicon link in the latest preview document head.
+- [x] Confirm the /icon.svg favicon route is included in the successful latest build output.
+- [ ] Verify the generated favicon link in the deployed document head.
 
 
 ## Phase 23 — Source-backed case-study system and ownership reconciliation
 
-**Implemented on preview branch; build and route QA pending.**
+**Implemented on preview branch; latest build passed; deployed HTTP/visual QA remains blocked by Vercel preview protection.**
 
 - [x] Create five first-party static case-study routes: AutiSmart, Personal AI Agent, VisionSpeak, Spanish Seekho, and Arcade Lab.
 - [x] Use canonical source records for role, scope, technologies, capabilities, and verification boundaries.
@@ -189,7 +190,22 @@ A READY Vercel deployment confirms the platform build completed; it does not est
 - [x] Promote Personal AI Agent and VisionSpeak with explicit runtime/hardware validation boundaries.
 - [x] Keep Spanish Seekho and Arcade Lab separate as independent live products.
 - [x] Align the CV and sitemap with all five first-party case studies.
-- [ ] Verify all five case-study routes are statically generated and return HTTP 200.
-- [ ] Verify their metadata, outbound links, and mobile layout on the preview.
+- [x] Verify all five case-study routes are included in the latest successful static generation output (13/13 pages).
+- [ ] Verify their deployed HTTP responses, metadata, outbound links, and mobile layout on the preview.
 
 **Attribution decision:** ClinicOS and SchoolIEP remain in the wider repository history but are not presented as featured work until the owner confirms the precise personal/team contribution. This avoids implying sole authorship or production readiness from maintainer status alone.
+
+
+## Latest build and release checkpoint — 27 December 2026
+
+- Latest branch head: `6de7b01b3384bc6fdf3d028741d0907b7dfac418`.
+- Vercel preview deployment: READY.
+- Next.js 15.5.31 compilation: successful.
+- Lint/type validity checks: completed successfully.
+- Static generation: 13/13 pages.
+- Generated routes include `/`, `/cv`, `/icon.svg`, `/robots.txt`, `/sitemap.xml`, and all five `/work/*` case studies.
+- Latest build output reports 103 kB shared first-load JavaScript and 3.04 kB route JS for the homepage.
+- External deployed-page QA is blocked: the preview requires Vercel authentication and the external fetcher reports `login_required`. Browser automation did not start because its wallet balance is insufficient. Do not mark visual/HTTP/device checks complete.
+- Current Vercel project domain inventory contains only `ali-3d-profile.vercel.app`; no custom domain is attached.
+- Production `main` is unchanged. The PR remains open and draft; the two production-side commits since the merge base are an add-favicon commit and its revert. The feature branch intentionally restores the favicon.
+- Next: obtain authorized preview inspection access, complete desktop/mobile/print/accessibility/performance checks, reconcile the two production-side commits in the PR merge, then release only after acceptance gates pass.

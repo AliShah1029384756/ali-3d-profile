@@ -5,7 +5,7 @@ import MobileNav from "@/components/MobileNav";
 
 const journey = [
   { date: "27 JUN — 7 AUG 2026", title: "Digital Marketing Intern", place: "Atlas Honda Pakistan · Head Office, MacLeod Road, Lahore", detail: "Gained practical exposure to Power BI, Power Query, Microsoft Fabric, data preparation, data modelling, DAX fundamentals, and dashboard-oriented reporting." },
-  { date: "AUG 2022 — PRESENT", title: "Computer Science Educator & Computer Lab In-Charge", place: "Al Bethat Boys School & College", detail: "Taught Computer Science and programming, prepared learning material, supported practical sessions, and helped students apply core computing concepts." },
+  { date: "AUG 2022 — PRESENT", title: "Computer Science Educator & Computer Lab In-Charge", place: "Al-Bi’that Boys School & College", detail: "Taught Computer Science and programming, prepared learning material, supported practical sessions, and helped students apply core computing concepts." },
   { date: "AUG 2022 — AUG 2026", title: "Hostel Warden & Student Mentor", place: "Bethat Trust Student Hostel", detail: "Supported hostel operations, student welfare and discipline, and provided academic guidance in a structured residential learning environment." },
   { date: "2022 — 2026", title: "BS Computer Science", place: "FAST-NUCES · Chiniot-Faisalabad Campus", detail: "Completed a Bachelor of Science in Computer Science, building foundations across software engineering, systems, and practical computing." },
 ];

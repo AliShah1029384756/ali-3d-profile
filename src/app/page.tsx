@@ -4,7 +4,7 @@ import SceneLoader from "@/components/scene/SceneLoader";
 const journey = [
   { date: "2022 — 2026", title: "BS Computer Science", place: "FAST-NUCES", detail: "A journey through computer science, software engineering, and building practical solutions." },
   { date: "AUG 2022 — PRESENT", title: "Educator & Hostel Warden", place: "Al-Bi’that Boys School & College", detail: "Teaching, mentoring students, and supporting the day-to-day hostel environment." },
-  { date: "JUN — AUG 2026", title: "Digital Marketing Intern", place: "Atlas Honda Cars (Pakistan) Ltd.", detail: "Worked with the digital marketing team at the head office in Lahore." },
+  { date: "27 JUN — 7 AUG 2026", title: "Digital Marketing Intern", place: "Atlas Honda Pakistan · Head Office, MacLeod Road, Lahore", detail: "Gained practical exposure to Power BI, Microsoft Fabric, data modelling, and DAX within the digital marketing internship." },
 ];
 
 const skills = [

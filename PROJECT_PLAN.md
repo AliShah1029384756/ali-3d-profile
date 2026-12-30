@@ -35,7 +35,7 @@
 - Existing Next.js application and initial 3D canvas are present.
 - Existing page has profile sections and a basic rotating geometric core with orbital rings.
 - This is a foundation only; the full interactive 3D experience is **not complete**.
-- Phase 01 Foundation & audit: **COMPLETE (repository/deployment baseline)**. GitHub source audit and production build/type-check evidence are recorded. Static mobile review is complete; real-device visual/performance QA remains scheduled for Phase 10. The social-preview image is not configured yet and is scheduled for Phase 11.
+- Phase 01 Foundation & audit: **COMPLETE (repository/deployment baseline)**. GitHub source audit and production build/type-check evidence are recorded. Static mobile review is complete; real-device visual/performance QA remains scheduled for Phase 10. SEO/social preview routes and metadata are implemented and verified on the isolated preview; external indexing and social cache refresh are not verified.
 - Phase 02 Visual identity: **IN PROGRESS**. Semantic palette, spacing/layout tokens, optimized Space Grotesk / Inter typography, focus styling and initial loading/fallback visual system are implemented. Final visual review and scene lighting/motion consistency remain.
 - Phase 03 3D engine: **IN PROGRESS — implementation complete, device QA pending**. Responsive camera rig, adaptive star/particle counts, orbiting satellites, tap-to-activate core feedback, reduced-motion handling, keyboard activation and fallback behavior are implemented. Real-device mobile interaction/performance and WebGL-disabled fallback testing remain.
 
@@ -96,8 +96,8 @@ A phase is complete only when its planned sub-points are implemented, checked on
 - AutiSmart is described as an assistive healthcare project and explicitly not a diagnostic tool. No unsupported model-performance, clinical-validation, or outcome claims are added.
 - VisionSpeak and SmartAttend-AI are not featured until their repository mapping, project status, and individual contribution are verified.
 - Updated the homepage skills taxonomy to distinguish full-stack engineering, backend/API work, AI integration/orchestration, BI exposure, systems/programming, and CS education.
-- Teaching / computer-lab role is shown from August 2022 without an assumed end date; the current master record flags the exact end/current status for confirmation. Hostel Warden & Student Mentor is shown as August 2022–August 2026, matching the LinkedIn export record.
-- The school name follows the corrected master-profile spelling, “Al Bethat Boys School & College”; hostel experience is listed separately as “Bethat Trust Student Hostel.”
+- Teaching / computer-lab role is shown from August 2022 — PRESENT. Hostel Warden & Student Mentor is shown separately as August 2022–August 2026.
+- The school name is “Al-Bi’that Boys School & College”; hostel experience is listed separately as “Bethat Trust Student Hostel.”
 - Project cards currently remain non-linked summaries; repository URLs and public visibility must be checked before adding project-specific links.
 
 
@@ -112,7 +112,7 @@ A phase is complete only when its planned sub-points are implemented, checked on
 - Converted the six selected project summaries into native expandable disclosures so visitors can scan the project grid first and open individual overviews on demand.
 - Kept all six descriptions grounded in the current public CV-backed project summaries; no new technologies, metrics, repository links, or completion claims were introduced.
 - Added keyboard-visible focus treatment and a 44px minimum disclosure target, with reduced-motion handling for the indicator.
-- Preview build and responsive review are pending. Project-specific links remain withheld until verified.
+- Latest preview build reached READY; homepage, metadata, robots, sitemap and both social image routes were checked successfully. Project-specific links remain withheld until verified.
 
 
 ## 2026-12-31 — SEO/social preview implementation
@@ -138,3 +138,12 @@ A phase is complete only when its planned sub-points are implemented, checked on
 - Preview deployment for commit `37b5aa7cc0687c789da52895167ffddcf73e09eb` reached READY; homepage returned HTTP 200 and canonical metadata remained correct.
 - Corrected the school name in the education/teaching timeline to `Al-Bi’that Boys School & College` in commit `d122002e503762c6d3e8bf7738138df892990862`; its preview build is pending verification.
 - Source review does not replace physical mobile, assistive technology, or WebGL-disabled device testing. Production `main` remains untouched.
+
+
+## 2026-12-31 — final source and preview audit
+- Latest feature-branch commit `55f566a19ea6c75f40f613d3255f616336398216` reached Vercel READY; preview homepage returned HTTP 200 and includes the corrected school name and canonical metadata.
+- Rechecked `/robots.txt`, `/sitemap.xml`, `/opengraph-image`, and `/twitter-image`; all returned HTTP 200. Preview responses carry `noindex`, as expected for a preview deployment.
+- Re-reviewed the responsive CSS, mobile navigation, scene loader, CSS fallback and 3D scene source. No source-level blocker was identified in this pass. Reduced-motion mode uses demand rendering; activation changes update React state and are expected to request a new frame, but this interaction still requires browser/device validation.
+- The stylesheet contains layered phase-specific additions and repeated selectors. A broad CSS consolidation was deliberately deferred rather than risk a visual regression without browser-based comparison.
+- GitHub comparison confirms the feature branch is 49 commits ahead of `main` and 0 commits behind. No merge or production deployment was performed.
+- Outstanding release gates: real-phone layout/touch/performance check, keyboard and screen-reader walkthrough, WebGL-disabled fallback check, and visual confirmation of the reduced-motion activation interaction. Search-engine indexing and social-platform cache refresh are also external checks.

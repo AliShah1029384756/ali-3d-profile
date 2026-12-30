@@ -104,3 +104,11 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Added native `<details>` disclosures to the six featured project cards, reducing always-visible text density while preserving access to each project overview.
 - Styled the disclosure summary as a clear, keyboard-accessible control with a visible focus state and reduced-motion-aware indicator.
 - Used only existing verified descriptions; no new project claims or links were added.
+
+
+## 2026-12-31 — SEO/social preview build repair
+- Added crawler directives and a canonical single-page sitemap through Next.js metadata routes.
+- Added branded 1200×630 Open Graph and Twitter/X image routes.
+- Diagnosed the first preview build failure from Vercel build logs: Satori rejected a text-plus-span name container without explicit flex display.
+- Corrected the name container in both image routes with explicit flex layout and baseline alignment.
+- A fresh preview deployment is queued; route and image verification is pending. Production was not changed.

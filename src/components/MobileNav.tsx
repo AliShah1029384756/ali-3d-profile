@@ -14,7 +14,16 @@ export default function MobileNav() {
   const menuRef = useRef<HTMLDetailsElement>(null);
 
   return (
-    <details className="mobile-nav" ref={menuRef}>
+    <details
+      className="mobile-nav"
+      ref={menuRef}
+      onKeyDown={(event) => {
+        if (event.key === "Escape" && menuRef.current?.open) {
+          menuRef.current.open = false;
+          menuRef.current.querySelector("summary")?.focus();
+        }
+      }}
+    >
       <summary aria-label="Toggle navigation menu" aria-controls="mobile-navigation">
         <span aria-hidden="true">☰</span>
       </summary>

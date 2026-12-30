@@ -30,7 +30,7 @@ const projects = [
 export default function Home() {
   return (
     <main className="site-shell" id="main-content" tabIndex={-1}>
-      <a className="skip-link" href="#main-content">Skip to content</a>
+      <a className="skip-link" href="#hero-title">Skip to main content</a>
       <header className="topbar">
         <a className="brand" href="#home" aria-label="Syed Muhammad Ali Naqvi home">
           <span className="brand-mark">AN</span>
@@ -47,7 +47,7 @@ export default function Home() {
         <div className="hero-copy">
           <div className="eyebrow">AN INTERACTIVE DIGITAL UNIVERSE</div>
           <p className="hero-overline">HELLO, I AM</p>
-          <h1 id="hero-title">SYED MUHAMMAD<br/><span>ALI NAQVI.</span></h1>
+          <h1 id="hero-title" tabIndex={-1}>SYED MUHAMMAD<br/><span>ALI NAQVI.</span></h1>
           <p className="hero-subtitle">Full-Stack Software Engineer <i>·</i> AI Integration <i>·</i> Computer Science Educator</p>
           <p className="hero-description">I build meaningful digital experiences at the intersection of software, intelligent technology, and education. This is my journey, beyond the screen.</p>
           <div className="hero-actions">

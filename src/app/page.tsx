@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowUpRight, BrainCircuit, BriefcaseBusiness, Code2, Cpu, GraduationCap, Layers3, Sparkles } from "lucide-react";
+import { ArrowDown, ArrowUpRight, BrainCircuit, BriefcaseBusiness, Code2, Cpu, GraduationCap, Layers3 } from "lucide-react";
 import SceneLoader from "@/components/scene/SceneLoader";
 import Reveal from "@/components/Reveal";
 

@@ -15,7 +15,9 @@ export default function Reveal({ children, delay = 0, className }: RevealProps) 
   return (
     <motion.div
       className={["motion-reveal", className].filter(Boolean).join(" ")}
-      initial={reduceMotion ? false : { opacity: 0, y: 18 }}
+      // Keep server-rendered content visible. Motion enhances it after hydration,
+      // but a delayed/failed client bundle must never hide essential page content.
+      initial={false}
       whileInView={reduceMotion ? undefined : { opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.16 }}
       transition={{ duration: 0.62, delay, ease: [0.22, 1, 0.36, 1] }}

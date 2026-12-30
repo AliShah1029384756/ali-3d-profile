@@ -121,3 +121,12 @@ A phase is complete only when its planned sub-points are implemented, checked on
 - The first preview build exposed a Satori layout requirement: the name row contained text plus a child span without an explicit flex layout. Added `display: flex` and baseline alignment to both generated-image routes.
 - Latest preview build is queued for verification. Do not mark SEO/social QA complete until deployment reaches READY and `/robots.txt`, `/sitemap.xml`, and both generated image routes are checked.
 - Production `main` remains untouched. Real-device mobile testing and final accessibility/performance QA remain outstanding.
+
+
+## 2026-12-31 — SEO and social preview verification
+- Latest isolated preview commit `927560b648eb64cc9292ff15a47d7414f3ff1c43` reached Vercel READY.
+- Verified homepage HTTP 200 and confirmed canonical link and Open Graph URL both resolve to `https://ali-3d-profile.vercel.app`.
+- Verified `/robots.txt` and `/sitemap.xml` return HTTP 200; sitemap contains the canonical homepage URL.
+- Verified generated `/opengraph-image` and `/twitter-image` routes return HTTP 200 PNG images (1200×630 metadata declared).
+- SEO/social preview implementation and preview-route checks are complete for this branch. This does not imply search-engine indexing or external social-platform cache refresh.
+- Production `main` remains untouched.

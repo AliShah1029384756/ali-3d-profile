@@ -113,3 +113,11 @@ A phase is complete only when its planned sub-points are implemented, checked on
 - Kept all six descriptions grounded in the current public CV-backed project summaries; no new technologies, metrics, repository links, or completion claims were introduced.
 - Added keyboard-visible focus treatment and a 44px minimum disclosure target, with reduced-motion handling for the indicator.
 - Preview build and responsive review are pending. Project-specific links remain withheld until verified.
+
+
+## 2026-12-31 — SEO/social preview implementation
+- Added `robots.ts` and `sitemap.ts` for the canonical production domain; sitemap currently lists the single-page homepage only.
+- Added generated 1200×630 Open Graph and Twitter/X preview images using Next.js `ImageResponse` route conventions.
+- The first preview build exposed a Satori layout requirement: the name row contained text plus a child span without an explicit flex layout. Added `display: flex` and baseline alignment to both generated-image routes.
+- Latest preview build is queued for verification. Do not mark SEO/social QA complete until deployment reaches READY and `/robots.txt`, `/sitemap.xml`, and both generated image routes are checked.
+- Production `main` remains untouched. Real-device mobile testing and final accessibility/performance QA remain outstanding.

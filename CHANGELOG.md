@@ -121,3 +121,11 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Verified `/robots.txt`, `/sitemap.xml`, `/opengraph-image`, and `/twitter-image` all return HTTP 200. Both social image routes serve PNG output.
 - Search indexing and third-party social cache refresh are not verified by these route checks.
 - All changes remain on `fix/profile-accuracy-and-motion-prep`; production `main` was not changed.
+
+
+## 2026-12-31 — Reduced-motion rendering and profile accuracy
+- Configured the 3D Canvas to use demand-based rendering when reduced motion is enabled, avoiding an unnecessary continuous render loop for the static scene.
+- Added legacy Safari support for motion-preference change subscriptions via `addListener/removeListener` fallback.
+- Commit `37b5aa7` reached Vercel READY; verified preview homepage HTTP 200 and canonical URL metadata.
+- Corrected the teaching institution spelling to `Al-Bi’that Boys School & College` in commit `d122002`; its deployment is still being verified.
+- Physical device, screen-reader, and WebGL-disabled testing remain outstanding. No production deployment or merge was performed.

@@ -98,3 +98,9 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Added a skip-to-content link for keyboard and assistive-technology users.
 - Removed a misleading arrow icon from static project cards; cards are clearly presented as selected project summaries until verified detail destinations are available.
 - Committed the changes to the isolated working branch. A new preview build is required for validation.
+
+
+## 2026-12-31 — expandable project summaries
+- Added native `<details>` disclosures to the six featured project cards, reducing always-visible text density while preserving access to each project overview.
+- Styled the disclosure summary as a clear, keyboard-accessible control with a visible focus state and reduced-motion-aware indicator.
+- Used only existing verified descriptions; no new project claims or links were added.

@@ -72,3 +72,14 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Preserved deterministic positions, per-point scale and the alternating ice-blue/electric-blue palette.
 - Kept the compact viewport's lower point count.
 - This is a source-level rendering optimization; actual device frame-rate impact still requires real-phone testing.
+
+
+## 2026-12-30 — Profile accuracy and first motion pass
+- Corrected the internship entry to Atlas Honda Pakistan (not Atlas Honda Cars), with the verified role, dates and Lahore head-office location.
+- Added documented Power BI, Microsoft Fabric, data modelling and DAX exposure to the internship description.
+- Added a reusable accessible scroll-reveal component using the existing Motion dependency.
+- Applied staggered reveals to timeline, skills, project and innovation items.
+- Added a restrained staggered hero entrance and interaction feedback for cards, navigation and buttons.
+- Preserved reduced-motion behavior and a no-JavaScript visible-content fallback.
+- Work is isolated on `fix/profile-accuracy-and-motion-prep`; production `main` was not modified.
+- Preview deployment was queued for validation; no production release was made.

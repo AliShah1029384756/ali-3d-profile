@@ -16,18 +16,21 @@ const bodyFont = Inter({
 
 export const metadata: Metadata = {
   title: "Syed Muhammad Ali Naqvi | Beyond the Screen",
-  description: "The interactive digital profile of Syed Muhammad Ali Naqvi — Full-Stack Software Engineer, AI Explorer, and Computer Science Educator.",
+  description:
+    "The interactive digital profile of Syed Muhammad Ali Naqvi — Full-Stack Software Engineer, AI Integration, and Computer Science Educator.",
   applicationName: "Syed Muhammad Ali Naqvi — Beyond the Screen",
   metadataBase: new URL("https://ali-3d-profile.vercel.app"),
   openGraph: {
     title: "Syed Muhammad Ali Naqvi | Beyond the Screen",
-    description: "Explore the work, journey, and ideas of Syed Muhammad Ali Naqvi.",
+    description:
+      "Explore the work, professional journey, and ideas of Syed Muhammad Ali Naqvi — software engineering, AI integration, and education.",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title: "Syed Muhammad Ali Naqvi | Beyond the Screen",
-    description: "An interactive digital profile and 3D universe.",
+    description:
+      "A professional digital profile exploring software engineering, AI integration, education, and selected projects.",
   },
 };
 
@@ -45,7 +48,11 @@ export default function RootLayout({
     <html lang="en">
       <body className={`${displayFont.variable} ${bodyFont.variable}`}>
         {children}
-        <noscript><style>{`.motion-reveal{opacity:1!important;transform:none!important}.hero-copy>*{animation:none!important;opacity:1!important;transform:none!important}`}</style></noscript>
+        <noscript>
+          <style>
+            {`.motion-reveal{opacity:1!important;transform:none!important}.hero-copy>*{animation:none!important;opacity:1!important;transform:none!important}`}
+          </style>
+        </noscript>
       </body>
     </html>
   );

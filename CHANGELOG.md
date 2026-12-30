@@ -137,3 +137,10 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Re-reviewed the scene, fallback, mobile navigation and responsive stylesheet source. No additional code change was justified without a browser/device visual regression pass. CSS selector consolidation remains a cleanup opportunity because the stylesheet has layered phase-specific overrides.
 - Confirmed the working branch is 49 commits ahead of `main`, 0 behind. No pull request merge or production deployment was made.
 - Release gates still open: physical mobile/touch/performance testing, keyboard and screen-reader walkthrough, WebGL-disabled fallback testing, and live reduced-motion activation verification. Search indexing and social-platform cache refresh are not implied by endpoint checks.
+
+
+## 2026-12-31 — Correct ongoing hostel warden and mentoring timeline
+- Corrected the Journey entry for “Hostel Warden & Student Mentor” at Bethat Trust Student Hostel from the incorrect August 2026 end date to **AUG 2022 — PRESENT**.
+- Clarified in the role description that hostel operations, student welfare, discipline and academic guidance continue.
+- Committed to `fix/profile-accuracy-and-motion-prep` as `d64efd2ba07b098a5a5f15d98b215cdd6e92e85f`; preview verification is pending.
+- Production `main` remains untouched.

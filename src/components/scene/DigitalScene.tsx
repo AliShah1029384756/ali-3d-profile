@@ -217,7 +217,7 @@ export default function DigitalScene({ activated, onActivate }: {
       dpr={[1, 1.35]}
       gl={{ antialias: false, alpha: true, powerPreference: "low-power", stencil: false }}
       fallback={<SceneFallback />}
-      aria-label="Interactive 3D digital identity. Move or drag to explore; activate the central core using the control below."
+      aria-label="Interactive 3D digital identity. Move the pointer to influence the core, or activate it by clicking or tapping."
     >
       <CameraRig />
       <SceneContents activated={activated} onActivate={onActivate} reducedMotion={reducedMotion} />

@@ -17,7 +17,7 @@ const bodyFont = Inter({
 export const metadata: Metadata = {
   title: "Syed Muhammad Ali Naqvi | Beyond the Screen",
   description:
-    "The interactive digital profile of Syed Muhammad Ali Naqvi — Full-Stack Software Engineer, AI Integration, and Computer Science Educator.",
+    "The interactive digital profile of Syed Muhammad Ali Naqvi — a Full-Stack Software Engineer focused on AI integration and a Computer Science Educator.",
   applicationName: "Syed Muhammad Ali Naqvi — Beyond the Screen",
   metadataBase: new URL("https://ali-3d-profile.vercel.app"),
   openGraph: {

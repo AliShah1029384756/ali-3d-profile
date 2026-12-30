@@ -78,3 +78,14 @@
 
 ## Definition of done
 A phase is complete only when its planned sub-points are implemented, checked on mobile and desktop where applicable, basic accessibility is considered, and the result is recorded here and in CHANGELOG.md.
+
+
+## 2026-12-30 — implementation continuation
+- Created the isolated working branch `fix/profile-accuracy-and-motion-prep`; production `main` remains untouched.
+- Corrected the Atlas Honda internship entry on the working branch: Atlas Honda Pakistan, Digital Marketing Intern, 27 June–7 August 2026, Head Office on MacLeod Road, Lahore; added the documented Power BI, Microsoft Fabric, data modelling and DAX exposure.
+- Added a reusable Motion for React scroll-reveal component and applied staggered reveals to journey, skills, projects and innovation items.
+- Added a staggered hero entrance and restrained hover/press feedback for cards, navigation and actions.
+- Reduced-motion preferences are respected by the reveal component and CSS motion rules. A no-JavaScript fallback keeps reveal content visible.
+- This is the first animation layer, not the final animation pass. Remaining: validate the preview build, inspect real device behavior, tune timing and visual hierarchy, and add only further motion that improves navigation or feedback.
+- Page transitions are intentionally not part of the first pass because this is a single-page anchored experience; meaningful section reveals and micro-interactions are more useful and less disruptive.
+- Preview deployment for the working branch has been created; its latest status at this update is QUEUED. No production deployment or merge has been made.

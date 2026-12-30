@@ -147,3 +147,10 @@ A phase is complete only when its planned sub-points are implemented, checked on
 - The stylesheet contains layered phase-specific additions and repeated selectors. A broad CSS consolidation was deliberately deferred rather than risk a visual regression without browser-based comparison.
 - GitHub comparison confirms the feature branch is 49 commits ahead of `main` and 0 commits behind. No merge or production deployment was performed.
 - Outstanding release gates: real-phone layout/touch/performance check, keyboard and screen-reader walkthrough, WebGL-disabled fallback check, and visual confirmation of the reduced-motion activation interaction. Search-engine indexing and social-platform cache refresh are also external checks.
+
+
+## 2026-12-31 — ongoing hostel role correction
+- Corrected the public Journey timeline: “Hostel Warden & Student Mentor” at Bethat Trust Student Hostel now reads **AUG 2022 — PRESENT**, matching the ongoing Computer Science Educator role.
+- Updated the description to make the continuing responsibility explicit; the previous August 2026 end date was incorrect.
+- Committed on the isolated feature branch as `d64efd2ba07b098a5a5f15d98b215cdd6e92e85f`. Preview deployment and live HTML verification are pending.
+- Production `main` remains untouched; no merge or release was performed.

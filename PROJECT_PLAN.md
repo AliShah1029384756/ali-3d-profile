@@ -99,3 +99,10 @@ A phase is complete only when its planned sub-points are implemented, checked on
 - Teaching / computer-lab role is shown from August 2022 without an assumed end date; the current master record flags the exact end/current status for confirmation. Hostel Warden & Student Mentor is shown as August 2022–August 2026, matching the LinkedIn export record.
 - The school name follows the corrected master-profile spelling, “Al Bethat Boys School & College”; hostel experience is listed separately as “Bethat Trust Student Hostel.”
 - Project cards currently remain non-linked summaries; repository URLs and public visibility must be checked before adding project-specific links.
+
+
+## 2026-12-30 — accessibility and card affordance polish
+- Added a keyboard-visible skip-to-content link and a focusable main-content target.
+- Removed the decorative outbound-arrow affordance from project cards because the cards do not yet have verified project-specific destinations; replaced it with a clear non-interactive project label.
+- The current working-branch preview reached READY and returned HTTP 200. The latest accessibility polish is committed after that preview and requires a fresh preview build before it can be considered verified.
+- Production remains unchanged. Real-device testing, approved portrait, social preview artwork, project link verification and final content sign-off remain launch gates.

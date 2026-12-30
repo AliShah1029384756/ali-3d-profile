@@ -83,3 +83,12 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Preserved reduced-motion behavior and a no-JavaScript visible-content fallback.
 - Work is isolated on `fix/profile-accuracy-and-motion-prep`; production `main` was not modified.
 - Preview deployment was queued for validation; no production release was made.
+
+
+## 2026-12-30 — Public profile content reconciliation
+- Replaced the starter project list with six public-CV-backed project summaries: AutiSmart, ClinicOS, SchoolIEP, EduConnect, MERN E-Commerce Platform, and Multiplayer Chess Game.
+- Added an explicit non-diagnostic statement to the AutiSmart summary.
+- Deferred VisionSpeak and SmartAttend-AI from the featured grid until repository mapping and status are verified.
+- Refined the skills taxonomy to distinguish engineering, backend/API, AI orchestration, BI exposure, systems/programming, and education.
+- Split school / computer-lab work and hostel-warden work into separate timeline entries; avoided assuming an unverified end date for the school role.
+- Kept project-specific links out until repository visibility and destinations are verified.

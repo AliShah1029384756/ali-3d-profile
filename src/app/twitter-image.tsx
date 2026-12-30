@@ -14,7 +14,7 @@ export default function TwitterImage() {
         </div>
         <div style={{ display: "flex", flexDirection: "column", maxWidth: 900 }}>
           <div style={{ color: "#83c4ff", fontSize: 18, letterSpacing: 7, marginBottom: 22 }}>SYED MUHAMMAD</div>
-          <div style={{ fontSize: 72, fontWeight: 700, letterSpacing: -3, lineHeight: 1.05 }}>ALI NAQVI<span style={{ color: "#83c4ff" }}>.</span></div>
+          <div style={{ display: "flex", alignItems: "baseline", fontSize: 72, fontWeight: 700, letterSpacing: -3, lineHeight: 1.05 }}>ALI NAQVI<span style={{ color: "#83c4ff" }}>.</span></div>
           <div style={{ color: "#c6d9ed", fontSize: 25, marginTop: 28 }}>Full-Stack Software Engineer · AI Integration</div>
           <div style={{ color: "#8fa6c1", fontSize: 21, marginTop: 12 }}>Computer Science Educator</div>
         </div>

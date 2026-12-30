@@ -8,8 +8,15 @@ import SceneFallback from "./SceneFallback";
 
 function subscribeToMotionPreference(onChange: () => void) {
   const mediaQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
-  mediaQuery.addEventListener?.("change", onChange);
-  return () => mediaQuery.removeEventListener?.("change", onChange);
+
+  // Safari versions before MediaQueryList.addEventListener use addListener.
+  if (mediaQuery.addEventListener) {
+    mediaQuery.addEventListener("change", onChange);
+    return () => mediaQuery.removeEventListener("change", onChange);
+  }
+
+  mediaQuery.addListener(onChange);
+  return () => mediaQuery.removeListener(onChange);
 }
 
 function getMotionPreference() {
@@ -222,6 +229,8 @@ export default function DigitalScene({ activated, onActivate }: {
 
   return (
     <Canvas
+      // A static reduced-motion scene only needs a frame when React state changes.
+      frameloop={reducedMotion ? "demand" : "always"}
       camera={{ position: [0, 0, 7.15], fov: 42, near: 0.1, far: 100 }}
       dpr={[1, 1.35]}
       gl={{ antialias: false, alpha: true, powerPreference: "low-power", stencil: false }}

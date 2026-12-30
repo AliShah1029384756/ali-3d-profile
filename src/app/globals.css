@@ -119,3 +119,16 @@ h1,h2,h3,h4,.brand-name,.eyebrow,.section-kicker{font-family:var(--display-face)
 @media (prefers-reduced-motion: reduce) {
   .skip-link { transition: none; }
 }
+
+
+/* Project cards — compact previews with keyboard-friendly detail disclosure */
+.project-card{display:flex;flex-direction:column;align-items:flex-start}
+.project-card h3{margin-bottom:12px}
+.project-details{width:100%;margin-top:auto;border-top:1px solid rgba(143,190,255,.13);padding-top:12px}
+.project-details summary{min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;list-style:none;color:#a8d5ff;font-size:10px;letter-spacing:.09em;text-transform:uppercase}
+.project-details summary::-webkit-details-marker{display:none}
+.project-details summary span{font-size:17px;line-height:1;color:#83c4ff;transition:transform 180ms ease}
+.project-details[open] summary span{transform:rotate(45deg)}
+.project-details p{margin:8px 0 2px;max-width:none}
+.project-details summary:focus-visible{outline:2px solid var(--blue-bright);outline-offset:4px;border-radius:3px}
+@media(prefers-reduced-motion:reduce){.project-details summary span{transition:none}}

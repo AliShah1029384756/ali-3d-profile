@@ -45,6 +45,7 @@ export default function RootLayout({
     <html lang="en">
       <body className={`${displayFont.variable} ${bodyFont.variable}`}>
         {children}
+        <noscript><style>{`.motion-reveal{opacity:1!important;transform:none!important}.hero-copy>*{animation:none!important;opacity:1!important;transform:none!important}`}</style></noscript>
       </body>
     </html>
   );

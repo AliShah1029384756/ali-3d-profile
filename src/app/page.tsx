@@ -3,27 +3,28 @@ import SceneLoader from "@/components/scene/SceneLoader";
 import Reveal from "@/components/Reveal";
 
 const journey = [
-  { date: "2022 — 2026", title: "BS Computer Science", place: "FAST-NUCES", detail: "A journey through computer science, software engineering, and building practical solutions." },
-  { date: "AUG 2022 — PRESENT", title: "Educator & Hostel Warden", place: "Al-Bi’that Boys School & College", detail: "Teaching, mentoring students, and supporting the day-to-day hostel environment." },
-  { date: "27 JUN — 7 AUG 2026", title: "Digital Marketing Intern", place: "Atlas Honda Pakistan · Head Office, MacLeod Road, Lahore", detail: "Gained practical exposure to Power BI, Microsoft Fabric, data modelling, and DAX within the digital marketing internship." },
+  { date: "27 JUN — 7 AUG 2026", title: "Digital Marketing Intern", place: "Atlas Honda Pakistan · Head Office, MacLeod Road, Lahore", detail: "Gained practical exposure to Power BI, Power Query, Microsoft Fabric, data preparation, data modelling, DAX fundamentals, and dashboard-oriented reporting." },
+  { date: "AUG 2022", title: "Computer Science Educator & Computer Lab In-Charge", place: "Al Bethat Boys School & College", detail: "Taught Computer Science and programming, prepared learning material, supported practical sessions, and helped students apply core computing concepts." },
+  { date: "AUG 2022 — AUG 2026", title: "Hostel Warden & Student Mentor", place: "Bethat Trust Student Hostel", detail: "Supported hostel operations, student welfare and discipline, and provided academic guidance in a structured residential learning environment." },
+  { date: "2022 — 2026", title: "BS Computer Science", place: "FAST-NUCES · Chiniot-Faisalabad Campus", detail: "Completed a Bachelor of Science in Computer Science, building foundations across software engineering, systems, and practical computing." },
 ];
 
 const skills = [
-  { name: "Full-Stack Development", detail: "Building web experiences and practical applications", icon: Code2 },
-  { name: "AI Integration", detail: "Connecting intelligent tools with real-world workflows", icon: BrainCircuit },
-  { name: "Computer Vision", detail: "Exploring visual intelligence and interaction", icon: Cpu },
-  { name: "Data & Analytics", detail: "Data modelling, reporting, and Power BI learning", icon: Layers3 },
-  { name: "Computer Science Education", detail: "Teaching concepts through accessible learning", icon: GraduationCap },
-  { name: "Product Thinking", detail: "Turning ideas into useful, human-centred tools", icon: Sparkles },
+  { name: "Full-Stack Engineering", detail: "Building web applications with React, Node.js, Express, databases, and REST APIs", icon: Code2 },
+  { name: "Backend & APIs", detail: "Designing application workflows, authentication, data models, and service integrations", icon: Layers3 },
+  { name: "AI Integration & Orchestration", detail: "Working with LLM integrations, LangGraph agent prototypes, and AI-assisted workflows", icon: BrainCircuit },
+  { name: "Data & Business Intelligence", detail: "Power BI, Power Query, data preparation, modelling, and DAX fundamentals", icon: Cpu },
+  { name: "Systems & Programming", detail: "Programming foundations across JavaScript, Python, C, C++, Java, SQL, and low-level work", icon: Code2 },
+  { name: "Computer Science Education", detail: "Teaching computing concepts, preparing learning resources, and mentoring students", icon: GraduationCap },
 ];
 
 const projects = [
-  { name: "Spanish Seekho", type: "EDTECH · LANGUAGE LEARNING", detail: "A learning platform focused on making Spanish accessible to Pakistani learners." },
-  { name: "AutiSmart", type: "HEALTHCARE · AI CONCEPT", detail: "An AI-focused project exploring supportive tools and accessible experiences." },
-  { name: "VisionSpeak", type: "COMPUTER VISION · OFFLINE AI", detail: "Exploring visual understanding paired with voice-based interaction." },
-  { name: "Arcade Lab", type: "INTERACTIVE WEB EXPERIENCES", detail: "A growing collection of browser-based game experiments." },
-  { name: "EduConnect", type: "EDTECH", detail: "A concept centred on improving educational connection and workflows." },
-  { name: "SmartAttend-AI", type: "AI · EDUCATION", detail: "An exploration of smarter attendance workflows." },
+  { name: "AutiSmart", type: "HEALTHCARE · AI-ASSISTED PLATFORM", detail: "A full-stack assistive healthcare project exploring multimodal interaction, progress tracking, therapy support, and parent–expert workflows. It is not a diagnostic tool." },
+  { name: "ClinicOS", type: "HEALTHCARE · OPERATIONS", detail: "An operations-focused healthcare platform designed around structured clinic workflows, records, and role-based management." },
+  { name: "SchoolIEP", type: "EDTECH · STUDENT SUPPORT", detail: "An educational planning application focused on organizing individualized student support and practical learning workflows." },
+  { name: "EduConnect", type: "EDTECH · STUDENT COMMUNITY", detail: "A full-stack student support platform combining discussion forums, academic counselling workflows, resource sharing, and an admin dashboard." },
+  { name: "MERN E-Commerce Platform", type: "FULL-STACK · WEB APPLICATION", detail: "A full-stack commerce application with product catalogue, cart, checkout, authentication, and administrative workflows." },
+  { name: "Multiplayer Chess Game", type: "REAL-TIME · INTERACTIVE APPLICATION", detail: "A browser-based multiplayer game with real-time game-state synchronization and spectator functionality using Socket.IO." },
 ];
 
 export default function Home() {
@@ -46,7 +47,7 @@ export default function Home() {
           <div className="eyebrow">AN INTERACTIVE DIGITAL UNIVERSE</div>
           <p className="hero-overline">HELLO, I AM</p>
           <h1 id="hero-title">SYED MUHAMMAD<br/><span>ALI NAQVI.</span></h1>
-          <p className="hero-subtitle">Full-Stack Software Engineer <i>·</i> AI Explorer <i>·</i> Computer Science Educator</p>
+          <p className="hero-subtitle">Full-Stack Software Engineer <i>·</i> AI Integration <i>·</i> Computer Science Educator</p>
           <p className="hero-description">I build meaningful digital experiences at the intersection of software, intelligent technology, and education. This is my journey, beyond the screen.</p>
           <div className="hero-actions">
             <a className="button-primary" href="#identity">Explore my universe <ArrowUpRight size={15}/></a>

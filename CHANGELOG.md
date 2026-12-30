@@ -112,3 +112,12 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Diagnosed the first preview build failure from Vercel build logs: Satori rejected a text-plus-span name container without explicit flex display.
 - Corrected the name container in both image routes with explicit flex layout and baseline alignment.
 - A fresh preview deployment is queued; route and image verification is pending. Production was not changed.
+
+
+## 2026-12-31 — Canonical metadata and SEO route verification
+- Added an explicit canonical URL and Open Graph URL pointing to the production domain `https://ali-3d-profile.vercel.app`.
+- Latest preview commit `927560b648eb64cc9292ff15a47d7414f3ff1c43` reached Vercel READY.
+- Verified homepage HTTP 200; HTML includes the canonical link, matching Open Graph URL, branded Open Graph image and Twitter/X large-image metadata.
+- Verified `/robots.txt`, `/sitemap.xml`, `/opengraph-image`, and `/twitter-image` all return HTTP 200. Both social image routes serve PNG output.
+- Search indexing and third-party social cache refresh are not verified by these route checks.
+- All changes remain on `fix/profile-accuracy-and-motion-prep`; production `main` was not changed.

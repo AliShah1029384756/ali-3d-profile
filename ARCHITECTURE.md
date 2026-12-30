@@ -68,3 +68,11 @@ src/app/layout.tsx
 - Decorative identity-field points are rendered through a single Three.js InstancedMesh rather than one mesh per point.
 - Per-instance transforms and colors are populated from a memoized deterministic point layout; compact viewports keep the reduced point count.
 - This reduces individual draw submissions for the decorative point field without changing the semantic DOM or interaction model.
+
+
+## Motion layer (initial implementation)
+- `src/components/Reveal.tsx` provides a reusable client-side scroll-reveal wrapper using the already-installed Motion for React package.
+- The page applies restrained staggered reveals to journey, skills, projects and innovation content.
+- The hero uses CSS entrance motion; card, navigation and action feedback remains CSS-based to avoid unnecessary JavaScript.
+- Reduced-motion preferences disable the motion layer, and a `noscript` fallback keeps animated content visible without JavaScript.
+- This layer is intentionally additive: all content remains semantic DOM and the 3D scene continues to manage its own animation lifecycle.

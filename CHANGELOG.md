@@ -92,3 +92,9 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Refined the skills taxonomy to distinguish engineering, backend/API, AI orchestration, BI exposure, systems/programming, and education.
 - Split school / computer-lab work and hostel-warden work into separate timeline entries; avoided assuming an unverified end date for the school role.
 - Kept project-specific links out until repository visibility and destinations are verified.
+
+
+## 2026-12-30 — keyboard navigation and project-card clarity
+- Added a skip-to-content link for keyboard and assistive-technology users.
+- Removed a misleading arrow icon from static project cards; cards are clearly presented as selected project summaries until verified detail destinations are available.
+- Committed the changes to the isolated working branch. A new preview build is required for validation.

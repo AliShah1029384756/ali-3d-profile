@@ -29,8 +29,8 @@ const projects = [
 
 export default function Home() {
   return (
-    <a className="skip-link" href="#main-content">Skip to content</a>
     <main className="site-shell" id="main-content" tabIndex={-1}>
+      <a className="skip-link" href="#main-content">Skip to content</a>
       <header className="topbar">
         <a className="brand" href="#home" aria-label="Syed Muhammad Ali Naqvi home">
           <span className="brand-mark">AN</span>

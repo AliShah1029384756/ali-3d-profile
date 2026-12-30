@@ -88,3 +88,34 @@ h1,h2,h3,h4,.brand-name,.eyebrow,.section-kicker{font-family:var(--display-face)
   .skill-card:hover, .skill-card:focus-within, .focus-grid article:hover, .focus-grid article:focus-within,
   .button-primary:hover, .button-ghost:hover { transform: none !important; }
 }
+
+
+/* Final accessibility and interaction polish */
+.skip-link {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 100;
+  padding: 12px 16px;
+  border: 1px solid var(--line-strong);
+  border-radius: 6px;
+  background: #091426;
+  color: #eef6ff;
+  font-size: 12px;
+  transform: translateY(-160%);
+  transition: transform 180ms ease;
+}
+.skip-link:focus { transform: translateY(0); }
+#main-content:focus { outline: none; }
+.project-top {
+  min-height: 18px;
+  align-items: center;
+  justify-content: flex-start;
+  color: #77baff;
+  font-size: 9px;
+  letter-spacing: .16em;
+  font-weight: 700;
+}
+@media (prefers-reduced-motion: reduce) {
+  .skip-link { transition: none; }
+}

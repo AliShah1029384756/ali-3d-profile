@@ -106,3 +106,10 @@ A phase is complete only when its planned sub-points are implemented, checked on
 - Removed the decorative outbound-arrow affordance from project cards because the cards do not yet have verified project-specific destinations; replaced it with a clear non-interactive project label.
 - The current working-branch preview reached READY and returned HTTP 200. The latest accessibility polish is committed after that preview and requires a fresh preview build before it can be considered verified.
 - Production remains unchanged. Real-device testing, approved portrait, social preview artwork, project link verification and final content sign-off remain launch gates.
+
+
+## 2026-12-31 — project discovery and disclosure
+- Converted the six selected project summaries into native expandable disclosures so visitors can scan the project grid first and open individual overviews on demand.
+- Kept all six descriptions grounded in the current public CV-backed project summaries; no new technologies, metrics, repository links, or completion claims were introduced.
+- Added keyboard-visible focus treatment and a 44px minimum disclosure target, with reduced-motion handling for the indicator.
+- Preview build and responsive review are pending. Project-specific links remain withheld until verified.

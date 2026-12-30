@@ -1,6 +1,7 @@
 import { ArrowDown, ArrowUpRight, BrainCircuit, BriefcaseBusiness, Code2, Cpu, GraduationCap, Layers3 } from "lucide-react";
 import SceneLoader from "@/components/scene/SceneLoader";
 import Reveal from "@/components/Reveal";
+import MobileNav from "@/components/MobileNav";
 
 const journey = [
   { date: "27 JUN — 7 AUG 2026", title: "Digital Marketing Intern", place: "Atlas Honda Pakistan · Head Office, MacLeod Road, Lahore", detail: "Gained practical exposure to Power BI, Power Query, Microsoft Fabric, data preparation, data modelling, DAX fundamentals, and dashboard-oriented reporting." },
@@ -39,7 +40,7 @@ export default function Home() {
         <nav className="nav-links" aria-label="Main navigation">
           <a href="#identity">Identity</a><a href="#journey">Journey</a><a href="#skills">Skills</a><a href="#projects">Creations</a><a href="#contact">Contact</a>
         </nav>
-        <details className="mobile-nav"><summary aria-label="Open navigation menu">☰</summary><nav aria-label="Mobile navigation"><a href="#identity">Identity</a><a href="#journey">Journey</a><a href="#skills">Skills</a><a href="#projects">Creations</a><a href="#contact">Contact</a></nav></details>
+        <MobileNav />
         <div className="status"><span className="status-dot" /> OPEN TO OPPORTUNITIES</div>
       </header>
 

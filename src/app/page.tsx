@@ -1,5 +1,6 @@
 import { ArrowDown, ArrowUpRight, BrainCircuit, BriefcaseBusiness, Code2, Cpu, GraduationCap, Layers3, Sparkles } from "lucide-react";
 import SceneLoader from "@/components/scene/SceneLoader";
+import Reveal from "@/components/Reveal";
 
 const journey = [
   { date: "2022 — 2026", title: "BS Computer Science", place: "FAST-NUCES", detail: "A journey through computer science, software engineering, and building practical solutions." },
@@ -65,22 +66,22 @@ export default function Home() {
 
       <section className="section" id="journey">
         <div className="section-kicker">02 / THE JOURNEY</div><h2>Every chapter adds a new perspective.</h2><p className="section-intro">A few milestones that have shaped the way I learn, work, and build.</p>
-        <div className="timeline">{journey.map((item, i)=><article className="timeline-item" key={item.title}><div className="timeline-marker">{String(i+1).padStart(2,"0")}</div><div className="timeline-content"><small>{item.date}</small><h3>{item.title}</h3><h4>{item.place}</h4><p>{item.detail}</p></div></article>)}</div>
+        <div className="timeline">{journey.map((item, i)=><Reveal key={item.title} delay={i * 0.08}><article className="timeline-item"><div className="timeline-marker">{String(i+1).padStart(2,"0")}</div><div className="timeline-content"><small>{item.date}</small><h3>{item.title}</h3><h4>{item.place}</h4><p>{item.detail}</p></div></article></Reveal>)}</div>
       </section>
 
       <section className="section" id="skills">
         <div className="section-kicker">03 / THE TECHNOLOGY CONSTELLATION</div><h2>Tools are instruments. Ideas are the direction.</h2><p className="section-intro">The areas I work with, explore, and continue to develop.</p>
-        <div className="skill-grid">{skills.map((item)=><article className="skill-card" key={item.name}><item.icon size={21}/><h3>{item.name}</h3><p>{item.detail}</p></article>)}</div>
+        <div className="skill-grid">{skills.map((item, i)=><Reveal key={item.name} delay={i * 0.06}><article className="skill-card"><item.icon size={21}/><h3>{item.name}</h3><p>{item.detail}</p></article></Reveal>)}</div>
       </section>
 
       <section className="section" id="projects">
         <div className="section-kicker">04 / SELECTED CREATIONS</div><h2>Ideas made tangible.</h2><p className="section-intro">A selection of projects and experiments across software, learning, and intelligent systems. Project details and live links will be expanded as each public release is verified.</p>
-        <div className="project-grid">{projects.map((item,i)=><article className="project-card" key={item.name}><div className="project-top"><span>0{i+1}</span><ArrowUpRight size={17}/></div><small>{item.type}</small><h3>{item.name}</h3><p>{item.detail}</p></article>)}</div>
+        <div className="project-grid">{projects.map((item,i)=><Reveal key={item.name} delay={i * 0.06}><article className="project-card"><div className="project-top"><span>0{i+1}</span><ArrowUpRight size={17}/></div><small>{item.type}</small><h3>{item.name}</h3><p>{item.detail}</p></article></Reveal>)}</div>
         <a className="text-link" href="https://github.com/AliShah1029384756" target="_blank" rel="noreferrer">Explore public repositories <ArrowUpRight size={15}/></a>
       </section>
 
       <section className="section focus-section" id="innovation">
-        <div className="section-kicker">05 / THE NEXT FRONTIER</div><h2>Beyond what exists. Into what is possible.</h2><div className="focus-grid"><article><BrainCircuit/><h3>AI &amp; intelligent systems</h3><p>Exploring practical AI integration and human-centred intelligent experiences.</p></article><article><BriefcaseBusiness/><h3>Useful digital products</h3><p>Building thoughtful tools for real needs across education and everyday workflows.</p></article><article><GraduationCap/><h3>Learning that compounds</h3><p>Sharing knowledge, staying curious, and making technology easier to approach.</p></article></div>
+        <div className="section-kicker">05 / THE NEXT FRONTIER</div><h2>Beyond what exists. Into what is possible.</h2><div className="focus-grid"><Reveal><article><BrainCircuit/><h3>AI &amp; intelligent systems</h3><p>Exploring practical AI integration and human-centred intelligent experiences.</p></article></Reveal><Reveal delay={0.08}><article><BriefcaseBusiness/><h3>Useful digital products</h3><p>Building thoughtful tools for real needs across education and everyday workflows.</p></article></Reveal><Reveal delay={0.16}><article><GraduationCap/><h3>Learning that compounds</h3><p>Sharing knowledge, staying curious, and making technology easier to approach.</p></article></Reveal></div>
       </section>
 
       <section className="section contact-section" id="contact"><div className="section-kicker">06 / START A CONVERSATION</div><h2>Good ideas begin with a connection.</h2><p className="section-intro">Interested in software, AI, education, or building something meaningful? Let's connect.</p><div className="hero-actions"><a className="button-primary" href="https://www.linkedin.com/in/syed-muhammad-ali-naqvi-1a9576331/" target="_blank" rel="noreferrer">Connect on LinkedIn <ArrowUpRight size={15}/></a><a className="button-ghost" href="https://github.com/AliShah1029384756" target="_blank" rel="noreferrer">Visit GitHub <Code2 size={15}/></a></div></section>

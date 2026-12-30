@@ -130,3 +130,11 @@ A phase is complete only when its planned sub-points are implemented, checked on
 - Verified generated `/opengraph-image` and `/twitter-image` routes return HTTP 200 PNG images (1200×630 metadata declared).
 - SEO/social preview implementation and preview-route checks are complete for this branch. This does not imply search-engine indexing or external social-platform cache refresh.
 - Production `main` remains untouched.
+
+
+## 2026-12-31 — 3D motion and profile accuracy pass
+- Reduced-motion mode now uses the React Three Fiber demand frameloop instead of a continuously running render loop; normal-motion mode retains the animated loop.
+- Added a legacy Safari `MediaQueryList.addListener/removeListener` fallback for reduced-motion preference subscriptions.
+- Preview deployment for commit `37b5aa7cc0687c789da52895167ffddcf73e09eb` reached READY; homepage returned HTTP 200 and canonical metadata remained correct.
+- Corrected the school name in the education/teaching timeline to `Al-Bi’that Boys School & College` in commit `d122002e503762c6d3e8bf7738138df892990862`; its preview build is pending verification.
+- Source review does not replace physical mobile, assistive technology, or WebGL-disabled device testing. Production `main` remains untouched.

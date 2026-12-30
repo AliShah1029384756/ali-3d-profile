@@ -20,7 +20,11 @@ export const metadata: Metadata = {
     "The interactive digital profile of Syed Muhammad Ali Naqvi — a Full-Stack Software Engineer focused on AI integration and a Computer Science Educator.",
   applicationName: "Syed Muhammad Ali Naqvi — Beyond the Screen",
   metadataBase: new URL("https://ali-3d-profile.vercel.app"),
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
+    url: "https://ali-3d-profile.vercel.app",
     title: "Syed Muhammad Ali Naqvi | Beyond the Screen",
     description:
       "Explore the work, professional journey, and ideas of Syed Muhammad Ali Naqvi — software engineering, AI integration, and education.",

@@ -29,7 +29,8 @@ const projects = [
 
 export default function Home() {
   return (
-    <main className="site-shell">
+    <a className="skip-link" href="#main-content">Skip to content</a>
+    <main className="site-shell" id="main-content" tabIndex={-1}>
       <header className="topbar">
         <a className="brand" href="#home" aria-label="Syed Muhammad Ali Naqvi home">
           <span className="brand-mark">AN</span>
@@ -77,7 +78,7 @@ export default function Home() {
 
       <section className="section" id="projects">
         <div className="section-kicker">04 / SELECTED CREATIONS</div><h2>Ideas made tangible.</h2><p className="section-intro">A selection of projects and experiments across software, learning, and intelligent systems. Project details and live links will be expanded as each public release is verified.</p>
-        <div className="project-grid">{projects.map((item,i)=><Reveal key={item.name} delay={i * 0.06}><article className="project-card"><div className="project-top"><span>0{i+1}</span><ArrowUpRight size={17}/></div><small>{item.type}</small><h3>{item.name}</h3><p>{item.detail}</p></article></Reveal>)}</div>
+        <div className="project-grid">{projects.map((item,i)=><Reveal key={item.name} delay={i * 0.06}><article className="project-card"><div className="project-top"><span>PROJECT 0{i+1}</span></div><small>{item.type}</small><h3>{item.name}</h3><p>{item.detail}</p></article></Reveal>)}</div>
         <a className="text-link" href="https://github.com/AliShah1029384756" target="_blank" rel="noreferrer">Explore public repositories <ArrowUpRight size={15}/></a>
       </section>
 

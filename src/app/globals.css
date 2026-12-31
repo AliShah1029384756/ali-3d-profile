@@ -132,3 +132,88 @@ h1,h2,h3,h4,.brand-name,.eyebrow,.section-kicker{font-family:var(--display-face)
 .project-details p{margin:8px 0 2px;max-width:none}
 .project-details summary:focus-visible{outline:2px solid var(--blue-bright);outline-offset:4px;border-radius:3px}
 @media(prefers-reduced-motion:reduce){.project-details summary span{transition:none}}
+
+
+/* Batch 01 — mobile-first hero clarity and touch comfort */
+@media (max-width: 720px) {
+  .hero {
+    gap: 2px;
+    padding-top: 22px;
+  }
+  .scene-wrap {
+    width: min(100%, 420px);
+    height: min(82vw, 320px);
+    min-height: 250px;
+    margin: 0 auto 8px;
+  }
+  .scene-label {
+    bottom: 2px;
+    max-width: 94%;
+    color: #a9c5e2;
+    font-size: 8px;
+    letter-spacing: .12em;
+  }
+  .hero h1 {
+    font-size: clamp(2.15rem, 10.2vw, 4rem);
+    line-height: 1.04;
+    letter-spacing: -.065em;
+    overflow-wrap: anywhere;
+  }
+  .hero-subtitle {
+    max-width: 34rem;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.55;
+  }
+  .hero-description {
+    max-width: 34rem;
+    line-height: 1.75;
+  }
+  .hero-meta {
+    flex-wrap: wrap;
+    column-gap: 18px;
+    row-gap: 14px;
+    padding-top: 18px;
+  }
+  .meta-item {
+    min-width: 86px;
+  }
+  .mobile-nav summary {
+    min-width: 44px;
+    min-height: 44px;
+    display: grid;
+    place-items: center;
+    border: 1px solid rgba(143,190,255,.24);
+    border-radius: 8px;
+    color: #d8eaff;
+  }
+  .mobile-nav nav a {
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+  }
+  .scroll-cue {
+    bottom: 18px;
+  }
+}
+@media (max-width: 380px) {
+  .hero {
+    width: calc(100% - 28px);
+  }
+  .hero h1 {
+    font-size: clamp(2.05rem, 10vw, 2.55rem);
+  }
+  .hero-meta {
+    column-gap: 12px;
+  }
+  .scene-wrap {
+    min-height: 238px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .project-card:hover,
+  .skill-card:hover,
+  .focus-grid article:hover {
+    transform: none;
+  }
+}

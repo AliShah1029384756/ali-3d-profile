@@ -171,3 +171,12 @@ A phase is complete only when its planned sub-points are implemented, checked on
 - Connected the visible 3D interaction instruction to its scene group with `aria-describedby`; the instruction is now available to assistive technology rather than hidden.
 - Kept the semantic activation button and its pressed state for keyboard users.
 - Source-level accessibility improvements only. Formal WCAG contrast measurements, screen-reader testing and keyboard testing on real devices remain pending.
+
+
+## Batch 03 — 3D rendering efficiency (2026-12-31)
+- Added viewport visibility tracking around the 3D scene using IntersectionObserver.
+- The continuously animated WebGL render loop now runs only while the scene is near the viewport; it switches to demand rendering while off-screen.
+- Preserved demand rendering for reduced-motion users and retained a safe always-visible fallback when IntersectionObserver is unavailable.
+- Reduced the maximum device-pixel ratio from 1.35 to 1.25 to limit high-density fragment workload while retaining a 1.0 lower bound.
+- Existing compact-viewport star, sparkle and instanced-point reductions remain in place.
+- These are source-level efficiency measures. Actual battery, GPU, frame-rate and low-end-device improvements require physical-device profiling and remain unverified.

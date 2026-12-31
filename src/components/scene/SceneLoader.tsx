@@ -1,7 +1,7 @@
 "use client";
 
 import dynamic from "next/dynamic";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import SceneFallback from "./SceneFallback";
 
 const DigitalScene = dynamic(() => import("./DigitalScene"), {
@@ -11,13 +11,28 @@ const DigitalScene = dynamic(() => import("./DigitalScene"), {
 
 export default function SceneLoader() {
   const [activated, setActivated] = useState(false);
+  const [isVisible, setIsVisible] = useState(true);
+  const sceneRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const element = sceneRef.current;
+    if (!element || !("IntersectionObserver" in window)) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => setIsVisible(entry.isIntersecting),
+      { rootMargin: "120px 0px", threshold: 0.01 },
+    );
+    observer.observe(element);
+    return () => observer.disconnect();
+  }, []);
+
   const toggleCore = () => setActivated((value) => !value);
 
   return (
-    <div className="scene-wrap" role="group" aria-label="Interactive 3D digital identity scene" aria-describedby="scene-instructions">
+    <div ref={sceneRef} className="scene-wrap" role="group" aria-label="Interactive 3D digital identity scene" aria-describedby="scene-instructions">
       <SceneFallback />
       <div className="scene-canvas-layer">
-        <DigitalScene activated={activated} onActivate={toggleCore} />
+        <DigitalScene activated={activated} onActivate={toggleCore} isVisible={isVisible} />
       </div>
       <button
         type="button"

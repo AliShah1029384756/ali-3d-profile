@@ -152,3 +152,11 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Increased mobile menu and navigation link touch targets.
 - Improved the mobile scene instruction label's legibility.
 - Recorded remaining real-device and measured-contrast checks as pending; no visual QA claim is made.
+
+
+## 2026-12-31 — Batch 02: accessibility foundations
+- Raised contrast for secondary text and small interface labels.
+- Standardized focus-visible outlines across links, buttons and disclosure controls.
+- Exposed the 3D scene's interaction instructions to assistive technology and associated them with the scene group.
+- Preserved the keyboard-operable core activation control with its pressed state.
+- Recorded formal contrast, screen-reader and device testing as outstanding; no WCAG conformance claim is made.

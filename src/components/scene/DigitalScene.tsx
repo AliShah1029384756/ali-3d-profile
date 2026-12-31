@@ -220,17 +220,17 @@ function SceneContents({ activated, onActivate, reducedMotion }: {
   );
 }
 
-export default function DigitalScene({ activated, onActivate }: {
-  activated: boolean; onActivate: () => void;
+export default function DigitalScene({ activated, onActivate, isVisible }: {
+  activated: boolean; onActivate: () => void; isVisible: boolean;
 }) {
   const reducedMotion = useReducedMotionPreference();
 
   return (
     <Canvas
       // A static reduced-motion scene only needs a frame when React state changes.
-      frameloop={reducedMotion ? "demand" : "always"}
+      frameloop={reducedMotion || !isVisible ? "demand" : "always"}
       camera={{ position: [0, 0, 7.15], fov: 42, near: 0.1, far: 100 }}
-      dpr={[1, 1.35]}
+      dpr={[1, 1.25]}
       gl={{ antialias: false, alpha: true, powerPreference: "low-power", stencil: false }}
       fallback={<SceneFallback />}
       aria-label="Interactive 3D digital identity. Move the pointer to influence the core, or activate it by clicking or tapping."

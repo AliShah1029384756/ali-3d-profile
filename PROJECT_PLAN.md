@@ -154,3 +154,12 @@ A phase is complete only when its planned sub-points are implemented, checked on
 - Updated the description to make the continuing responsibility explicit; the previous August 2026 end date was incorrect.
 - Committed on the isolated feature branch as `d64efd2ba07b098a5a5f15d98b215cdd6e92e85f`. Preview deployment and live HTML verification are pending.
 - Production `main` remains untouched; no merge or release was performed.
+
+
+## Batch 01 — mobile clarity pass (2026-12-31)
+- Refined the mobile hero's vertical rhythm and constrained the 3D scene to a centered, readable visual region.
+- Made the hero name scale more safely on narrow screens and improved line-height/readability for the supporting copy.
+- Allowed the three hero metadata items to wrap instead of compressing into a crowded row.
+- Increased mobile navigation and menu-link touch areas to at least 44–48px.
+- Improved the contrast and legibility of the scene instruction label on mobile.
+- This is a source-level responsive refinement. It is not marked device-verified: actual Android viewport, touch, contrast measurement and WebGL performance checks remain pending.

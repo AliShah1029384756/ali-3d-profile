@@ -168,3 +168,11 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Kept reduced-motion rendering in demand mode and retained a safe fallback for browsers without IntersectionObserver.
 - Lowered the maximum canvas DPR from 1.35 to 1.25 to reduce high-density rendering work.
 - Device-level performance and battery impact remain to be measured; no FPS or battery claims are made.
+
+
+## 2026-12-31 — Batch 04: content discovery and navigation
+- Routed the hero's primary call to action directly to the selected-project section.
+- Added the Focus / Innovation section to both desktop and mobile navigation.
+- Clarified what the selected-project cards contain and removed copy that made the section sound like unfinished placeholder content.
+- Kept all six project summaries and avoided unverified repository/live-demo links or unsupported outcome claims.
+- Preview and device-level visual QA remain pending.

@@ -180,3 +180,12 @@ A phase is complete only when its planned sub-points are implemented, checked on
 - Reduced the maximum device-pixel ratio from 1.35 to 1.25 to limit high-density fragment workload while retaining a 1.0 lower bound.
 - Existing compact-viewport star, sparkle and instanced-point reductions remain in place.
 - These are source-level efficiency measures. Actual battery, GPU, frame-rate and low-end-device improvements require physical-device profiling and remain unverified.
+
+
+## Batch 04 — content discovery and navigation (2026-12-31)
+- Updated the hero's primary action to take visitors directly to selected work.
+- Added the Innovation / Focus section to desktop and mobile navigation so all major content areas are discoverable from the header.
+- Replaced temporary-sounding project-section copy with a concise explanation of the curated six-project selection and disclosure interaction.
+- Kept project descriptions grounded in the existing verified summaries; repository and live-demo links remain withheld until their exact destinations are checked.
+- Renamed the section kicker to describe exploration areas without implying shipped products.
+- Source/content review completed; link destinations and visual behavior still require preview/device QA.

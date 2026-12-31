@@ -189,3 +189,12 @@ A phase is complete only when its planned sub-points are implemented, checked on
 - Kept project descriptions grounded in the existing verified summaries; repository and live-demo links remain withheld until their exact destinations are checked.
 - Renamed the section kicker to describe exploration areas without implying shipped products.
 - Source/content review completed; link destinations and visual behavior still require preview/device QA.
+
+
+## Batch 05 — final source and deployment QA (2026-12-31)
+- Rechecked homepage section anchors against desktop and mobile navigation; Identity, Journey, Skills, Projects, Focus / Innovation, and Contact are present and linked consistently.
+- Rechecked the scene's accessible instruction association, keyboard activation control, reduced-motion subscription, IntersectionObserver visibility handling, and off-screen demand-rendering configuration.
+- Confirmed the feature branch remains isolated: 70 commits ahead of `main`, 0 behind. No merge or production deployment was performed.
+- The latest available Vercel preview is READY and returns HTTP 200, with canonical metadata and crawler/social routes responding successfully. However, that deployment is for commit `b4c7a181`, not the later branch-head correction `d64efd2`; the current branch head therefore still needs a fresh preview build before preview QA can be considered current.
+- Remaining release gates: current-head preview verification; real-phone layout/touch/performance check; keyboard and screen-reader walkthrough; WebGL-disabled fallback check; reduced-motion activation check; search indexing and social cache refresh.
+- No physical-device, screen-reader, WebGL-disabled, or visual-regression test is claimed in this source-level pass.

@@ -176,3 +176,11 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Clarified what the selected-project cards contain and removed copy that made the section sound like unfinished placeholder content.
 - Kept all six project summaries and avoided unverified repository/live-demo links or unsupported outcome claims.
 - Preview and device-level visual QA remain pending.
+
+
+## 2026-12-31 — Batch 05: final source and deployment QA
+- Reconciled desktop and mobile navigation with all six homepage section anchors.
+- Rechecked scene instructions, semantic keyboard control, reduced-motion handling, visibility-aware rendering, and the fallback path at source level.
+- GitHub comparison confirms the feature branch is 70 commits ahead of `main` and 0 behind; production remains untouched.
+- The latest available preview is READY and its homepage, robots, sitemap, Open Graph image, and Twitter image routes return HTTP 200. Its deployed commit is `b4c7a181`, which predates the later ongoing-hostel-role correction `d64efd2`; a fresh preview for the branch head is still required.
+- Physical mobile, screen-reader, WebGL-disabled, reduced-motion interaction, search-indexing and social-cache checks remain outstanding. This is not a release approval.

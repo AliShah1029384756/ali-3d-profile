@@ -38,7 +38,7 @@ export default function Home() {
           <span className="brand-name">SYED MUHAMMAD ALI NAQVI<span className="brand-sub"> / DIGITAL PROFILE</span></span>
         </a>
         <nav className="nav-links" aria-label="Main navigation">
-          <a href="#identity">Identity</a><a href="#journey">Journey</a><a href="#skills">Skills</a><a href="#projects">Creations</a><a href="#contact">Contact</a>
+          <a href="#identity">Identity</a><a href="#journey">Journey</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#innovation">Focus</a><a href="#contact">Contact</a>
         </nav>
         <MobileNav />
         <div className="status"><span className="status-dot" /> OPEN TO OPPORTUNITIES</div>
@@ -52,7 +52,7 @@ export default function Home() {
           <p className="hero-subtitle">Full-Stack Software Engineer <i>·</i> AI Integration <i>·</i> Computer Science Educator</p>
           <p className="hero-description">I build meaningful digital experiences at the intersection of software, intelligent technology, and education. This is my journey, beyond the screen.</p>
           <div className="hero-actions">
-            <a className="button-primary" href="#identity">Explore my universe <ArrowUpRight size={15}/></a>
+            <a className="button-primary" href="#projects">Explore selected work <ArrowUpRight size={15}/></a>
             <a className="button-ghost" href="https://github.com/AliShah1029384756" target="_blank" rel="noreferrer">GitHub <Code2 size={15}/></a>
           </div>
           <div className="hero-meta"><div className="meta-item"><strong>FAST-NUCES</strong><span>BS Computer Science</span></div><div className="meta-item"><strong>PAKISTAN</strong><span>Based in</span></div><div className="meta-item"><strong>BUILD · LEARN · TEACH</strong><span>My approach</span></div></div>
@@ -78,13 +78,13 @@ export default function Home() {
       </section>
 
       <section className="section" id="projects">
-        <div className="section-kicker">04 / SELECTED CREATIONS</div><h2>Ideas made tangible.</h2><p className="section-intro">A selection of projects and experiments across software, learning, and intelligent systems. Project details and live links will be expanded as each public release is verified.</p>
+        <div className="section-kicker">04 / SELECTED CREATIONS</div><h2>Ideas made tangible.</h2><p className="section-intro">A curated snapshot of software built across healthcare, education, commerce, and real-time interaction. Open each overview for a concise look at its purpose. Public repository and live-demo links will be added only after each destination is verified.</p>
         <div className="project-grid">{projects.map((item,i)=><Reveal key={item.name} delay={i * 0.06}><article className="project-card"><div className="project-top"><span>PROJECT 0{i+1}</span></div><small>{item.type}</small><h3>{item.name}</h3><details className="project-details"><summary>Project overview <span aria-hidden="true">+</span></summary><p>{item.detail}</p></details></article></Reveal>)}</div>
         <a className="text-link" href="https://github.com/AliShah1029384756" target="_blank" rel="noreferrer">Explore public repositories <ArrowUpRight size={15}/></a>
       </section>
 
       <section className="section focus-section" id="innovation">
-        <div className="section-kicker">05 / THE NEXT FRONTIER</div><h2>Beyond what exists. Into what is possible.</h2><div className="focus-grid"><Reveal><article><BrainCircuit/><h3>AI &amp; intelligent systems</h3><p>Exploring practical AI integration and human-centred intelligent experiences.</p></article></Reveal><Reveal delay={0.08}><article><BriefcaseBusiness/><h3>Useful digital products</h3><p>Building thoughtful tools for real needs across education and everyday workflows.</p></article></Reveal><Reveal delay={0.16}><article><GraduationCap/><h3>Learning that compounds</h3><p>Sharing knowledge, staying curious, and making technology easier to approach.</p></article></Reveal></div>
+        <div className="section-kicker">05 / AREAS OF EXPLORATION</div><h2>Beyond what exists. Into what is possible.</h2><div className="focus-grid"><Reveal><article><BrainCircuit/><h3>AI &amp; intelligent systems</h3><p>Exploring practical AI integration and human-centred intelligent experiences.</p></article></Reveal><Reveal delay={0.08}><article><BriefcaseBusiness/><h3>Useful digital products</h3><p>Building thoughtful tools for real needs across education and everyday workflows.</p></article></Reveal><Reveal delay={0.16}><article><GraduationCap/><h3>Learning that compounds</h3><p>Sharing knowledge, staying curious, and making technology easier to approach.</p></article></Reveal></div>
       </section>
 
       <section className="section contact-section" id="contact"><div className="section-kicker">06 / START A CONVERSATION</div><h2>Good ideas begin with a connection.</h2><p className="section-intro">Interested in software, AI, education, or building something meaningful? Let's connect.</p><div className="hero-actions"><a className="button-primary" href="https://www.linkedin.com/in/syed-muhammad-ali-naqvi-1a9576331/" target="_blank" rel="noreferrer">Connect on LinkedIn <ArrowUpRight size={15}/></a><a className="button-ghost" href="https://github.com/AliShah1029384756" target="_blank" rel="noreferrer">Visit GitHub <Code2 size={15}/></a></div></section>

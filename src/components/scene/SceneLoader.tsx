@@ -14,7 +14,7 @@ export default function SceneLoader() {
   const toggleCore = () => setActivated((value) => !value);
 
   return (
-    <div className="scene-wrap" role="group" aria-label="Interactive 3D digital identity scene">
+    <div className="scene-wrap" role="group" aria-label="Interactive 3D digital identity scene" aria-describedby="scene-instructions">
       <SceneFallback />
       <div className="scene-canvas-layer">
         <DigitalScene activated={activated} onActivate={toggleCore} />
@@ -27,7 +27,7 @@ export default function SceneLoader() {
       >
         {activated ? "Deactivate the 3D identity core" : "Activate the 3D identity core"}
       </button>
-      <div className="scene-label" aria-hidden="true">MOVE POINTER · TAP THE CORE TO ACTIVATE</div>
+      <p className="scene-label" id="scene-instructions">Move pointer or tap the core to activate</p>
     </div>
   );
 }

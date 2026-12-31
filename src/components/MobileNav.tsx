@@ -6,7 +6,8 @@ const links = [
   ["Identity", "#identity"],
   ["Journey", "#journey"],
   ["Skills", "#skills"],
-  ["Creations", "#projects"],
+  ["Projects", "#projects"],
+  ["Focus", "#innovation"],
   ["Contact", "#contact"],
 ] as const;
 
@@ -24,7 +25,7 @@ export default function MobileNav() {
         }
       }}
     >
-      <summary aria-label="Toggle navigation menu" aria-controls="mobile-navigation">
+      <summary aria-label="Site navigation" aria-controls="mobile-navigation">
         <span aria-hidden="true">☰</span>
       </summary>
       <nav id="mobile-navigation" aria-label="Mobile navigation">

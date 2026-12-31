@@ -160,3 +160,11 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Exposed the 3D scene's interaction instructions to assistive technology and associated them with the scene group.
 - Preserved the keyboard-operable core activation control with its pressed state.
 - Recorded formal contrast, screen-reader and device testing as outstanding; no WCAG conformance claim is made.
+
+
+## 2026-12-31 — Batch 03: 3D rendering efficiency
+- Added IntersectionObserver-based scene visibility tracking.
+- Paused continuous 3D animation while the scene is outside the viewport, using demand rendering until it returns.
+- Kept reduced-motion rendering in demand mode and retained a safe fallback for browsers without IntersectionObserver.
+- Lowered the maximum canvas DPR from 1.35 to 1.25 to reduce high-density rendering work.
+- Device-level performance and battery impact remain to be measured; no FPS or battery claims are made.

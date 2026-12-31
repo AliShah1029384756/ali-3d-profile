@@ -144,3 +144,11 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Clarified in the role description that hostel operations, student welfare, discipline and academic guidance continue.
 - Committed to `fix/profile-accuracy-and-motion-prep` as `d64efd2ba07b098a5a5f15d98b215cdd6e92e85f`; preview verification is pending.
 - Production `main` remains untouched.
+
+
+## 2026-12-31 — Batch 01: mobile clarity and touch comfort
+- Refined the mobile hero layout, 3D scene width, title scaling and supporting text measure.
+- Allowed hero metadata to wrap naturally on narrow screens.
+- Increased mobile menu and navigation link touch targets.
+- Improved the mobile scene instruction label's legibility.
+- Recorded remaining real-device and measured-contrast checks as pending; no visual QA claim is made.

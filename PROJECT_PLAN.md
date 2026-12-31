@@ -163,3 +163,11 @@ A phase is complete only when its planned sub-points are implemented, checked on
 - Increased mobile navigation and menu-link touch areas to at least 44–48px.
 - Improved the contrast and legibility of the scene instruction label on mobile.
 - This is a source-level responsive refinement. It is not marked device-verified: actual Android viewport, touch, contrast measurement and WebGL performance checks remain pending.
+
+
+## Batch 02 — accessibility foundations (2026-12-31)
+- Improved contrast for secondary copy, metadata, navigation, footer and scene instructions using a brighter muted-text token.
+- Standardized visible keyboard focus treatment for links, buttons and disclosure summaries.
+- Connected the visible 3D interaction instruction to its scene group with `aria-describedby`; the instruction is now available to assistive technology rather than hidden.
+- Kept the semantic activation button and its pressed state for keyboard users.
+- Source-level accessibility improvements only. Formal WCAG contrast measurements, screen-reader testing and keyboard testing on real devices remain pending.

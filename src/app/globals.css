@@ -794,3 +794,74 @@ summary:focus-visible {
     transition: none;
   }
 }
+
+
+/* Batch 15 — consistent typography rhythm and readable hierarchy */
+.section-kicker {
+  display: block;
+  margin-bottom: 14px;
+  font-size: 10px;
+  line-height: 1.5;
+  font-weight: 600;
+  letter-spacing: .16em;
+}
+.section h2 {
+  max-width: 850px;
+  margin-top: 12px;
+  margin-bottom: 18px;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+.section-intro {
+  font-size: 14px;
+  line-height: 1.8;
+  max-width: 680px;
+}
+.hero-subtitle {
+  line-height: 1.65;
+  text-wrap: balance;
+}
+.hero-description {
+  line-height: 1.8;
+  text-wrap: pretty;
+}
+.project-card small {
+  font-size: 10px;
+  line-height: 1.5;
+  letter-spacing: .09em;
+}
+.project-card h3 {
+  line-height: 1.25;
+  text-wrap: balance;
+}
+.project-card p,
+.skill-card p,
+.focus-grid p {
+  line-height: 1.75;
+}
+@media (max-width: 720px) {
+  .section-kicker {
+    margin-bottom: 12px;
+    font-size: 9px;
+    letter-spacing: .13em;
+  }
+  .section h2 {
+    max-width: 620px;
+    margin-bottom: 14px;
+    font-size: clamp(29px, 8vw, 40px);
+    line-height: 1.12;
+  }
+  .section-intro {
+    font-size: 13px;
+    line-height: 1.78;
+  }
+  .project-card h3 {
+    font-size: 19px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .section h2,
+  .project-card h3 {
+    scroll-behavior: auto;
+  }
+}

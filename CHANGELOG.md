@@ -243,3 +243,8 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Added restrained blue transition details between hero, identity and selected projects.
 - Harmonized the 3D scene surface and project-card styling with the existing blue visual system; retained responsive and reduced-motion behavior.
 - CSS-only refinement. Production untouched; final visual QA pending.
+
+
+## 2027-01-01 — Batch 15: typography rhythm
+- Refined section labels, headings, intro paragraphs and project-card text hierarchy for more consistent scanning and readability.
+- Added mobile-specific type adjustments; no content changes. Physical-device visual review remains pending.

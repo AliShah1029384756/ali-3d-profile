@@ -710,3 +710,26 @@ summary:focus-visible {
     rotate: 0deg;
   }
 }
+
+
+/* Batch 13 — clear pointer and keyboard interaction cues */
+.scene-canvas-layer canvas {
+  cursor: grab;
+  -webkit-tap-highlight-color: transparent;
+}
+.scene-canvas-layer canvas:active {
+  cursor: grabbing;
+}
+.scene-accessible-control:focus-visible {
+  outline: 2px solid #b9e3ff;
+  outline-offset: 4px;
+  box-shadow: 0 0 0 5px rgba(73, 157, 230, .2), 0 0 28px rgba(84, 168, 255, .28);
+}
+.scene-wrap:has(.scene-accessible-control:focus-visible) .scene-label {
+  color: #d8efff;
+}
+@media (prefers-reduced-motion: reduce) {
+  .scene-accessible-control:focus-visible {
+    transition: none;
+  }
+}

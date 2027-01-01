@@ -248,3 +248,9 @@ Repository: `AliShah1029384756/ali-3d-profile`
 ## 2027-01-01 — Batch 15: typography rhythm
 - Refined section labels, headings, intro paragraphs and project-card text hierarchy for more consistent scanning and readability.
 - Added mobile-specific type adjustments; no content changes. Physical-device visual review remains pending.
+
+
+## 2027-01-01 — Batch 16: navigation polish
+- Improved desktop nav link feedback and mobile menu open/focus/hover presentation.
+- Added safe viewport-constrained scrolling for the mobile menu and clearer anchor landing offsets.
+- Preserved native details semantics and existing Escape/link close behavior. Production untouched; physical device QA pending.

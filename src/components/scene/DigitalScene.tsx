@@ -41,7 +41,7 @@ function CameraRig() {
 
   useEffect(() => {
     const aspect = size.width / Math.max(size.height, 1);
-    camera.position.set(0, 0, aspect < 0.72 ? 8.7 : aspect < 1.05 ? 7.9 : 7.15);
+    camera.position.set(0, 0, aspect < 0.72 ? 8.35 : aspect < 1.05 ? 7.7 : 7.35);
     camera.lookAt(0, 0, 0);
     (camera as THREE.PerspectiveCamera).updateProjectionMatrix();
   }, [camera, size.width, size.height]);
@@ -205,7 +205,8 @@ function SceneContents({ activated, onActivate, reducedMotion }: {
 
   return (
     <>
-      <ambientLight intensity={0.48} />
+      <ambientLight intensity={0.42} />
+      <directionalLight position={[-3.5, 4.5, 5]} intensity={1.15} color="#c4e5ff" />
       <pointLight position={[4, 3, 4]} intensity={28} color="#6abaff" />
       <pointLight position={[-4, -2, -3]} intensity={15} color="#1b5ca0" />
       <pointLight position={[0, 4, -2]} intensity={8} color="#8ce8ff" />

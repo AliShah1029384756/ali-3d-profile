@@ -221,3 +221,10 @@ A phase is complete only when its planned sub-points are implemented, checked on
 - Added restrained orbital framing and a softer radial glow behind the 3D scene; the scene remains decorative and is not presented as a required interaction.
 - Tuned mobile scene height, spacing, CTA sizing, metadata wrapping, and narrow-screen typography to reduce visual dominance while keeping the 3D element visible.
 - Kept reduced-motion behavior for the new hover treatment. Preview deployment and visual verification remain pending; no production merge.
+
+
+## Batch 09 — 3D identity narrative
+- Added a concise explanation that the interactive core represents the connected journey across building, learning and teaching, and the portfolio's software, intelligent-technology and education focus.
+- Added polite live status feedback when the core is activated, so interaction has a clear outcome beyond a visual pulse.
+- Kept the keyboard activation control and pointer/touch interaction; the explanatory content remains available without interacting with the canvas.
+- Source-level implementation is complete. Screen-reader, keyboard and real-device visual checks remain pending; no production merge.

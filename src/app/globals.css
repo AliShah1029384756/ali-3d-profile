@@ -620,3 +620,58 @@ summary:focus-visible {
     gap: 12px;
   }
 }
+
+
+/* Batch 09 — make the 3D centerpiece explain its role in the portfolio */
+.scene-label {
+  bottom: 35px;
+  width: min(88%, 350px);
+  white-space: normal;
+  font-size: 8px;
+  line-height: 1.55;
+  letter-spacing: .12em;
+  text-wrap: balance;
+}
+.scene-status {
+  position: absolute;
+  left: 50%;
+  bottom: 8px;
+  z-index: 2;
+  width: min(90%, 360px);
+  margin: 0;
+  transform: translateX(-50%);
+  color: rgba(171,205,238,.78);
+  font-size: 8px;
+  line-height: 1.45;
+  letter-spacing: .045em;
+  text-align: center;
+  text-wrap: balance;
+  pointer-events: none;
+}
+.scene-wrap:has(.scene-accessible-control[aria-pressed="true"]) .scene-status {
+  color: #a9dcff;
+}
+.scene-accessible-control:focus-visible {
+  bottom: 46px;
+}
+@media (max-width: 720px) {
+  .scene-label {
+    bottom: 39px;
+    max-width: 88%;
+    font-size: 7px;
+    letter-spacing: .08em;
+  }
+  .scene-status {
+    bottom: 12px;
+    width: 92%;
+    font-size: 7px;
+  }
+  .scene-accessible-control:focus-visible {
+    bottom: 52px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .scene-status {
+    transition: none;
+  }
+}

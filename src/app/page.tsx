@@ -104,7 +104,7 @@ export default function Home() {
           </div>
         </div>
       </section>
-      <footer className="footer"><span>© {new Date().getFullYear()} SYED MUHAMMAD ALI NAQVI</span><span>BEYOND THE SCREEN · BUILT TO EVOLVE</span></footer>
+      <footer className="footer"><span>© {new Date().getFullYear()} SYED MUHAMMAD ALI NAQVI</span><span className="footer-signoff">BEYOND THE SCREEN <i aria-hidden="true">·</i> BUILT TO EVOLVE</span><a className="footer-top-link" href="#home">Back to top <ArrowUpRight size={13} aria-hidden="true"/></a></footer>
     </main>
   );
 }

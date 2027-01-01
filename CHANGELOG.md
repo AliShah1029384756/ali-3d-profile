@@ -254,3 +254,9 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Improved desktop nav link feedback and mobile menu open/focus/hover presentation.
 - Added safe viewport-constrained scrolling for the mobile menu and clearer anchor landing offsets.
 - Preserved native details semantics and existing Escape/link close behavior. Production untouched; physical device QA pending.
+
+
+## 2027-01-01 — Batch 17: contact and footer finish
+- Refined contact panel styling and label readability without inventing contact information.
+- Added an accessible footer Back to top link and improved small-screen footer wrapping.
+- Preserved the existing brand sign-off and dynamic year. Production untouched; device QA pending.

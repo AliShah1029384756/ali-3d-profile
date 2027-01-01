@@ -228,3 +228,9 @@ A phase is complete only when its planned sub-points are implemented, checked on
 - Added polite live status feedback when the core is activated, so interaction has a clear outcome beyond a visual pulse.
 - Kept the keyboard activation control and pointer/touch interaction; the explanatory content remains available without interacting with the canvas.
 - Source-level implementation is complete. Screen-reader, keyboard and real-device visual checks remain pending; no production merge.
+
+
+## Batch 10 — coordinated 3D activation response
+- Extended the existing core activation state into the surrounding orbital system: atmospheric shells and five orbital paths brighten together when the core is active.
+- Kept the interaction state-driven, so reduced-motion/demand rendering remains compatible and no extra animation loop or dependency is introduced.
+- The core and accessible keyboard control continue to share the same activation state. Visual balance and touch interaction still require real-device QA.

@@ -240,3 +240,10 @@ A phase is complete only when its planned sub-points are implemented, checked on
 - Added a restrained directional key light to define the central faceted core and improve material depth without enabling shadows.
 - Rebalanced ambient illumination and adjusted aspect-ratio camera distances so the orbital composition has a more consistent frame across portrait, compact and wide layouts.
 - Preserved the transparent canvas, adaptive particle counts, reduced-motion behavior and existing interactions. Camera/lighting changes need visual confirmation on real devices before being called final.
+
+
+## Batch 12 — resilient 3D fallback and loading presentation
+- Refined the static ALI core fallback with a restrained radial backdrop, clearer edge definition and layered blue glow so it remains a deliberate visual when the WebGL scene is unavailable or still loading.
+- Explicitly kept the canvas and its wrapper transparent so the fallback remains visible beneath the rendered scene.
+- Preserved the existing accessible control and explanatory/status text; reduced-motion mode disables fallback movement and retains the base orientation.
+- Validation remains source-level only. WebGL-disabled, slow-network and reduced-motion visual checks still need browser/device confirmation.

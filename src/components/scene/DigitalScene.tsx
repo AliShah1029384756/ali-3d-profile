@@ -105,11 +105,11 @@ function Core({ activated, onActivate, reducedMotion }: {
     <group ref={group}>
       <mesh scale={1.52}>
         <sphereGeometry args={[1.12, 36, 36]} />
-        <meshBasicMaterial color="#2589e8" transparent opacity={0.045} side={THREE.BackSide} blending={THREE.AdditiveBlending} depthWrite={false} />
+        <meshBasicMaterial color="#2589e8" transparent opacity={activated ? 0.085 : 0.045} side={THREE.BackSide} blending={THREE.AdditiveBlending} depthWrite={false} />
       </mesh>
       <mesh scale={1.34}>
         <sphereGeometry args={[1.12, 32, 32]} />
-        <meshBasicMaterial color="#65c7ff" transparent opacity={0.035} side={THREE.BackSide} blending={THREE.AdditiveBlending} depthWrite={false} />
+        <meshBasicMaterial color="#65c7ff" transparent opacity={activated ? 0.065 : 0.035} side={THREE.BackSide} blending={THREE.AdditiveBlending} depthWrite={false} />
       </mesh>
       <Float speed={0.85} rotationIntensity={reducedMotion ? 0 : 0.08} floatIntensity={reducedMotion ? 0 : 0.18}>
         <mesh onClick={(event) => {
@@ -140,23 +140,23 @@ function Core({ activated, onActivate, reducedMotion }: {
       </Float>
       <mesh ref={ringA} rotation={[1.12, 0.2, 0.3]}>
         <torusGeometry args={[1.63, 0.009, 10, 180]} />
-        <meshBasicMaterial color="#65b8ff" transparent opacity={0.82} />
+        <meshBasicMaterial color={activated ? "#b8e5ff" : "#65b8ff"} transparent opacity={activated ? 1 : 0.82} />
       </mesh>
       <mesh ref={ringB} rotation={[0.3, 1.1, 0.7]}>
         <torusGeometry args={[1.94, 0.006, 8, 180]} />
-        <meshBasicMaterial color="#b7dcff" transparent opacity={0.48} />
+        <meshBasicMaterial color={activated ? "#d7f0ff" : "#b7dcff"} transparent opacity={activated ? 0.68 : 0.48} />
       </mesh>
       <mesh ref={ringC} rotation={[0.8, 0.2, 0]}>
         <torusGeometry args={[2.22, 0.004, 8, 180]} />
-        <meshBasicMaterial color="#3d8fe5" transparent opacity={0.34} />
+        <meshBasicMaterial color={activated ? "#70c7ff" : "#3d8fe5"} transparent opacity={activated ? 0.52 : 0.34} />
       </mesh>
       <mesh ref={ringD} rotation={[1.38, 0.5, 0.18]}>
         <torusGeometry args={[2.52, 0.005, 8, 220]} />
-        <meshBasicMaterial color="#72c7ff" transparent opacity={0.32} />
+        <meshBasicMaterial color={activated ? "#a9e0ff" : "#72c7ff"} transparent opacity={activated ? 0.46 : 0.32} />
       </mesh>
       <mesh ref={ringE} rotation={[0.18, 1.22, 0.92]}>
         <torusGeometry args={[2.72, 0.003, 8, 220, Math.PI * 1.42]} />
-        <meshBasicMaterial color="#b4e4ff" transparent opacity={0.26} />
+        <meshBasicMaterial color={activated ? "#d9f3ff" : "#b4e4ff"} transparent opacity={activated ? 0.38 : 0.26} />
       </mesh>
       <mesh rotation={[0.2, 0.5, 0.8]}>
         <torusGeometry args={[1.48, 0.018, 8, 160]} />

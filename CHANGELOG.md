@@ -193,3 +193,10 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Preserved AutiSmart's non-diagnostic disclaimer and explicit team-project attribution.
 - Refined project cards with a richer blue surface treatment, status labels, stack chips and keyboard-focusable action links.
 - Updated homepage content and project-card styling on the isolated feature branch; preview deployment and browser/device QA are pending.
+
+
+## 2027-01-01 — Batch 07: professional contact experience
+- Reworked contact content to make relevant professional conversation areas immediately clear.
+- Added a responsive premium contact panel with subtle orbital accents and compact topic chips.
+- Retained only verified LinkedIn and GitHub contact destinations; did not invent an email address or response-time commitment.
+- Updated project plan and changelog on the isolated feature branch. Preview deployment and visual verification pending.

@@ -207,3 +207,9 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Added subtle orbital framing and refined scene glow to complement the existing 3D canvas.
 - Reduced the mobile 3D scene footprint and tuned responsive spacing, CTAs, and metadata for narrow screens.
 - Preserved reduced-motion support and existing content. Deployment/visual QA pending; production remains untouched.
+
+
+## 2027-01-01 — Batch 09: 3D identity narrative
+- Added explanatory copy around the 3D centerpiece to connect it to the portfolio's build/learn/teach identity and professional focus.
+- Added accessible live feedback for core activation and refined the scene's supporting captions for mobile and desktop.
+- Preserved existing canvas controls and reduced-motion behavior. Manual assistive-technology/device QA remains pending; production untouched.

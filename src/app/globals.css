@@ -707,6 +707,6 @@ summary:focus-visible {
   .core-fallback {
     animation: none !important;
     translate: none;
-    rotate: 45deg;
+    rotate: 0deg;
   }
 }

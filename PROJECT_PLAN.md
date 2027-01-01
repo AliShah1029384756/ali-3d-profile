@@ -247,3 +247,10 @@ A phase is complete only when its planned sub-points are implemented, checked on
 - Explicitly kept the canvas and its wrapper transparent so the fallback remains visible beneath the rendered scene.
 - Preserved the existing accessible control and explanatory/status text; reduced-motion mode disables fallback movement and retains the base orientation.
 - Validation remains source-level only. WebGL-disabled, slow-network and reduced-motion visual checks still need browser/device confirmation.
+
+
+## Batch 13 — 3D interaction feedback
+- Added an explicit grab/pointer cursor response over the central interactive core, returning to the scene's grab affordance when the pointer leaves the core.
+- Strengthened the keyboard activation control's visible focus outline and added a subtle scene-instruction emphasis while that control is focused.
+- Kept click/tap activation, live status announcements, pointer-influenced core movement, touch scrolling and reduced-motion behavior intact.
+- This is a source-level interaction refinement; physical touch and assistive-technology walkthroughs remain pending.

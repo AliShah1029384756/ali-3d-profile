@@ -231,3 +231,9 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Polished the static fallback core and backdrop, and explicitly kept the WebGL canvas transparent so the fallback remains visible during loading or when WebGL is unavailable.
 - Kept the existing accessible activation control and explanatory text unchanged.
 - Reduced-motion fallback remains static. Browser-level WebGL-disabled and slow-loading checks are still pending; production untouched.
+
+
+## 2027-01-01 — Batch 13: 3D interaction feedback
+- Added grab/pointer cursor feedback for the interactive core and stronger keyboard focus styling for the accessible activation control.
+- Scene instructions gain a restrained focus cue when keyboard users reach the control. Existing tap/click activation and live status announcements remain in place.
+- No production changes. Touch-device and screen-reader verification remain pending.

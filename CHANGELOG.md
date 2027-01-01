@@ -200,3 +200,10 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Added a responsive premium contact panel with subtle orbital accents and compact topic chips.
 - Retained only verified LinkedIn and GitHub contact destinations; did not invent an email address or response-time commitment.
 - Updated project plan and changelog on the isolated feature branch. Preview deployment and visual verification pending.
+
+
+## 2027-01-01 — Batch 08: hero hierarchy and responsive 3D balance
+- Improved hero type hierarchy and constrained text measure for cleaner reading.
+- Added subtle orbital framing and refined scene glow to complement the existing 3D canvas.
+- Reduced the mobile 3D scene footprint and tuned responsive spacing, CTAs, and metadata for narrow screens.
+- Preserved reduced-motion support and existing content. Deployment/visual QA pending; production remains untouched.

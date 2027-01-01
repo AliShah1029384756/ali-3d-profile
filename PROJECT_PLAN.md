@@ -281,3 +281,12 @@ A phase is complete only when its planned sub-points are implemented, checked on
 - Added a clear, keyboard-accessible Back to top link in the footer, using the existing home anchor.
 - Improved footer wrapping and alignment for narrow screens while preserving the existing sign-off and dynamic year.
 - Visual/device QA remains pending; production remains untouched.
+
+
+## Batch 18 — final source-level technical QA
+- Compared `fix/profile-accuracy-and-motion-prep` with `main`: branch is 114 commits ahead and 0 behind; no merge or production release performed.
+- Checked page anchor integrity: no duplicate IDs and no missing targets among the hero, desktop/mobile navigation, scroll cue and footer internal links.
+- Confirmed mobile navigation retains Escape-to-close and closes after selecting a destination.
+- Confirmed the scene loader still includes off-screen visibility handling and the scene implementation retains reduced-motion support.
+- Checked project scripts: `build` is `next build`; `typecheck` is `tsc --noEmit`. These commands were not run locally in this environment.
+- Vercel preview for the latest code was still BUILDING at the time of inspection. A READY build, browser-level route checks, real-device layout, keyboard/screen-reader walkthrough, WebGL fallback and social-cache checks remain outstanding.

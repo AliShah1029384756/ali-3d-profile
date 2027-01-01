@@ -42,7 +42,8 @@ export default function SceneLoader() {
       >
         {activated ? "Deactivate the 3D identity core" : "Activate the 3D identity core"}
       </button>
-      <p className="scene-label" id="scene-instructions">Move pointer or tap the core to activate</p>
+      <p className="scene-label" id="scene-instructions">An interactive symbol of building, learning and teaching. Move the pointer or activate the core.</p>
+      <p className="scene-status" role="status" aria-live="polite">{activated ? "Core active — explore the work and journey below." : "A connected journey across software, intelligent technology and education."}</p>
     </div>
   );
 }

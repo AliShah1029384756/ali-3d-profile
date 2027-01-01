@@ -261,3 +261,9 @@ A phase is complete only when its planned sub-points are implemented, checked on
 - Unified the 3D scene container with the site's blue surface language while preserving its existing composition and responsive sizing.
 - Refined selected-project card surfaces, borders and focus-within treatment so the first major work section feels connected to the hero without overpowering content.
 - Kept changes CSS-only; no layout or content claims changed. Visual balance still needs browser/device review.
+
+
+## Batch 15 — typography and reading rhythm
+- Standardized section kicker spacing, heading width/line-height, intro copy rhythm, project type labels and card heading line-height.
+- Added responsive mobile type sizing for section headings and supporting copy while preserving the existing display/body font pairing.
+- No content or factual claims changed. Visual QA across actual devices remains outstanding.

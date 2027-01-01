@@ -184,3 +184,12 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - GitHub comparison confirms the feature branch is 70 commits ahead of `main` and 0 behind; production remains untouched.
 - The latest available preview is READY and its homepage, robots, sitemap, Open Graph image, and Twitter image routes return HTTP 200. Its deployed commit is `b4c7a181`, which predates the later ongoing-hostel-role correction `d64efd2`; a fresh preview for the branch head is still required.
 - Physical mobile, screen-reader, WebGL-disabled, reduced-motion interaction, search-indexing and social-cache checks remain outstanding. This is not a release approval.
+
+
+## 2027-01-01 — Batch 06: project credibility and visual presentation
+- Added verified case-study, sample-preview and repository destinations across the six featured projects where available.
+- Added source-backed technology tags and clear maturity labels for academic projects, prototypes and sample-data previews.
+- Corrected E-Commerce Storefront wording to avoid claiming a fully transactional backend that is not present in the inspected source.
+- Preserved AutiSmart's non-diagnostic disclaimer and explicit team-project attribution.
+- Refined project cards with a richer blue surface treatment, status labels, stack chips and keyboard-focusable action links.
+- Updated homepage content and project-card styling on the isolated feature branch; preview deployment and browser/device QA are pending.

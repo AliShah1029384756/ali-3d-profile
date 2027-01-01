@@ -198,3 +198,12 @@ A phase is complete only when its planned sub-points are implemented, checked on
 - The latest available Vercel preview is READY and returns HTTP 200, with canonical metadata and crawler/social routes responding successfully. However, that deployment is for commit `b4c7a181`, not the later branch-head correction `d64efd2`; the current branch head therefore still needs a fresh preview build before preview QA can be considered current.
 - Remaining release gates: current-head preview verification; real-phone layout/touch/performance check; keyboard and screen-reader walkthrough; WebGL-disabled fallback check; reduced-motion activation check; search indexing and social cache refresh.
 - No physical-device, screen-reader, WebGL-disabled, or visual-regression test is claimed in this source-level pass.
+
+
+## Batch 06 — project credibility and visual presentation
+- Replaced unverified/placeholder-style project presentation with verified links to individual case studies, sample previews and source repositories where available.
+- Added explicit project maturity labels so sample-data previews and academic prototypes are not presented as production deployments.
+- Added source-backed technology tags and corrected the e-commerce entry to describe the verified storefront/authentication prototype scope rather than imply a complete transactional MERN commerce system.
+- Preserved the AutiSmart clinical-safety boundary and distinguished the collaborative FAST-NUCES FYP from personal experimental work.
+- Added refined project-card surfaces, status labels, technology chips and accessible action links; retained expandable overviews and reduced-motion behavior.
+- Source changes committed to the isolated feature branch. Deployment/build and visual QA remain pending; production main is untouched.

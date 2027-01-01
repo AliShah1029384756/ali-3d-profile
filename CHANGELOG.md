@@ -237,3 +237,9 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Added grab/pointer cursor feedback for the interactive core and stronger keyboard focus styling for the accessible activation control.
 - Scene instructions gain a restrained focus cue when keyboard users reach the control. Existing tap/click activation and live status announcements remain in place.
 - No production changes. Touch-device and screen-reader verification remain pending.
+
+
+## 2027-01-01 — Batch 14: visual continuity
+- Added restrained blue transition details between hero, identity and selected projects.
+- Harmonized the 3D scene surface and project-card styling with the existing blue visual system; retained responsive and reduced-motion behavior.
+- CSS-only refinement. Production untouched; final visual QA pending.

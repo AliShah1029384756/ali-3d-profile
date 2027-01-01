@@ -219,3 +219,9 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Connected core activation to the surrounding atmosphere and orbital paths with a restrained coordinated light response.
 - Reused the existing activation state; no new dependency or continuous animation behavior was added. Reduced-motion handling remains intact.
 - Real-device and assistive-technology verification remains pending; production untouched.
+
+
+## 2027-01-01 — Batch 11: scene depth and camera framing
+- Added a soft directional key light and slightly balanced ambient lighting to give the 3D core clearer facets and depth.
+- Tuned responsive camera distances for portrait, compact and wide aspect ratios to keep the orbital system more consistently framed.
+- No shadows or new dependencies added; reduced-motion and interaction paths remain unchanged. Real-device visual QA pending; production untouched.

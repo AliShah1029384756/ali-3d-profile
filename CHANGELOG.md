@@ -213,3 +213,9 @@ Repository: `AliShah1029384756/ali-3d-profile`
 - Added explanatory copy around the 3D centerpiece to connect it to the portfolio's build/learn/teach identity and professional focus.
 - Added accessible live feedback for core activation and refined the scene's supporting captions for mobile and desktop.
 - Preserved existing canvas controls and reduced-motion behavior. Manual assistive-technology/device QA remains pending; production untouched.
+
+
+## 2027-01-01 — Batch 10: coordinated 3D activation response
+- Connected core activation to the surrounding atmosphere and orbital paths with a restrained coordinated light response.
+- Reused the existing activation state; no new dependency or continuous animation behavior was added. Reduced-motion handling remains intact.
+- Real-device and assistive-technology verification remains pending; production untouched.

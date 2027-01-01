@@ -274,3 +274,10 @@ A phase is complete only when its planned sub-points are implemented, checked on
 - Constrained the mobile navigation panel to the available viewport height and enabled contained scrolling for smaller screens.
 - Added explicit section scroll offsets so anchored navigation lands with headings clear of the top bar.
 - Existing native details menu, Escape-to-close behavior and link-close behavior retained. Device-level interaction QA remains pending.
+
+
+## Batch 17 — contact and footer finish
+- Refined the contact panel surface and supporting label rhythm without adding unverified contact details or response-time promises.
+- Added a clear, keyboard-accessible Back to top link in the footer, using the existing home anchor.
+- Improved footer wrapping and alignment for narrow screens while preserving the existing sign-off and dynamic year.
+- Visual/device QA remains pending; production remains untouched.

@@ -267,3 +267,10 @@ A phase is complete only when its planned sub-points are implemented, checked on
 - Standardized section kicker spacing, heading width/line-height, intro copy rhythm, project type labels and card heading line-height.
 - Added responsive mobile type sizing for section headings and supporting copy while preserving the existing display/body font pairing.
 - No content or factual claims changed. Visual QA across actual devices remains outstanding.
+
+
+## Batch 16 — navigation and section flow
+- Refined desktop navigation hover/focus indicators and mobile menu open, focus, hover and scrolling states.
+- Constrained the mobile navigation panel to the available viewport height and enabled contained scrolling for smaller screens.
+- Added explicit section scroll offsets so anchored navigation lands with headings clear of the top bar.
+- Existing native details menu, Escape-to-close behavior and link-close behavior retained. Device-level interaction QA remains pending.

@@ -207,3 +207,10 @@ A phase is complete only when its planned sub-points are implemented, checked on
 - Preserved the AutiSmart clinical-safety boundary and distinguished the collaborative FAST-NUCES FYP from personal experimental work.
 - Added refined project-card surfaces, status labels, technology chips and accessible action links; retained expandable overviews and reduced-motion behavior.
 - Source changes committed to the isolated feature branch. Deployment/build and visual QA remain pending; production main is untouched.
+
+
+## Batch 07 — professional contact experience
+- Reframed the contact section around concrete professional conversation topics: software engineering, practical AI integration, healthcare and educational technology, and learning experiences.
+- Added a premium editorial contact panel with restrained orbital decoration and responsive spacing, matching the existing blue 3D visual language.
+- Kept verified LinkedIn and GitHub destinations. No email address or response-time promise was invented; LinkedIn is explicitly identified as the best current professional contact route.
+- Reduced-motion behavior is respected. Preview deployment and visual QA remain pending; production main is untouched.

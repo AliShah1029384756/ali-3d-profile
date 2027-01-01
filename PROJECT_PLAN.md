@@ -254,3 +254,10 @@ A phase is complete only when its planned sub-points are implemented, checked on
 - Strengthened the keyboard activation control's visible focus outline and added a subtle scene-instruction emphasis while that control is focused.
 - Kept click/tap activation, live status announcements, pointer-influenced core movement, touch scrolling and reduced-motion behavior intact.
 - This is a source-level interaction refinement; physical touch and assistive-technology walkthroughs remain pending.
+
+
+## Batch 14 — visual continuity across hero, scene and projects
+- Added a restrained horizontal transition line beneath the hero and a subtle section separator before the identity narrative.
+- Unified the 3D scene container with the site's blue surface language while preserving its existing composition and responsive sizing.
+- Refined selected-project card surfaces, borders and focus-within treatment so the first major work section feels connected to the hero without overpowering content.
+- Kept changes CSS-only; no layout or content claims changed. Visual balance still needs browser/device review.

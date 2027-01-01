@@ -112,10 +112,20 @@ function Core({ activated, onActivate, reducedMotion }: {
         <meshBasicMaterial color="#65c7ff" transparent opacity={activated ? 0.065 : 0.035} side={THREE.BackSide} blending={THREE.AdditiveBlending} depthWrite={false} />
       </mesh>
       <Float speed={0.85} rotationIntensity={reducedMotion ? 0 : 0.08} floatIntensity={reducedMotion ? 0 : 0.18}>
-        <mesh onClick={(event) => {
-          event.stopPropagation();
-          onActivate();
-        }}>
+        <mesh
+          onPointerOver={(event) => {
+            event.stopPropagation();
+            (event.nativeEvent.target as HTMLCanvasElement | null)?.style.setProperty("cursor", "pointer");
+          }}
+          onPointerOut={(event) => {
+            event.stopPropagation();
+            (event.nativeEvent.target as HTMLCanvasElement | null)?.style.setProperty("cursor", "grab");
+          }}
+          onClick={(event) => {
+            event.stopPropagation();
+            onActivate();
+          }}
+        >
           <icosahedronGeometry args={[1.28, 4]} />
           <meshPhysicalMaterial
             color={activated ? "#76c8ff" : "#4d9fe9"}

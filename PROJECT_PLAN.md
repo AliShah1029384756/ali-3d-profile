@@ -214,3 +214,10 @@ A phase is complete only when its planned sub-points are implemented, checked on
 - Added a premium editorial contact panel with restrained orbital decoration and responsive spacing, matching the existing blue 3D visual language.
 - Kept verified LinkedIn and GitHub destinations. No email address or response-time promise was invented; LinkedIn is explicitly identified as the best current professional contact route.
 - Reduced-motion behavior is respected. Preview deployment and visual QA remain pending; production main is untouched.
+
+
+## Batch 08 — hero hierarchy and responsive 3D balance
+- Refined hero typography hierarchy, copy width, and visual contrast while preserving the existing identity and calls to action.
+- Added restrained orbital framing and a softer radial glow behind the 3D scene; the scene remains decorative and is not presented as a required interaction.
+- Tuned mobile scene height, spacing, CTA sizing, metadata wrapping, and narrow-screen typography to reduce visual dominance while keeping the 3D element visible.
+- Kept reduced-motion behavior for the new hover treatment. Preview deployment and visual verification remain pending; no production merge.

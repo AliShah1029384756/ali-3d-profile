@@ -87,7 +87,23 @@ export default function Home() {
         <div className="section-kicker">05 / AREAS OF EXPLORATION</div><h2>Beyond what exists. Into what is possible.</h2><div className="focus-grid"><Reveal><article><BrainCircuit/><h3>AI &amp; intelligent systems</h3><p>Exploring practical AI integration and human-centred intelligent experiences.</p></article></Reveal><Reveal delay={0.08}><article><BriefcaseBusiness/><h3>Useful digital products</h3><p>Building thoughtful tools for real needs across education and everyday workflows.</p></article></Reveal><Reveal delay={0.16}><article><GraduationCap/><h3>Learning that compounds</h3><p>Sharing knowledge, staying curious, and making technology easier to approach.</p></article></Reveal></div>
       </section>
 
-      <section className="section contact-section" id="contact"><div className="section-kicker">06 / START A CONVERSATION</div><h2>Good ideas begin with a connection.</h2><p className="section-intro">Interested in software, AI, education, or building something meaningful? Let's connect.</p><div className="hero-actions"><a className="button-primary" href="https://www.linkedin.com/in/syed-muhammad-ali-naqvi-1a9576331/" target="_blank" rel="noreferrer">Connect on LinkedIn <ArrowUpRight size={15}/></a><a className="button-ghost" href="https://github.com/AliShah1029384756" target="_blank" rel="noreferrer">Visit GitHub <Code2 size={15}/></a></div></section>
+      <section className="section contact-section" id="contact">
+        <div className="section-kicker">06 / START A CONVERSATION</div>
+        <div className="contact-panel">
+          <div className="contact-orbit" aria-hidden="true"><span/><span/><span/></div>
+          <div className="contact-content">
+            <p className="contact-overline">HAVE A THOUGHTFUL PROJECT IN MIND?</p>
+            <h2>Good ideas begin with a connection.</h2>
+            <p className="section-intro">I welcome professional conversations around software engineering, practical AI integration, healthcare and educational technology, and meaningful learning experiences.</p>
+            <div className="contact-topics" aria-label="Conversation topics"><span>Software engineering</span><span>AI integration</span><span>Healthcare &amp; EdTech</span><span>Education</span></div>
+            <div className="hero-actions">
+              <a className="button-primary" href="https://www.linkedin.com/in/syed-muhammad-ali-naqvi-1a9576331/" target="_blank" rel="noreferrer">Start on LinkedIn <ArrowUpRight size={15}/></a>
+              <a className="button-ghost" href="https://github.com/AliShah1029384756" target="_blank" rel="noreferrer">Explore my GitHub <Code2 size={15}/></a>
+            </div>
+            <p className="contact-note">For a professional introduction, LinkedIn is the best place to reach me.</p>
+          </div>
+        </div>
+      </section>
       <footer className="footer"><span>© {new Date().getFullYear()} SYED MUHAMMAD ALI NAQVI</span><span>BEYOND THE SCREEN · BUILT TO EVOLVE</span></footer>
     </main>
   );
